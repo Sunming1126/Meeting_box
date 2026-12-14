@@ -1,0 +1,30 @@
+[Unit]
+Description=Qwen3.5-2B local chat on RK3588 NPU
+After=local-fs.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=sinz
+Group=sinz
+SupplementaryGroups=render video
+WorkingDirectory=/home/sinz/rkllm-qwen35
+Environment=LD_LIBRARY_PATH=/home/sinz/rkllm-qwen35/lib
+Environment=PYTHONUNBUFFERED=1
+Environment=RKLLM_LOG_LEVEL=1
+Environment=RKLLM_CONTEXT=2048
+Environment=PORT=8080
+ExecStart=/usr/bin/python3 /home/sinz/rkllm-qwen35/server.py
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=40
+LimitNOFILE=65536
+Nice=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/home/sinz/rkllm-qwen35/state
+
+[Install]
+WantedBy=multi-user.target

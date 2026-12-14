@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "snapshotId": "five-person-20261209-v1",
+  "sourceHash": "b6b262845a307ef882dbc936c90cafb79d97bc9afe74fae0f60d3734e66d0d8d",
+  "facts": [
+    {
+      "kind": "background",
+      "state": "confirmed",
+      "text": "昨天短录音测试正常，但四十分钟以上的录音还没测完",
+      "owner": null,
+      "proposedBy": null,
+      "dueRaw": null,
+      "qualifiers": [],
+      "factId": "F0001",
+      "evidenceIds": [
+        "E0001"
+      ]
+    },
+    {
+      "kind": "background",
+      "state": "confirmed",
+      "text": "吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。",
+      "owner": null,
+      "proposedBy": null,
+      "dueRaw": null,
+      "qualifiers": [],
+      "factId": "F0002",
+      "evidenceIds": [
+        "E0002"
+      ]
+    },
+    {
+      "kind": "background",
+      "state": "confirmed",
+      "text": "名单这项我接。人员不够的话我会提前说明，不会为了凑人数随便拉人。",
+      "owner": null,
+      "proposedBy": null,
+      "dueRaw": null,
+      "qualifiers": [],
+      "factId": "F0003",
+      "evidenceIds": [
+        "E0003"
+      ]
+    },
+    {
+      "kind": "background",
+      "state": "confirmed",
+      "text": "六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。",
+      "owner": null,
+      "proposedBy": null,
+      "dueRaw": null,
+      "qualifiers": [],
+      "factId": "F0004",
+      "evidenceIds": [
+        "E0004"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "E0001",
+      "segmentId": "S0009",
+      "quote": "昨天短录音测试正常，但四十分钟以上的录音还没测完。",
+      "charStart": 3,
+      "charEnd": 28
+    },
+    {
+      "evidenceId": "E0002",
+      "segmentId": "S0013",
+      "quote": "吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。",
+      "charStart": 0,
+      "charEnd": 80
+    },
+    {
+      "evidenceId": "E0003",
+      "segmentId": "S0017",
+      "quote": "孟然：名单这项我接。人员不够的话我会提前说明，不会为了凑人数随便拉人。",
+      "charStart": 0,
+      "charEnd": 35
+    },
+    {
+      "evidenceId": "E0004",
+      "segmentId": "S0021",
+      "quote": "吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。",
+      "charStart": 0,
+      "charEnd": 58
+    }
+  ],
+  "relations": []
+}

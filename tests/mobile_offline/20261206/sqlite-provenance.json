@@ -1,0 +1,26 @@
+[
+  {
+    "asset": "sqlite3.x64.windows.dll",
+    "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.5.2/sqlite3.x64.windows.dll",
+    "bytes": 1709056,
+    "sha256": "2bf39f2aadafdc59a90b260f582a8fccebc5b89eb94175fdbaa9148c1e1f084d"
+  },
+  {
+    "asset": "libsqlite3.x64.android.so",
+    "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.5.2/libsqlite3.x64.android.so",
+    "bytes": 1808568,
+    "sha256": "949965f0eba976f707ae364cdcb42c342b5f0626081f8d7f0378fb7b52848772"
+  },
+  {
+    "asset": "libsqlite3.arm64.android.so",
+    "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.5.2/libsqlite3.arm64.android.so",
+    "bytes": 1831784,
+    "sha256": "0c2d3bfc8c87abceb21ed72a4bb49964121c5fe1a8ef3848d83ba907d01b6161"
+  },
+  {
+    "asset": "libsqlite3.arm.android.so",
+    "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.5.2/libsqlite3.arm.android.so",
+    "bytes": 1872620,
+    "sha256": "a42fa9d0f5c006d30b000d4904bc497705191c5d7330b178618546004295bb49"
+  }
+]

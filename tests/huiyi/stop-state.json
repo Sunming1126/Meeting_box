@@ -1,0 +1,14 @@
+{
+  "model": null,
+  "context": 4096,
+  "production_started": false,
+  "health": {
+    "status": "ready",
+    "model": "deepseek-r1-distill-qwen-1.5b",
+    "backend": "RKLLM NPU",
+    "context": 4096,
+    "busy": false,
+    "last_metrics": {}
+  },
+  "loaded_monotonic": 287901.516095302
+}

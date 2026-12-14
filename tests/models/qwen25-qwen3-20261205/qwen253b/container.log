@@ -1,0 +1,17 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/Qwen2.5-3B-Instruct_RK3588_w8a8.rkllm
+I rkllm: rkllm-toolkit version: 1.2.3, max_context_limit: 4096, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: qwen2.5-3b-instruct / RK3588 NPU / context=2048
+127.0.0.1 - - [21/Mar/2025 03:07:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 03:07:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 03:07:16] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 1417.8499755859375, "prompt_tokens": 145, "generate_ms": 59996.375, "completion_tokens": 249, "memory_mb": 3255.4296875, "first_token_s": 1.4488716840278357, "total_s": 61.50689500203589, "tokens_per_second": 4.1502507443158025}
+127.0.0.1 - - [21/Mar/2025 03:08:17] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 1285.4439697265625, "prompt_tokens": 142, "generate_ms": 52399.5703125, "completion_tokens": 218, "memory_mb": 3256.4296875, "first_token_s": 1.3072917449753731, "total_s": 53.761643612990156, "tokens_per_second": 4.160339458890482}

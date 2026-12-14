@@ -1,0 +1,15 @@
+{
+  "modelSha256": "db51bb3bf432441c9efa21c34d5431a8b32c8d7eea59d28d5ebeef71c65b18ff",
+  "model": "Qwen3.5-2B W8A8",
+  "nominalContext": 262144,
+  "convertedLimit": 16384,
+  "maxNearFullVerifiedContext": 16384,
+  "aboveLimitTest": {
+    "configured": 32768,
+    "initializationSucceeded": false,
+    "reason": "SDK model max_context_limit=16384"
+  },
+  "productionRestored": true,
+  "productionContext": 2048,
+  "productionHealthy": true
+}

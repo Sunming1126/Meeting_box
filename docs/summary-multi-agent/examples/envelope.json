@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "runId": "example-run-1",
+  "stage": "facts",
+  "attempt": 0,
+  "snapshotId": "example-snapshot-1",
+  "sourceHash": "e086050a1a88bc00f69f82cc126b19173146b2a50805bdf7f22b43cbc9d05567",
+  "model": {
+    "name": "qwen3.5-2b",
+    "contextWindow": 16384,
+    "promptVersion": "extractor-v1"
+  },
+  "payload": {
+    "schemaVersion": "1.0",
+    "snapshotId": "example-snapshot-1",
+    "sourceHash": "e086050a1a88bc00f69f82cc126b19173146b2a50805bdf7f22b43cbc9d05567",
+    "evidence": [
+      {
+        "evidenceId": "E0001",
+        "segmentId": "S0001",
+        "quote": "下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定。",
+        "charStart": 0,
+        "charEnd": 32
+      },
+      {
+        "evidenceId": "E0002",
+        "segmentId": "S0002",
+        "quote": "总结模型的优化我继续调查，但现在不能承诺完成时间。",
+        "charStart": 0,
+        "charEnd": 25
+      }
+    ],
+    "relations": [],
+    "facts": [
+      {
+        "factId": "F0001",
+        "kind": "decision",
+        "state": "confirmed",
+        "text": "下一阶段开展12人内部试点",
+        "owner": null,
+        "proposedBy": null,
+        "dueRaw": null,
+        "qualifiers": [
+          "不对外发布",
+          "公开上线日期未定"
+        ],
+        "evidenceIds": [
+          "E0001"
+        ]
+      },
+      {
+        "factId": "F0002",
+        "kind": "action",
+        "state": "confirmed",
+        "text": "继续调查总结模型优化",
+        "owner": "郑远",
+        "proposedBy": null,
+        "dueRaw": null,
+        "qualifiers": [
+          "不能承诺完成时间"
+        ],
+        "evidenceIds": [
+          "E0002"
+        ]
+      }
+    ]
+  }
+}

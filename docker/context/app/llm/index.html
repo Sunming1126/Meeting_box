@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen3.5 · 本地对话</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#e9edf3;background:#10141c;font-size:15px}*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;min-height:100vh;display:flex;flex-direction:column;padding:26px 22px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #29313f;padding-bottom:20px}h1{font-size:23px;margin:0 0 7px;letter-spacing:-.5px}small,.muted{color:#97a6ba}.badge{color:#a7e6c3;font-size:12px;background:#19352c;padding:4px 9px;border-radius:20px}button{font:inherit;cursor:pointer;border:1px solid #354254;background:#202b3b;color:#e9edf3;border-radius:10px;padding:10px 17px}button:hover{background:#2a3a50}button:disabled{opacity:.5;cursor:default}#messages{flex:1;padding:28px 0 18px;min-height:45vh}.welcome{margin:55px auto;text-align:center;max-width:520px}.welcome h2{font-size:26px;font-weight:550;margin:0 0 12px}.welcome p{line-height:1.8;color:#a8b6c8}.message{padding:17px 20px;margin:0 0 18px;border-radius:14px;background:#19212d;white-space:pre-wrap;line-height:1.85;overflow-wrap:anywhere}.message.user{background:#213a4b;margin-left:12%}.label{display:block;font-size:11px;letter-spacing:.08em;color:#93a7be;font-weight:650;margin-bottom:5px}.composer{position:sticky;bottom:0;background:linear-gradient(transparent,#10141c 12%);padding-top:18px;padding-bottom:6px}textarea{width:100%;resize:vertical;min-height:100px;max-height:230px;font:inherit;line-height:1.6;color:#f1f5fa;background:#1a2330;border:1px solid #364359;border-radius:14px;padding:15px;outline:none}textarea:focus{border-color:#7dbeb7}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:11px}.actions{display:flex;gap:8px}#send{background:#79cbbb;color:#102620;border-color:#79cbbb;font-weight:650}#stop{display:none}.status{font-size:12px;min-height:23px;margin-top:12px;color:#9bb0c9}.error{color:#ffb7a7}label{display:flex;align-items:center;gap:7px;font-size:12px;color:#a9b7ca}footer{font-size:11px;color:#738398;margin-top:7px}input{accent-color:#79cbbb}@media(max-width:550px){main{padding:18px 13px}header{align-items:flex-start}h1{font-size:20px}.message.user{margin-left:5%}.welcome h2{font-size:22px}header button{padding:8px 11px}.toolbar{align-items:flex-start}footer{line-height:1.7}}
+</style>
+<main>
+<header><div><h1>Qwen3.5 <span style="font-weight:400;color:#91a4bb">/ 2B</span></h1><small>RK3588 本地对话</small> <span class="badge">NPU 加速</span></div><button id="reset">新建对话</button></header>
+<section id="messages"><div class="welcome"><h2>有什么想聊的？</h2><p>用中文提问、整理思路，或让模型帮你解释代码。<br>模型在你的盒子上运行，回答时无需联网。</p></div></section>
+<form class="composer" id="form"><textarea id="prompt" maxlength="4000" placeholder="输入问题，Enter 发送，Shift + Enter 换行" aria-label="输入问题" required></textarea><div class="toolbar"><label><input id="thinking" type="checkbox">深度思考（较慢）</label><div class="actions"><button type="button" id="stop">停止</button><button id="send" type="submit">发送 ↗</button></div></div><div id="status" class="status" aria-live="polite">正在检查模型状态…</div><footer>上下文上限 2048 token · 本页对话刷新后清空 · 模型回答可能有误，请核对重要信息。</footer></form>
+</main>
+<script>
+const $=s=>document.querySelector(s),messages=$('#messages'),status=$('#status');
+let history=[],busy=false,controller=null;
+function note(text,error=false){status.textContent=text;status.classList.toggle('error',error)}
+function setBusy(value){busy=value;$('#send').disabled=value;$('#reset').disabled=value;$('#thinking').disabled=value;$('#stop').style.display=value?'block':'none'}
+function bubble(role,text=''){const welcome=messages.querySelector('.welcome');if(welcome)welcome.remove();const item=document.createElement('div');item.className='message '+role;const label=document.createElement('span');label.className='label';label.textContent=role==='user'?'你':'QWEN3.5';const body=document.createElement('div');body.textContent=text;item.append(label,body);messages.append(item);return body}
+function scrollDown(){window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})}
+$('#reset').onclick=()=>{history=[];messages.replaceChildren();note('已新建对话');$('#prompt').focus()};
+$('#stop').onclick=()=>controller?.abort();
+$('#prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!busy)$('#form').requestSubmit()}};
+$('#form').onsubmit=async e=>{
+ e.preventDefault();if(busy)return;const prompt=$('#prompt').value.trim();if(!prompt)return;
+ const requestHistory=[...history,{role:'user',content:prompt}];bubble('user',prompt);const reply=bubble('assistant','正在思考…');$('#prompt').value='';setBusy(true);note('正在生成回答…');scrollDown();controller=new AbortController();let answer='',metrics=null,finish=null;
+ try{
+  const response=await fetch('/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'qwen3.5-2b',messages:requestHistory,stream:true,max_tokens:$('#thinking').checked?1024:512,enable_thinking:$('#thinking').checked}),signal:controller.signal});
+  if(!response.ok){const err=await response.json();throw Error(err.error?.message||'请求失败')}
+  const reader=response.body.getReader(),decoder=new TextDecoder();let buffer='';
+  while(true){const {value,done}=await reader.read();if(done)break;buffer+=decoder.decode(value,{stream:true});let split;
+   while((split=buffer.indexOf('\n\n'))>=0){const frame=buffer.slice(0,split);buffer=buffer.slice(split+2);for(const line of frame.split('\n')){if(!line.startsWith('data: '))continue;const raw=line.slice(6);if(raw==='[DONE]')continue;const data=JSON.parse(raw);if(data.error)throw Error(data.error.message);const piece=data.choices?.[0]?.delta?.content;if(piece){answer+=piece;reply.textContent=answer;scrollDown()}if(data.metrics)metrics=data.metrics;if(data.choices?.[0]?.finish_reason)finish=data.choices[0].finish_reason;}}
+  }
+  if(!answer)throw Error('模型没有返回文字，请重试。');history=[...requestHistory,{role:'assistant',content:answer}];
+  const speed=metrics?.tokens_per_second,first=metrics?.first_token_s;note((finish==='length'?'已达到本次回答长度上限':'回答完成')+(speed?' · '+speed.toFixed(1)+' token/s':'')+(first?' · 首字 '+first.toFixed(2)+' 秒':''));
+ }catch(error){if(error.name==='AbortError'){note('已停止生成');if(answer)history=[...requestHistory,{role:'assistant',content:answer}];else reply.textContent='已停止。'}else{note(error.message,true);if(!answer)reply.textContent=error.message;$('#prompt').value=prompt}}
+ finally{setBusy(false);controller=null;$('#prompt').focus()}
+};
+fetch('/api/status').then(r=>r.json()).then(data=>note(data.busy?'模型正在回答其他请求':'模型就绪 · 可以开始对话')).catch(()=>note('暂时无法连接模型，请稍后刷新。',true));
+</script>
+</html>

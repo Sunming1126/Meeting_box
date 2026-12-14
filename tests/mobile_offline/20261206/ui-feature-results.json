@@ -1,0 +1,33 @@
+{
+  "unified": {
+    "bundledInstallMs": 10693,
+    "bundledModelRepair": true,
+    "threeTabs": true,
+    "samePreparation": true,
+    "offlineRecordPauseStop": true,
+    "privateNotesRetained": true,
+    "searchAndReopen": true,
+    "physicalArmPhoneTested": false
+  },
+  "review": {
+    "segments": 6,
+    "realPhoneAsr": true,
+    "fixtureInjection": true,
+    "rawRetained": true,
+    "editStarNoteUi": true,
+    "glossaryPreviewApplyUndoUi": true,
+    "snapshotEvidenceUi": true,
+    "sentenceReplayUi": true,
+    "boxInferenceTested": false
+  },
+  "collaboration": {
+    "realPythonProtocol": true,
+    "modelInference": false,
+    "invitationCreated": true,
+    "sharedPreparation": true,
+    "roomAccepted": true,
+    "hostEndMemberLeave": true,
+    "accountIsolation": true,
+    "productionBoxTouched": false
+  }
+}

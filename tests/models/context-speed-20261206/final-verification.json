@@ -1,0 +1,8 @@
+{
+  "completedTrials": 24,
+  "sameInputHashes": true,
+  "samePairedOutputLengths": true,
+  "maxAbsoluteTotalTimeChangePercent": 0.8996656685305693,
+  "productionRestoredContext": 2048,
+  "productionDockerHealthy": true
+}

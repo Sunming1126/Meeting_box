@@ -1,0 +1,8 @@
+{
+  "host": "47.104.9.105",
+  "port": 22,
+  "login": "rkbox",
+  "target": "sinz01\nsinz\naarch64",
+  "password_login": true,
+  "interactive_shell": true
+}

@@ -1,0 +1,35 @@
+{
+  "context": 16384,
+  "requestBytes": 18288,
+  "response": {
+    "id": "chatcmpl-a0fbcc7e45d84130acbca69c",
+    "object": "chat.completion",
+    "created": 1742616679,
+    "model": "qwen3.5-2b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"code\": \"MANGO72\",\n  \"budget\": \"7319\",\n  \"owner\": \"沈岚\",\n  \"due\": \"12 月 18 日\"\n}"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3967,
+      "completion_tokens": 50,
+      "total_tokens": 4017
+    },
+    "metrics": {
+      "prefill_ms": 35937.82421875,
+      "prompt_tokens": 3967,
+      "generate_ms": 8672.671875,
+      "completion_tokens": 50,
+      "memory_mb": 2421.2734375,
+      "first_token_s": 36.009547616005875,
+      "total_s": 44.72516522399383,
+      "tokens_per_second": 5.765235987323687
+    }
+  }
+}

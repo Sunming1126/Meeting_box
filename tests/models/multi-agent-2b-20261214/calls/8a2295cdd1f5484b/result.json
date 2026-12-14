@@ -1,0 +1,22 @@
+{
+  "stage": "extract/07/format-0",
+  "key": "8a2295cdd1f5484b9198d5c95736bf02f18f798801d610a25c687d2cd12bb24b",
+  "text": "{\"facts\":[],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 671,
+    "completion_tokens": 7,
+    "total_tokens": 678
+  },
+  "metrics": {
+    "prefill_ms": 5571.5068359375,
+    "prompt_tokens": 671,
+    "generate_ms": 792.1389770507812,
+    "completion_tokens": 7,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 5.591554358999929,
+    "total_s": 6.385329871000067,
+    "tokens_per_second": 8.836833185587906
+  },
+  "finishReason": "stop",
+  "wallSeconds": 6.406000000000859
+}

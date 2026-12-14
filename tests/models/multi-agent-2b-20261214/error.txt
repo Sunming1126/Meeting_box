@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\sun\Desktop\myprojects\RK3588\tools\run_summary_multi_agent_20261214.py", line 92, in main
+    result=pipeline.run(snapshot)
+  File "C:\Users\sun\Desktop\myprojects\RK3588\apps\meeting\meeting_v2\summaries\multi_agent\orchestrator.py", line 28, in run
+    summary = self.summarizer(snapshot=snapshot, ledger=ledger, previous=summary, feedback=feedback)
+  File "C:\Users\sun\Desktop\myprojects\RK3588\apps\meeting\meeting_v2\summaries\multi_agent\test_runtime.py", line 222, in summarizer
+    proposal=self.structured('summarizer',f'summarize/{index+1:02d}',value,'SummaryProposal',check)
+  File "C:\Users\sun\Desktop\myprojects\RK3588\apps\meeting\meeting_v2\summaries\multi_agent\test_runtime.py", line 135, in structured
+    raise ValueError(stage+': '+' | '.join(errors))
+ValueError: summarize/01: Schema SummaryProposal at title: 'factIds' is a required property | Expecting ',' delimiter: line 1 column 360 (char 359)

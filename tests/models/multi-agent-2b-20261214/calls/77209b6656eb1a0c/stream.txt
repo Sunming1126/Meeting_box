@@ -1,0 +1,1 @@
+{"title":{"claimId":"C0001","text":"会议总结：短录音测试进展与发布计划调整"},"background":[],"decisions":[],"conclusion":{"overview":[],"actions":[{"factId":"F0002","text":"下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"}],"openIssues":[],"constraints":[]}}

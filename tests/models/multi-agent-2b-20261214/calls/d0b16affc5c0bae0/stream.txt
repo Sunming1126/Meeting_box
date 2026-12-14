@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0021","quote":"吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。"}]}],"relations":[]}

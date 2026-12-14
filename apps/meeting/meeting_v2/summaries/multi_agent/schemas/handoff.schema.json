@@ -1,0 +1,1206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:boxmeeting:summary-agents:1.0",
+  "title": "BoxMeeting three-agent summary handoff v1",
+  "$ref": "#/$defs/Envelope",
+  "$defs": {
+    "Segment": {
+      "type": "object",
+      "properties": {
+        "segmentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "startMs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "endMs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [
+        "segmentId",
+        "speaker",
+        "text",
+        "startMs",
+        "endMs"
+      ],
+      "additionalProperties": false
+    },
+    "Snapshot": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "meetingId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meetingDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "timezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Segment"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "sourceHash",
+        "meetingId",
+        "meetingDate",
+        "timezone",
+        "segments"
+      ],
+      "additionalProperties": false
+    },
+    "Evidence": {
+      "type": "object",
+      "properties": {
+        "evidenceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "segmentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "charStart": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "charEnd": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "evidenceId",
+        "segmentId",
+        "quote",
+        "charStart",
+        "charEnd"
+      ],
+      "additionalProperties": false
+    },
+    "Fact": {
+      "type": "object",
+      "properties": {
+        "factId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "background",
+            "decision",
+            "action",
+            "proposal",
+            "open",
+            "constraint",
+            "risk"
+          ]
+        },
+        "state": {
+          "enum": [
+            "confirmed",
+            "proposed",
+            "conditional",
+            "undetermined",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "proposedBy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "dueRaw": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "factId",
+        "kind",
+        "state",
+        "text",
+        "owner",
+        "proposedBy",
+        "dueRaw",
+        "qualifiers",
+        "evidenceIds"
+      ],
+      "additionalProperties": false
+    },
+    "Relation": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "supersedes",
+            "contradicts"
+          ]
+        },
+        "fromFactId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "toFactId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "type",
+        "fromFactId",
+        "toFactId",
+        "evidenceIds"
+      ],
+      "additionalProperties": false
+    },
+    "FactLedger": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "minItems": 0
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 0
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Relation"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "sourceHash",
+        "facts",
+        "evidence",
+        "relations"
+      ],
+      "additionalProperties": false
+    },
+    "Claim": {
+      "type": "object",
+      "properties": {
+        "claimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "factIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "claimId",
+        "text",
+        "factIds"
+      ],
+      "additionalProperties": false
+    },
+    "SummaryDraft": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ledgerHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "title": {
+          "$ref": "#/$defs/Claim"
+        },
+        "background": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "minItems": 0
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "minItems": 0
+        },
+        "conclusion": {
+          "type": "object",
+          "properties": {
+            "overview": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "factId": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "factId"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "openIssues": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "overview",
+            "actions",
+            "openIssues",
+            "constraints"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "sourceHash",
+        "ledgerHash",
+        "title",
+        "background",
+        "decisions",
+        "conclusion"
+      ],
+      "additionalProperties": false
+    },
+    "SourceQuote": {
+      "type": "object",
+      "properties": {
+        "segmentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "charStart": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "segmentId",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "Issue": {
+      "type": "object",
+      "properties": {
+        "issueId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "enum": [
+            "missing_fact",
+            "unsupported_claim",
+            "wrong_owner",
+            "wrong_deadline",
+            "proposal_as_decision",
+            "missing_qualifier",
+            "contradiction",
+            "invalid_evidence",
+            "uncertain"
+          ]
+        },
+        "target": {
+          "enum": [
+            "extractor",
+            "summarizer",
+            "both"
+          ]
+        },
+        "severity": {
+          "enum": [
+            "blocking",
+            "review"
+          ]
+        },
+        "factIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "claimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "sourceSegmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SourceQuote"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "issueId",
+        "code",
+        "target",
+        "severity",
+        "factIds",
+        "claimIds",
+        "sourceSegmentIds",
+        "explanation",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "VerificationReport": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ledgerHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "summaryHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "audits": {
+          "type": "object",
+          "properties": {
+            "sourceSegmentIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "factIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "claimIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "sourceSegmentIds",
+            "factIds",
+            "claimIds"
+          ],
+          "additionalProperties": false
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Issue"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "sourceHash",
+        "ledgerHash",
+        "summaryHash",
+        "audits",
+        "issues"
+      ],
+      "additionalProperties": false
+    },
+    "ExtractionProposal": {
+      "type": "object",
+      "properties": {
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "background",
+                  "decision",
+                  "action",
+                  "proposal",
+                  "open",
+                  "constraint",
+                  "risk"
+                ]
+              },
+              "state": {
+                "enum": [
+                  "confirmed",
+                  "proposed",
+                  "conditional",
+                  "undetermined",
+                  "rejected",
+                  "superseded"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "proposedBy": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "dueRaw": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "qualifiers": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "localId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/SourceQuote"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "kind",
+              "state",
+              "text",
+              "owner",
+              "proposedBy",
+              "dueRaw",
+              "qualifiers",
+              "localId",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "supersedes",
+                  "contradicts"
+                ]
+              },
+              "fromLocalId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "toLocalId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/SourceQuote"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "type",
+              "fromLocalId",
+              "toLocalId",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "facts",
+        "relations"
+      ],
+      "additionalProperties": false
+    },
+    "SummaryProposal": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/Claim"
+        },
+        "background": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "minItems": 0
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "minItems": 0
+        },
+        "conclusion": {
+          "type": "object",
+          "properties": {
+            "overview": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "factId": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "factId"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "openIssues": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Claim"
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "overview",
+            "actions",
+            "openIssues",
+            "constraints"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "title",
+        "background",
+        "decisions",
+        "conclusion"
+      ],
+      "additionalProperties": false
+    },
+    "VerificationProposal": {
+      "type": "object",
+      "properties": {
+        "audits": {
+          "type": "object",
+          "properties": {
+            "sourceSegmentIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "factIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "claimIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "sourceSegmentIds",
+            "factIds",
+            "claimIds"
+          ],
+          "additionalProperties": false
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Issue"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "audits",
+        "issues"
+      ],
+      "additionalProperties": false
+    },
+    "Coverage": {
+      "type": "object",
+      "properties": {
+        "requiredFactIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "coveredFactIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "missingFactIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "requiredFactIds",
+        "coveredFactIds",
+        "missingFactIds"
+      ],
+      "additionalProperties": false
+    },
+    "FinalResult": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "status": {
+          "enum": [
+            "verified_draft",
+            "needs_review",
+            "error"
+          ]
+        },
+        "ledger": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FactLedger"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "summary": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SummaryDraft"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verification": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerificationReport"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Coverage"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "message": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "code",
+                "message"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notice": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "sourceHash",
+        "status",
+        "ledger",
+        "summary",
+        "verification",
+        "coverage",
+        "error",
+        "notice"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "verified_draft"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "ledger": {
+                "$ref": "#/$defs/FactLedger"
+              },
+              "summary": {
+                "$ref": "#/$defs/SummaryDraft"
+              },
+              "verification": {
+                "$ref": "#/$defs/VerificationReport"
+              },
+              "coverage": {
+                "$ref": "#/$defs/Coverage"
+              },
+              "error": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Envelope": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "runId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "enum": [
+            "source",
+            "facts",
+            "summary",
+            "verification",
+            "final"
+          ]
+        },
+        "attempt": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "contextWindow": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "promptVersion": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "contextWindow",
+            "promptVersion"
+          ],
+          "additionalProperties": false
+        },
+        "payload": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Snapshot"
+            },
+            {
+              "$ref": "#/$defs/FactLedger"
+            },
+            {
+              "$ref": "#/$defs/SummaryDraft"
+            },
+            {
+              "$ref": "#/$defs/VerificationReport"
+            },
+            {
+              "$ref": "#/$defs/FinalResult"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "runId",
+        "stage",
+        "attempt",
+        "snapshotId",
+        "sourceHash",
+        "model",
+        "payload"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "stage": {
+                "const": "source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/Snapshot"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stage": {
+                "const": "facts"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/FactLedger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stage": {
+                "const": "summary"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/SummaryDraft"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stage": {
+                "const": "verification"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/VerificationReport"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stage": {
+                "const": "final"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": {
+                "$ref": "#/$defs/FinalResult"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

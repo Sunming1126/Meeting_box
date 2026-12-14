@@ -1,0 +1,29 @@
+{
+  "executionDate": "2026-12-12",
+  "meetingDate": "2026-12-09",
+  "model": "Qwen3.5-4B",
+  "weightBytes": 5578247044,
+  "weightSha256": "b85fa61156f5e3019291acffa4039644cb56048c86b35b99cbd32d3253203968",
+  "context": 4096,
+  "conversionLimit": 16384,
+  "nominalContext": 262144,
+  "temperature": 0.1,
+  "max_tokens": 1536,
+  "enable_thinking": false,
+  "repetitions": 1,
+  "baselineDirectory": "tests\\models\\meeting-five-person-20261209",
+  "inputSha256": "8c0bac34758f72ce2005fa11c119a5e13e939ab37c0e53d6b1e13ef804acc13a",
+  "generationStarted": true,
+  "cleanupRecord": "tests/storage/20261212/meeting-log-cleanup-20261212.json",
+  "generationFinished": true,
+  "exactMessagesMatchBaseline": true,
+  "restoredHealth": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 16384,
+    "busy": false,
+    "last_metrics": {}
+  },
+  "finalFreeBytes": 2689851392
+}

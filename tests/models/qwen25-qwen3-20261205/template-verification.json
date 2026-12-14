@@ -1,0 +1,13 @@
+{
+  "verification": "Official tokenizer templates inspected; single-turn system/user formatting compared at source level, not executed through transformers",
+  "qwen253b": "ChatML ends at assistant newline; removed Qwen3 thinking prefix",
+  "qwen317b": "ChatML ends with assistant newline plus empty think block; bridge enable_thinking=false",
+  "reference_suffix": "prompt += '<think>\\n' if thinking else '<think>\\n\\n</think>\\n\\n'",
+  "native_context_card": {
+    "qwen253b": 32768,
+    "qwen317b": 32768
+  },
+  "qwen317b_config_max_position_embeddings": 40960,
+  "configured_test_context": 2048,
+  "converted_context_publisher_declared": 4096
+}

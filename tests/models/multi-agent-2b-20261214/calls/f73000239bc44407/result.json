@@ -1,0 +1,22 @@
+{
+  "stage": "extract/03/format-0",
+  "key": "f73000239bc44407b46a778f5bba306926a62ff227b9f28675e62d6ab2a047a2",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"昨天短录音测试正常，但四十分钟以上的录音还没测完\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0009\",\"quote\":\"昨天短录音测试正常，但四十分钟以上的录音还没测完。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 951,
+    "completion_tokens": 88,
+    "total_tokens": 1039
+  },
+  "metrics": {
+    "prefill_ms": 7487.89306640625,
+    "prompt_tokens": 951,
+    "generate_ms": 10132.775390625,
+    "completion_tokens": 88,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 7.514230128001145,
+    "total_s": 17.67554253600065,
+    "tokens_per_second": 8.684688706454398
+  },
+  "finishReason": "stop",
+  "wallSeconds": 17.70299999999952
+}

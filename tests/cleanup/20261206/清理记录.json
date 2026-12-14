@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-06",
+  "removedTargets": [
+    {
+      "path": "apps/meeting_mobile/build",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\apps\\meeting_mobile\\build",
+      "bytes": 6510647557,
+      "files": 10411
+    },
+    {
+      "path": "apps/meeting_mobile/.dart_tool",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\apps\\meeting_mobile\\.dart_tool",
+      "bytes": 2712520558,
+      "files": 775
+    },
+    {
+      "path": "apps/meeting_mobile/android/.gradle",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\apps\\meeting_mobile\\android\\.gradle",
+      "bytes": 25207342,
+      "files": 16
+    },
+    {
+      "path": ".tools/dotnet10",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\.tools\\dotnet10",
+      "bytes": 3987277320,
+      "files": 9074
+    },
+    {
+      "path": ".tools/nuget",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\.tools\\nuget",
+      "bytes": 1266688161,
+      "files": 6572
+    },
+    {
+      "path": ".tools/jdk21",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\.tools\\jdk21",
+      "bytes": 344126515,
+      "files": 486
+    },
+    {
+      "path": ".tools/dotnet-home",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\.tools\\dotnet-home",
+      "bytes": 1025,
+      "files": 7
+    },
+    {
+      "path": "releases/rk3588-meeting-models.tar",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\rk3588-meeting-models.tar",
+      "bytes": 3220664320,
+      "files": 1
+    },
+    {
+      "path": "releases/rk3588-meeting-image.tar.gz",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\rk3588-meeting-image.tar.gz",
+      "bytes": 496096786,
+      "files": 1
+    },
+    {
+      "path": "releases/friend_20261127",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\friend_20261127",
+      "bytes": 617583328,
+      "files": 85
+    },
+    {
+      "path": "releases/friend_nomodel_20261127",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\friend_nomodel_20261127",
+      "bytes": 617592250,
+      "files": 90
+    },
+    {
+      "path": "downloads/research/huiyi-20261205/dotnet-sdk-10.0.404-win-x64.zip",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\downloads\\research\\huiyi-20261205\\dotnet-sdk-10.0.404-win-x64.zip",
+      "bytes": 303618098,
+      "files": 1
+    },
+    {
+      "path": "downloads/research/huiyi-20261205/microsoft-jdk-21-windows-x64.zip",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\downloads\\research\\huiyi-20261205\\microsoft-jdk-21-windows-x64.zip",
+      "bytes": 202060375,
+      "files": 1
+    },
+    {
+      "path": "downloads/research/huiyi-20261205/HuiYi-Android-x64.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\downloads\\research\\huiyi-20261205\\HuiYi-Android-x64.apk",
+      "bytes": 28160129,
+      "files": 1
+    },
+    {
+      "path": "downloads/research/huiyi-20261205/source.tar.gz",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\downloads\\research\\huiyi-20261205\\source.tar.gz",
+      "bytes": 2551244,
+      "files": 1
+    },
+    {
+      "path": "tests/mobile/emulator/RK3588_Meeting_QA.avd/snapshots",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\tests\\mobile\\emulator\\RK3588_Meeting_QA.avd\\snapshots",
+      "bytes": 2684420107,
+      "files": 2
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.0.0.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.0.0.apk",
+      "bytes": 51153636,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.0.1.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.0.1.apk",
+      "bytes": 51153692,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.1.0.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.1.0.apk",
+      "bytes": 53389653,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.2.0.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.2.0.apk",
+      "bytes": 70769839,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.3.0.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.3.0.apk",
+      "bytes": 70900911,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.3.1.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.3.1.apk",
+      "bytes": 70900911,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\盒子会议-v1.3.2.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\盒子会议-v1.3.2.apk",
+      "bytes": 70900911,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\v1.4.0\\盒子会议-v1.4.0-arm32.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\v1.4.0\\盒子会议-v1.4.0-arm32.apk",
+      "bytes": 43870951,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\v1.4.0\\盒子会议-v1.4.0-x86_64模拟器.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\v1.4.0\\盒子会议-v1.4.0-x86_64模拟器.apk",
+      "bytes": 62861409,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\v1.5.0\\盒子会议-v1.5.0-arm32.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\v1.5.0\\盒子会议-v1.5.0-arm32.apk",
+      "bytes": 205855958,
+      "files": 1
+    },
+    {
+      "path": "releases\\mobile\\v1.5.0\\盒子会议-v1.5.0-x86_64模拟器.apk",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\releases\\mobile\\v1.5.0\\盒子会议-v1.5.0-x86_64模拟器.apk",
+      "bytes": 224879184,
+      "files": 1
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Android\\bin",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Android\\bin",
+      "bytes": 110560491,
+      "files": 13
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Android\\obj",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Android\\obj",
+      "bytes": 226655207,
+      "files": 3202
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Core\\bin",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Core\\bin",
+      "bytes": 1652481,
+      "files": 7
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Core\\obj",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Core\\obj",
+      "bytes": 2596754,
+      "files": 32
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Platform.Windows\\bin",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Platform.Windows\\bin",
+      "bytes": 1747226,
+      "files": 9
+    },
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Platform.Windows\\obj",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Platform.Windows\\obj",
+      "bytes": 229130,
+      "files": 19
+    },
+    {
+      "path": "third_party\\huiyi\\tests\\HuiYi.Tests\\bin",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\tests\\HuiYi.Tests\\bin",
+      "bytes": 63858067,
+      "files": 113
+    },
+    {
+      "path": "third_party\\huiyi\\tests\\HuiYi.Tests\\obj",
+      "absolutePath": "C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\tests\\HuiYi.Tests\\obj",
+      "bytes": 1091598,
+      "files": 20
+    }
+  ],
+  "failures": [],
+  "removedLogicalBytes": 24404243124,
+  "freeDiskBefore": 29493411840,
+  "freeDiskAfter": 53962055680,
+  "retained": "current and rollback ARM64 APKs; source; models; signing files; meeting data; active emulator; old emulator userdata",
+  "resolvedNestedTargets": [
+    {
+      "path": "third_party\\huiyi\\src\\HuiYi.Android\\obj\\Debug\\net10.0-android\\android-x64\\android\\bin",
+      "error": "Cannot find path 'C:\\Users\\sun\\Desktop\\myprojects\\RK3588\\third_party\\huiyi\\src\\HuiYi.Android\\obj\\Debug\\net10.0-android\\android-x64\\android\\bin' because it does not exist.",
+      "status": "already removed with parent generated obj directory"
+    }
+  ]
+}

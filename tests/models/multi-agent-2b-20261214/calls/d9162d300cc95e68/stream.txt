@@ -1,0 +1,36 @@
+{
+  "audits": {
+    "sourceSegmentIds": [
+      "S0007",
+      "S0008",
+      "S0009",
+      "S0010",
+      "S0011",
+      "S0012"
+    ],
+    "factIds": [
+      "F0001"
+    ],
+    "claimIds": []
+  },
+  "issues": [
+    {
+      "issueId": "I0001",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0009"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：'昨天短录音测试正常，但四十分钟以上的录音还没测完'。该信息在原文 S0009 中被宋启明确陈述，且属于当前待办事项（未完成状态），不应被概括为已完成或忽略。",
+      "evidence": [
+        {
+          "segmentId": "S0009",
+          "quote": "昨天短录音测试正常，但四十分钟以上的录音还没测完。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": "1.5.0+9",
+  "apkReports": [
+    {
+      "abi": "arm64-v8a",
+      "file": "盒子会议-v1.5.0-arm64.apk",
+      "bytes": 218473054,
+      "sha256": "ff7452cf778d47d4543f06fd890501d6fac548958cfeae90f8a5550f0f0e75bc",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='2009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "onlyDeclaredAsrWeights": true
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "盒子会议-v1.5.0-arm32.apk",
+      "bytes": 205855958,
+      "sha256": "f70cc8f24f6bc5eff2d217c4717430432246d7aa0c1fe3cab91d809b55cbeaa0",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='1009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "onlyDeclaredAsrWeights": true
+    },
+    {
+      "abi": "x86_64",
+      "file": "盒子会议-v1.5.0-x86_64模拟器.apk",
+      "bytes": 224879184,
+      "sha256": "5ae8099657e953d355ad31592c6465d36fd0b1cee350e7f6594abdc44c1993d3",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='4009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "onlyDeclaredAsrWeights": true
+    }
+  ],
+  "clientTests": 17,
+  "flutterAnalyze": "passed",
+  "androidIntegration": {
+    "unified-ui-integration.log": {
+      "bundledInstallMs": 10693,
+      "bundledModelRepair": true,
+      "threeTabs": true,
+      "samePreparation": true,
+      "offlineRecordPauseStop": true,
+      "privateNotesRetained": true,
+      "searchAndReopen": true,
+      "physicalArmPhoneTested": false
+    },
+    "ui-review-integration.log": {
+      "segments": 6,
+      "realPhoneAsr": true,
+      "fixtureInjection": true,
+      "rawRetained": true,
+      "editStarNoteUi": true,
+      "glossaryPreviewApplyUndoUi": true,
+      "snapshotEvidenceUi": true,
+      "sentenceReplayUi": true,
+      "boxInferenceTested": false
+    },
+    "ui-collaboration-integration.log": {
+      "realPythonProtocol": true,
+      "modelInference": false,
+      "invitationCreated": true,
+      "sharedPreparation": true,
+      "roomAccepted": true,
+      "hostEndMemberLeave": true,
+      "accountIsolation": true,
+      "productionBoxTouched": false
+    }
+  },
+  "emulator": "RK3588_HuiYi_QA / emulator-5556",
+  "speechRecognition": "bundled SenseVoice INT8 + Silero VAD, segmented offline, not native streaming",
+  "physicalArmPhoneTested": false,
+  "productionBox": "unchanged Qwen3.5-2B / context16384; no container replacement",
+  "releaseColdLaunch": {
+    "version": "1.5.0+9",
+    "emulator": "emulator-5556",
+    "signedReleaseInstalled": true,
+    "coldLaunch": true,
+    "threeTabsAccessible": true,
+    "offlineStartEnabled": true,
+    "screenshots": [
+      "ui-release-home.png",
+      "ui-release-meetings.png",
+      "ui-release-profile.png",
+      "ui-release-preparation.png"
+    ],
+    "physicalArmPhoneTested": false
+  }
+}

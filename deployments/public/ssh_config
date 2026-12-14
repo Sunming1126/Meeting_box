@@ -1,0 +1,17 @@
+Host meeting-relay
+ HostName 47.104.9.105
+ User box-access
+ IdentityFile "C:/Users/sun/Desktop/myprojects/RK3588/.secrets/box_ssh"
+ UserKnownHostsFile "C:/Users/sun/Desktop/myprojects/RK3588/.secrets/ssh_known_hosts"
+ StrictHostKeyChecking yes
+ IdentitiesOnly yes
+Host rk3588-box
+ HostName 127.0.0.1
+ Port 22222
+ User sinz
+ HostKeyAlias rk3588-box
+ IdentityFile "C:/Users/sun/Desktop/myprojects/RK3588/.secrets/box_ssh"
+ UserKnownHostsFile "C:/Users/sun/Desktop/myprojects/RK3588/.secrets/ssh_known_hosts"
+ StrictHostKeyChecking yes
+ IdentitiesOnly yes
+ ProxyCommand ssh -F "C:/Users/sun/Desktop/myprojects/RK3588/deployments/public/ssh_config" -W %h:%p meeting-relay

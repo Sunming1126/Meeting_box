@@ -1,0 +1,22 @@
+{
+  "stage": "extract/02b/format-0",
+  "key": "124c672926ecab63255cd72e7a1c0939b1c59a34ff7039abe76df786a5a30995",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0006\",\"quote\":\"孟然：补充一下目标用户。第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 848,
+    "completion_tokens": 113,
+    "total_tokens": 961
+  },
+  "metrics": {
+    "prefill_ms": 6824.93994140625,
+    "prompt_tokens": 848,
+    "generate_ms": 13066.1376953125,
+    "completion_tokens": 113,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 6.846818463000091,
+    "total_s": 19.94954492099896,
+    "tokens_per_second": 8.648309288868045
+  },
+  "finishReason": "stop",
+  "wallSeconds": 19.98399999999856
+}

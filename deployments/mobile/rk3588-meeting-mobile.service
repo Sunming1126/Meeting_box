@@ -1,0 +1,17 @@
+[Unit]
+Description=Prototype LAN meeting API for mobile clients
+After=docker.service
+Requires=docker.service
+
+[Service]
+ExecStart=/usr/bin/python3 /home/sinz/meeting-app/mobile_gateway.py
+Restart=on-failure
+RestartSec=3
+User=sinz
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

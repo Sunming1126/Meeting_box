@@ -1,0 +1,20 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/Qwen3-1.7B_RK3588_w8a8.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 4096, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: qwen3-1.7b / RK3588 NPU / context=4096
+127.0.0.1 - - [21/Mar/2025 04:34:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 04:34:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5512.36279296875, "prompt_tokens": 893, "generate_ms": 21623.8125, "completion_tokens": 120, "memory_mb": 2301.03125, "first_token_s": 5.594583903963212, "total_s": 27.2564245989779, "tokens_per_second": 5.549437685884485}
+127.0.0.1 - - [21/Mar/2025 04:34:55] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5745.97802734375, "prompt_tokens": 903, "generate_ms": 18516.46875, "completion_tokens": 104, "memory_mb": 2301.81640625, "first_token_s": 5.802793339011259, "total_s": 24.35306557401782, "tokens_per_second": 5.616621689813291}
+127.0.0.1 - - [21/Mar/2025 04:35:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5508.5419921875, "prompt_tokens": 893, "generate_ms": 21408.12890625, "completion_tokens": 120, "memory_mb": 2302.0234375, "first_token_s": 5.549936762021389, "total_s": 26.997778286982793, "tokens_per_second": 5.605347413849259}
+127.0.0.1 - - [21/Mar/2025 04:35:47] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5747.84423828125, "prompt_tokens": 903, "generate_ms": 18374.869140625, "completion_tokens": 104, "memory_mb": 2302.02734375, "first_token_s": 5.798670635034796, "total_s": 24.20650554203894, "tokens_per_second": 5.65990425314466}

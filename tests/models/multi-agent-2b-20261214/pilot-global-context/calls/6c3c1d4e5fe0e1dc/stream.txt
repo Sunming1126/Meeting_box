@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"action","state":"undetermined","text":"孟然负责收集名单，明天下午五点前发给大家","owner":"孟然","proposedBy":"吴桐","dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0016","quote":"孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。"}]}],"relations":[]}

@@ -1,0 +1,5 @@
+db51bb3bf432441c9efa21c34d5431a8b32c8d7eea59d28d5ebeef71c65b18ff  llm/qwen3.5-2b_w8a8_rk3588.rkllm
+9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6  asr/silero_vad.onnx
+c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51  asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/model.int8.onnx
+f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc  asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/tokens.txt
+a35ebf52fd3ce5f1469b2a36158dba761bc47b973ea3382b3186ca15b1f5af28  asr/mobile/silero_vad.onnx

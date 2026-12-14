@@ -1,0 +1,8 @@
+healthy
+
+{"status": "ready", "asr": "SenseVoice INT8 CPU", "speaker_recognition": false, "service": "rk3588-meeting", "auth_required": true, "groups": true, "group_audio_ws": true, "group_audio_fallback": true}
+
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   44G   11G   81% /
+

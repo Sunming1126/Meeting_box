@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://huggingface.co/t-firefly/qwen3.5-2b-rkllm-rk3588/resolve/5d549dda8fb76e35b0b07ae243ef932b20b81708/qwen3.5-2b_w8a8_rk3588.rkllm",
+    "status": 200,
+    "method": "HEAD"
+  },
+  {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+    "status": 200,
+    "method": "HEAD"
+  },
+  {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+    "status": 200,
+    "method": "HEAD"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "id": "chatcmpl-a06d77e421ea40b790e46b25",
+  "object": "chat.completion",
+  "created": 1742299729,
+  "model": "qwen3.5-4b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "测试通过"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 2,
+    "total_tokens": 19
+  },
+  "metrics": {
+    "prefill_ms": 931.416015625,
+    "prompt_tokens": 17,
+    "generate_ms": 618.7630004882812,
+    "completion_tokens": 2,
+    "memory_mb": 4820.6796875,
+    "first_token_s": 0.954572921997169,
+    "total_s": 1.572590889998537,
+    "tokens_per_second": 3.232255319761767
+  }
+}

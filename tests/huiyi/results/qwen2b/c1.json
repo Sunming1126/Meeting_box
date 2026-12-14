@@ -1,0 +1,328 @@
+{
+  "model": "qwen2b",
+  "case": "c1",
+  "session_id": "huiyi-repro-qwen2b-c1",
+  "context": 4096,
+  "client_status": "displayed",
+  "ui_seconds": 142.6720000000205,
+  "session": {
+    "id": "huiyi-repro-qwen2b-c1",
+    "title": "qwen2b · 明确决议",
+    "startedAt": "2026-12-02T06:00:00Z",
+    "endedAt": "2026-12-02T06:00:53Z",
+    "lines": [
+      {
+        "id": "L1",
+        "t": 0,
+        "speaker": "them",
+        "src": "本次确定先交付安卓版本，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 3.5
+      },
+      {
+        "id": "L2",
+        "t": 4,
+        "speaker": "them",
+        "src": "iOS后续安排。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 7.5
+      },
+      {
+        "id": "L3",
+        "t": 8,
+        "speaker": "them",
+        "src": "我负责语音转写，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 11.5
+      },
+      {
+        "id": "L4",
+        "t": 12,
+        "speaker": "them",
+        "src": "本周五提交测试结果。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 15.5
+      },
+      {
+        "id": "L5",
+        "t": 16,
+        "speaker": "them",
+        "src": "我负责安卓界面，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 19.5
+      },
+      {
+        "id": "L6",
+        "t": 20,
+        "speaker": "them",
+        "src": "下周二交付安装包。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 23.5
+      },
+      {
+        "id": "L7",
+        "t": 24,
+        "speaker": "them",
+        "src": "预算上限是3000元，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 27.5
+      },
+      {
+        "id": "L8",
+        "t": 28,
+        "speaker": "them",
+        "src": "不是5000元。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 31.5
+      },
+      {
+        "id": "L9",
+        "t": 32,
+        "speaker": "them",
+        "src": "所有录音与文字只在盒子本地处理，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 35.5
+      },
+      {
+        "id": "L10",
+        "t": 36,
+        "speaker": "them",
+        "src": "不上传云端。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 39.5
+      },
+      {
+        "id": "L11",
+        "t": 40,
+        "speaker": "them",
+        "src": "声纹识别暂不开发。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 43.5
+      },
+      {
+        "id": "L12",
+        "t": 44,
+        "speaker": "them",
+        "src": "下次会议时间尚未确定。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 47.5
+      }
+    ],
+    "hasAudio": false,
+    "notes": {
+      "title": "2026年12月2日安卓版本交付会议",
+      "summary": "会议确定了安卓版本的交付计划，明确了预算限制、本地存储要求及语音识别功能暂缓。王芳负责安卓界面开发并承诺下周二交付安装包，李明负责测试并在本周五提交结果。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "版本交付计划",
+          "summary": "确定了安卓版本先交付、iOS后续安排及具体时间节点。",
+          "points": [
+            "安卓版本先于iOS交付",
+            "iOS后续安排待定",
+            "下周二交付安装包"
+          ],
+          "pointTimes": [
+            0,
+            4,
+            20
+          ]
+        },
+        {
+          "start": 0,
+          "title": "预算与存储要求",
+          "summary": "明确了3000元的预算上限及数据本地化处理策略。",
+          "points": [
+            "预算上限为3000元",
+            "录音与文字仅本地处理"
+          ],
+          "pointTimes": [
+            24,
+            32
+          ]
+        },
+        {
+          "start": 0,
+          "title": "功能开发进度",
+          "summary": "确定了声纹识别暂缓、测试提交时间及负责人分工。",
+          "points": [
+            "声纹识别暂不开发",
+            "本周五提交测试结果"
+          ],
+          "pointTimes": [
+            40,
+            44
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "安卓版本下周二交付",
+          "support": 0
+        },
+        {
+          "text": "预算上限3000元",
+          "support": 0
+        },
+        {
+          "text": "声纹识别暂缓开发",
+          "support": 0
+        },
+        {
+          "text": "测试本周五提交",
+          "support": 0
+        }
+      ],
+      "todos": [
+        {
+          "text": "王芳完成安卓界面开发",
+          "owner": "王芳",
+          "due": "12月14日（周三）",
+          "support": 1,
+          "t": 20
+        },
+        {
+          "text": "李明提交测试结果",
+          "owner": "李明",
+          "due": "12月7日（周三）",
+          "support": 1,
+          "t": 44
+        }
+      ],
+      "terms": [],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "安卓版本下周二交付",
+              "support": 0
+            },
+            {
+              "text": "预算上限3000元",
+              "support": 0
+            },
+            {
+              "text": "声纹识别暂缓开发",
+              "support": 0
+            },
+            {
+              "text": "测试本周五提交",
+              "support": 0
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "王芳完成安卓界面开发",
+              "owner": "王芳",
+              "due": "12月14日（周三）",
+              "support": 1,
+              "t": 20
+            },
+            {
+              "text": "李明提交测试结果",
+              "owner": "李明",
+              "due": "12月7日（周三）",
+              "support": 1,
+              "t": 44
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 12,
+      "updatedAt": "2026-12-05T12:20:01Z",
+      "final": true
+    },
+    "renamed": true,
+    "templateId": "general",
+    "voiceNames": {
+      "1": "张伟",
+      "2": "李明",
+      "3": "王芳"
+    }
+  },
+  "ui_text": [
+    "qwen2b · 明确决议",
+    "✎",
+    "2026年12月2日 14:00 · 时长 1 分钟 · 12 句",
+    "AI 追问",
+    "导出 ▾",
+    "发言人 · 3 人",
+    "  张伟、李明、王芳",
+    "›",
+    "仅姓名 ▾",
+    "模板",
+    "通用会议（默认）",
+    "▾",
+    "重新整理纪要",
+    "纪要",
+    "逐字稿",
+    "我的笔记",
+    "添加",
+    "记下你的重点或待确认问题，AI 整理纪要时会优先纳入。",
+    "会议截图",
+    "＋ 添加",
+    "截取会议画面（PPT / 流程图），可选 AI 识图融合进纪要",
+    "概要",
+    "会议确定了安卓版本的交付计划，明确了预算限制、本地存储要求及语音识别功能暂缓。王芳负责安卓界面开发并承诺下周二交付安装包，李明负责测试并在本周五提交结果。",
+    "3 个议题",
+    "4 项结论",
+    "2 项待办",
+    "2 项有截止日期",
+    "议题",
+    "3",
+    "14:00",
+    "版本交付计划",
+    "确定了安卓版本先交付、iOS后续安排及具体时间节点。",
+    "安卓版本先于iOS交付",
+    "14:00",
+    "iOS后续安排待定",
+    "14:00",
+    "下周二交付安装包",
+    "14:00",
+    "14:00",
+    "预算与存储要求",
+    "明确了3000元的预算上限及数据本地化处理策略。",
+    "预算上限为3000元",
+    "14:00"
+  ],
+  "client_log": "20:17:43.405 updates: up to date (0.6.4)\n20:20:01.988 ai: ollama Notes ok 136642 ms\n20:20:02.096 notes: final update 12 new lines → 3 topics in 136 s\n",
+  "request_files": [
+    "1796473202247504300-007.json"
+  ],
+  "app": "HuiYi original v0.6.4 source build",
+  "template": "general",
+  "temperature": 0.2
+}

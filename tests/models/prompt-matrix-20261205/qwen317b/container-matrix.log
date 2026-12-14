@@ -1,0 +1,28 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/Qwen3-1.7B_RK3588_w8a8.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 4096, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: qwen3-1.7b / RK3588 NPU / context=4096
+127.0.0.1 - - [21/Mar/2025 04:07:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 04:07:20] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 3578.15087890625, "prompt_tokens": 601, "generate_ms": 47550.8828125, "completion_tokens": 272, "memory_mb": 2300.63671875, "first_token_s": 3.656747375964187, "total_s": 51.30292173899943, "tokens_per_second": 5.720188226000667}
+127.0.0.1 - - [21/Mar/2025 04:08:11] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 3547.344970703125, "prompt_tokens": 598, "generate_ms": 14981.2939453125, "completion_tokens": 88, "memory_mb": 2301.52734375, "first_token_s": 3.6014328180463053, "total_s": 18.613568378030322, "tokens_per_second": 5.873991947640433}
+127.0.0.1 - - [21/Mar/2025 04:08:30] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5786.01806640625, "prompt_tokens": 912, "generate_ms": 39390.8828125, "completion_tokens": 217, "memory_mb": 2301.89453125, "first_token_s": 5.8257349109626375, "total_s": 45.28897068195511, "tokens_per_second": 5.508888973951579}
+127.0.0.1 - - [21/Mar/2025 04:09:15] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5755.0068359375, "prompt_tokens": 909, "generate_ms": 13399.7802734375, "completion_tokens": 76, "memory_mb": 2301.953125, "first_token_s": 5.800474910996854, "total_s": 19.22476930898847, "tokens_per_second": 5.6717347933425035}
+127.0.0.1 - - [21/Mar/2025 04:09:34] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 3542.444091796875, "prompt_tokens": 601, "generate_ms": 40590.16015625, "completion_tokens": 235, "memory_mb": 2301.96875, "first_token_s": 3.593129410990514, "total_s": 44.266877126006875, "tokens_per_second": 5.789580506590219}
+127.0.0.1 - - [21/Mar/2025 04:10:18] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 3535.952880859375, "prompt_tokens": 598, "generate_ms": 36233.63671875, "completion_tokens": 210, "memory_mb": 2301.96875, "first_token_s": 3.5860372579772957, "total_s": 39.892386198975146, "tokens_per_second": 5.795719641118173}
+127.0.0.1 - - [21/Mar/2025 04:10:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5755.11083984375, "prompt_tokens": 912, "generate_ms": 39126.25390625, "completion_tokens": 217, "memory_mb": 2302.09765625, "first_token_s": 5.8061835240223445, "total_s": 45.003762203035876, "tokens_per_second": 5.54614813163436}
+127.0.0.1 - - [21/Mar/2025 04:11:43] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 5717.02001953125, "prompt_tokens": 909, "generate_ms": 13564.6494140625, "completion_tokens": 76, "memory_mb": 2302.125, "first_token_s": 5.771159580966923, "total_s": 19.36089766898658, "tokens_per_second": 5.602798692401931}

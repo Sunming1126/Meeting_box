@@ -1,0 +1,15 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/qwen3.5-2b_w8a8_rk3588.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 16384, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Using mrope
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: qwen3.5-2b / RK3588 NPU / context=4096
+127.0.0.1 - - [25/Mar/2025 06:35:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [25/Mar/2025 06:36:00] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 14847.8681640625, "prompt_tokens": 1647, "generate_ms": 204477.0, "completion_tokens": 1085, "memory_mb": 2270.515625, "first_token_s": 14.878740489017218, "total_s": 219.70828195905779, "tokens_per_second": 5.306220259491288}

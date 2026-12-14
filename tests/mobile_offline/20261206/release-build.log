@@ -1,0 +1,72 @@
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+Running Gradle task 'assembleRelease'...                        
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/sun/.gradle/wrapper/dists/gradle-9.1.0-all/7wzd0jkjit61aq2p43wpjgij9/gradle-9.1.0/lib/native-platform-0.22-milestone-28.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.wasm" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-asr.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-tts.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-vad.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-kws.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-punctuation.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speaker-diarization.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speech-enhancement.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-forced-aligner.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 2952 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 4724 bytes (98.2% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+C:\Users\sun\Desktop\myprojects\RK3588\apps\meeting_mobile\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java:24: 错误: 程序包dev.flutter.plugins.integration_test不存在
+      flutterEngine.getPlugins().add(new dev.flutter.plugins.integration_test.IntegrationTestPlugin());
+                                                                             ^
+1 个错误
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileReleaseJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  C:\Users\sun\Desktop\myprojects\RK3588\apps\meeting_mobile\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java:24: 错误: 程序包dev.flutter.plugins.integration_test不存在
+        flutterEngine.getPlugins().add(new dev.flutter.plugins.integration_test.IntegrationTestPlugin());
+                                                                               ^
+  1 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+BUILD FAILED in 54s
+Running Gradle task 'assembleRelease'...                           55.0s
+Gradle task assembleRelease failed with exit code 1

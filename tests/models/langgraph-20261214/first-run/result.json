@@ -1,0 +1,289 @@
+{
+  "formatVersion": 2,
+  "pipeline": "langgraph",
+  "status": "needs_review",
+  "summary": "# 会议纪要\n\n> 有待核对的事实或原文范围。\n\n## 会议背景\n- 吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。\n- 宋启提到测试设备情况，吴桐指出预算未批准且暂不采购数量，郑远提出云端识别作为备选方案，孟然表示脱敏材料尚未准备好。\n\n## 会议结论",
+  "title": "会议纪要",
+  "background": [
+    "吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。",
+    "宋启提到测试设备情况，吴桐指出预算未批准且暂不采购数量，郑远提出云端识别作为备选方案，孟然表示脱敏材料尚未准备好。"
+  ],
+  "decisions": [],
+  "conclusion": {
+    "overview": [],
+    "openIssues": [],
+    "constraints": [],
+    "actions": []
+  },
+  "items": [
+    {
+      "kind": "info",
+      "text": "吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。",
+      "owner": null,
+      "dueRaw": null,
+      "due": null,
+      "needsReview": false,
+      "evidence": [
+        {
+          "segmentId": "S0001"
+        }
+      ],
+      "factId": "B1F1",
+      "qualifiers": [],
+      "state": "confirmed"
+    },
+    {
+      "kind": "info",
+      "text": "宋启提到测试设备情况，吴桐指出预算未批准且暂不采购数量，郑远提出云端识别作为备选方案，孟然表示脱敏材料尚未准备好。",
+      "owner": null,
+      "dueRaw": null,
+      "due": null,
+      "needsReview": false,
+      "evidence": [
+        {
+          "segmentId": "S0020"
+        },
+        {
+          "segmentId": "S0021"
+        },
+        {
+          "segmentId": "S0022"
+        },
+        {
+          "segmentId": "S0023"
+        }
+      ],
+      "factId": "B6F1",
+      "qualifiers": [],
+      "state": "confirmed"
+    }
+  ],
+  "formatVersionNote": "items字段保持v1结构；四部分结构与行动表为v2新增",
+  "issues": [
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B2",
+      "segmentIds": [
+        "S0006",
+        "S0007",
+        "S0008"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0006",
+          "charStart": 0,
+          "charEnd": 59
+        },
+        {
+          "segmentId": "S0007",
+          "charStart": 0,
+          "charEnd": 74
+        },
+        {
+          "segmentId": "S0008",
+          "charStart": 0,
+          "charEnd": 64
+        }
+      ],
+      "issues": [
+        {
+          "issueId": "I0001",
+          "code": "missing_fact",
+          "target": "extractor",
+          "severity": "blocking",
+          "factIds": [],
+          "claimIds": [],
+          "sourceSegmentIds": [
+            "L6"
+          ],
+          "explanation": "会议记录遗漏了关于“第一批目标用户”的具体描述。原文中孟然明确提到‘第一批主要是研发小组和项目经理’，但事实提取器未将该信息提取为正式事实。",
+          "evidence": [
+            {
+              "segmentId": "L6",
+              "quote": "孟然：补充一下目标用户。第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B3",
+      "segmentIds": [
+        "S0009",
+        "S0010",
+        "S0011",
+        "S0012"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0009",
+          "charStart": 0,
+          "charEnd": 69
+        },
+        {
+          "segmentId": "S0010",
+          "charStart": 0,
+          "charEnd": 50
+        },
+        {
+          "segmentId": "S0011",
+          "charStart": 0,
+          "charEnd": 60
+        },
+        {
+          "segmentId": "S0012",
+          "charStart": 0,
+          "charEnd": 45
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "Invalid issue target for this node"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B4",
+      "segmentIds": [
+        "S0013",
+        "S0014",
+        "S0015"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0013",
+          "charStart": 0,
+          "charEnd": 80
+        },
+        {
+          "segmentId": "S0014",
+          "charStart": 0,
+          "charEnd": 52
+        },
+        {
+          "segmentId": "S0015",
+          "charStart": 0,
+          "charEnd": 46
+        }
+      ],
+      "issues": [
+        {
+          "issueId": "I0001",
+          "code": "missing_fact",
+          "target": "extractor",
+          "severity": "blocking",
+          "factIds": [],
+          "claimIds": [],
+          "sourceSegmentIds": [
+            "L13"
+          ],
+          "explanation": "会议记录中明确确认了'下一阶段先做 12 人的内部试点，不对外发布'这一决议（segmentId: L13），但事实提取器（factId: B4F1）未将该事实从原文中提取出来。",
+          "evidence": [
+            {
+              "segmentId": "L13",
+              "quote": "今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B5",
+      "segmentIds": [
+        "S0016",
+        "S0017",
+        "S0018",
+        "S0019"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0016",
+          "charStart": 0,
+          "charEnd": 63
+        },
+        {
+          "segmentId": "S0017",
+          "charStart": 0,
+          "charEnd": 35
+        },
+        {
+          "segmentId": "S0018",
+          "charStart": 0,
+          "charEnd": 63
+        },
+        {
+          "segmentId": "S0019",
+          "charStart": 0,
+          "charEnd": 57
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "Incomplete audit coverage or unknown IDs"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B7",
+      "segmentIds": [
+        "S0024",
+        "S0025",
+        "S0026"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0024",
+          "charStart": 0,
+          "charEnd": 56
+        },
+        {
+          "segmentId": "S0025",
+          "charStart": 0,
+          "charEnd": 17
+        },
+        {
+          "segmentId": "S0026",
+          "charStart": 0,
+          "charEnd": 30
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "模型返回的纪要 JSON 无效"
+        }
+      ]
+    },
+    {
+      "code": "invalid_draft",
+      "explanation": "Action cited an unconfirmed task"
+    }
+  ],
+  "notice": "AI草稿，核验发现问题，请结合原文核对；引用存在不等于事实已核实",
+  "stats": {
+    "wallSeconds": -54977044.08,
+    "calls": 28
+  },
+  "claims": [
+    {
+      "section": "background",
+      "text": "吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。",
+      "factIds": [
+        "B1F1"
+      ]
+    },
+    {
+      "section": "background",
+      "text": "宋启提到测试设备情况，吴桐指出预算未批准且暂不采购数量，郑远提出云端识别作为备选方案，孟然表示脱敏材料尚未准备好。",
+      "factIds": [
+        "B6F1"
+      ]
+    }
+  ]
+}

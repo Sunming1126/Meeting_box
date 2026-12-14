@@ -1,0 +1,175 @@
+{
+  "model": "qwen253b",
+  "case": "c1",
+  "session_id": "huiyi-repro-qwen253b-c1",
+  "context": 4096,
+  "client_status": "client_failed",
+  "ui_seconds": 183.75,
+  "session": {
+    "id": "huiyi-repro-qwen253b-c1",
+    "title": "qwen253b · 明确决议",
+    "startedAt": "2026-12-02T06:00:00Z",
+    "endedAt": "2026-12-02T06:00:53Z",
+    "lines": [
+      {
+        "id": "L1",
+        "t": 0.0,
+        "end": 3.5,
+        "speaker": "them",
+        "src": "本次确定先交付安卓版本，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L2",
+        "t": 4.0,
+        "end": 7.5,
+        "speaker": "them",
+        "src": "iOS后续安排。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L3",
+        "t": 8.0,
+        "end": 11.5,
+        "speaker": "them",
+        "src": "我负责语音转写，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2
+      },
+      {
+        "id": "L4",
+        "t": 12.0,
+        "end": 15.5,
+        "speaker": "them",
+        "src": "本周五提交测试结果。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2
+      },
+      {
+        "id": "L5",
+        "t": 16.0,
+        "end": 19.5,
+        "speaker": "them",
+        "src": "我负责安卓界面，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3
+      },
+      {
+        "id": "L6",
+        "t": 20.0,
+        "end": 23.5,
+        "speaker": "them",
+        "src": "下周二交付安装包。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3
+      },
+      {
+        "id": "L7",
+        "t": 24.0,
+        "end": 27.5,
+        "speaker": "them",
+        "src": "预算上限是3000元，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L8",
+        "t": 28.0,
+        "end": 31.5,
+        "speaker": "them",
+        "src": "不是5000元。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L9",
+        "t": 32.0,
+        "end": 35.5,
+        "speaker": "them",
+        "src": "所有录音与文字只在盒子本地处理，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L10",
+        "t": 36.0,
+        "end": 39.5,
+        "speaker": "them",
+        "src": "不上传云端。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L11",
+        "t": 40.0,
+        "end": 43.5,
+        "speaker": "them",
+        "src": "声纹识别暂不开发。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      },
+      {
+        "id": "L12",
+        "t": 44.0,
+        "end": 47.5,
+        "speaker": "them",
+        "src": "下次会议时间尚未确定。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1
+      }
+    ],
+    "hasAudio": false,
+    "templateId": "general",
+    "voiceNames": {
+      "1": "张伟",
+      "2": "李明",
+      "3": "王芳"
+    },
+    "renamed": true
+  },
+  "ui_text": [
+    "qwen253b · 明确决议",
+    "✎",
+    "2026年12月2日 14:00 · 时长 1 分钟 · 12 句",
+    "AI 追问",
+    "导出 ▾",
+    "发言人 · 3 人",
+    "  张伟、李明、王芳",
+    "›",
+    "仅姓名 ▾",
+    "模板",
+    "通用会议（默认）",
+    "▾",
+    "生成纪要",
+    "纪要",
+    "逐字稿",
+    "我的笔记",
+    "添加",
+    "记下你的重点或待确认问题，AI 整理纪要时会优先纳入。",
+    "会议截图",
+    "＋ 添加",
+    "截取会议画面（PPT / 流程图），可选 AI 识图融合进纪要",
+    "这场会议还没有纪要，点击「生成纪要」即可生成。"
+  ],
+  "client_log": "20:33:32.875 updates: up to date (0.6.4)\n20:36:34.742 notes: update failed WebException\n",
+  "request_files": [
+    "1796474248205678400-015.json"
+  ],
+  "app": "HuiYi original v0.6.4 source build",
+  "template": "general",
+  "temperature": 0.2
+}

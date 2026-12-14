@@ -1,0 +1,11 @@
+VERIFIED qwen317b
+[sPreparing to copy...[?25l[u[2KCopying from container - 0B[?25h[u[2KSuccessfully copied 13.3kB to /home/sinz/qwen25-qwen3-test-20261205/server-base.py
+[sPreparing to copy...[?25l[u[2KCopying from container - 0B[?25h[u[2KSuccessfully copied 14.3kB to /home/sinz/qwen25-qwen3-test-20261205/meeting-base.py
+[sPreparing to copy...[?25l[u[2KCopying from container - 0B[?25h[u[2KSuccessfully copied 7.68MB to /home/sinz/qwen25-qwen3-test-20261205/librkllmrt.so
+25b31fc574d0113ceea3ac8ca376ea5add97ebe42560a419caeac19bb453e412
+READY {"status": "ready", "model": "qwen3-1.7b", "backend": "RKLLM NPU", "context": 2048, "busy": false, "last_metrics": {}}
+{"model": "qwen317b", "case": "明确决议", "budget": 600, "seconds": 44.09361980500398, "finish": "stop", "speed": 5.830273141618584, "final_text": "**中文纪要**\n\n**摘要**：本次会议讨论了安卓版本的交付安排，iOS版本后续安排；语音转写由李明负责，本周五提交测试结果；安卓界面由王芳负责，下周二交付安装包；预算上限为3000元，不包含5000元；所有录音与文字仅在本地处理，不上传云端；声纹识别暂不开发；下次会议时间未明确。\n\n**已确认决议**：\n1. 安卓版本先交付，iOS版本后续安排。\n2. 李明负责语音转写，本周五提交测试结果。\n3. 王芳负责安卓界面，下周二交付安装包。\n4. 预算上限为3000元，不包含5000元。\n5. 所有录音与文字仅在本地处理，不上传云端。\n6. 声纹识别暂不开发。\n\n**待办事项**：\n- 李明：语音转写测试结果，截止时间：本周五。\n- 王芳：安卓界面交付安装包，截止时间：下周二。\n\n**未决问题**：\n- 下次会议时间未明确。"}
+{"model": "qwen317b", "case": "提议与决议区分", "budget": 600, "seconds": 34.235935607983265, "finish": "stop", "speed": 5.865964129723353, "final_text": "**中文纪要**\n\n---\n\n### **摘要**  \n本次会议讨论了上线日期、云端备份、测试负责人及预算等问题，最终决定暂缓上线日期，优先完成稳定性测试，并暂不采纳云端备份建议，继续完全离线模式。测试负责人及预算问题待下次讨论。\n\n---\n\n### **已确认决议**  \n1. 下线日期暂定为下周三。  \n2. 优先完成稳定性测试。  \n3. 暂不采纳云端备份建议，继续完全离线模式。  \n\n---\n\n### **待办事项**  \n- **测试负责人**：未明确，需下次讨论确定。  \n- **预算**：未批准，需下次讨论确认。  \n- **上线日期**：下周三，需下次会议确认。  \n\n---\n\n### **未决问题**  \n- 云端备份是否纳入后续讨论？  \n- 测试负责人及预算的具体安排？  \n- 上线日期是否可调整？"}
+rk3588-model-bench
+rk3588-model-bench
+{"production_remains_stopped": true, "models": {"qwen317b": {"status": "completed"}}, "disk_free_after": 2258296832}

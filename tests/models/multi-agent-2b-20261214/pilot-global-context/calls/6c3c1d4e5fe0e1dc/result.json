@@ -1,0 +1,22 @@
+{
+  "stage": "extract/02a/format-1",
+  "key": "6c3c1d4e5fe0e1dc31986c9853712ee77c246936dcd35a1d8eafb0ea883577d2",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"action\",\"state\":\"undetermined\",\"text\":\"孟然负责收集名单，明天下午五点前发给大家\",\"owner\":\"孟然\",\"proposedBy\":\"吴桐\",\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0016\",\"quote\":\"孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 2151,
+    "completion_tokens": 115,
+    "total_tokens": 2266
+  },
+  "metrics": {
+    "prefill_ms": 17495.939453125,
+    "prompt_tokens": 2151,
+    "generate_ms": 13815.544921875,
+    "completion_tokens": 115,
+    "memory_mb": 2468.43359375,
+    "first_token_s": 17.52789906200087,
+    "total_s": 31.380128287000844,
+    "tokens_per_second": 8.323956865278143
+  },
+  "finishReason": "stop",
+  "wallSeconds": 31.390000000001237
+}

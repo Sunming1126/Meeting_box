@@ -1,0 +1,21 @@
+{
+  "model": "Qwen2.5-3B-Instruct",
+  "native_context_card": 32768,
+  "converted_context_log": 4096,
+  "tested_context": 2048,
+  "speed_tokens_s": [
+    4.1502507443158025,
+    4.160339458890482
+  ],
+  "wall_seconds": [
+    61.51526457298314,
+    53.76472601498244
+  ],
+  "peak_runtime_report_mb": 3256.4296875,
+  "minimum_available_gib": 2.8534011840820312,
+  "review": {
+    "case1": "Preserves key facts; adds Zhang Wei confirming already confirmed budget/local processing as new todo",
+    "case2": "Invents test owner A and Monday deadline, assigns B owner selection and host budget approval, leaves rejected cloud-backup plan open"
+  },
+  "recommendation": "Do not replace current default based on these two samples"
+}

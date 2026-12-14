@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image_gen",
+  "revisionPrompt": "Edit IMAGE 1 as the TARGET. IMAGE 2 is only the reference for the already designed main Home screen. Preserve the entire three-column board, its heading, all sheet contents and all text, the middle meeting invitation screen and right member screen exactly. Make ONE consistency correction on the LEFT screen only: in the dimmed background behind the '开始会议' sheet, use the Home screen from IMAGE 2: large title 今天, small date, green connection pill as appropriate to the fictional disconnected state, and the existing white Start Meeting hero with microphone/waveform. Do not retain the two stacked large '开始会议' and '加入会议' background cards from IMAGE1. The bottom three tabs on the left must match IMAGE2: 首页 house, 会议 waveform, 我的 person, with 首页 blue. Keep the foreground preparation sheet unchanged: 产品周会 title field, optional 会议室, 参与者, 会议设备, blue 开始记录 and 查看会议邀请. Maintain exact panel geometry and premium Apple-like typography. No new features, no extra navigation, no changes to other two screens.",
+  "stateFixPrompt": "Precise UI consistency correction to this image. Change ONLY the tiny connection-status pill at the TOP RIGHT of the LEFTMOST phone, behind the dimmed sheet, beside 今天. It currently shows a green dot and 设备已连接, which contradicts the foreground sheet's 未连接. Replace that pill with a GRAY dot and exact text 未连接设备. Keep its size and position. Preserve ALL other pixels/layout and all other text as closely as possible. In particular the middle phone's green 会议设备已连接 is correct and must stay unchanged; the foreground sheet's 会议设备 未连接 must stay unchanged. Do not redraw the whole design or change the typography, screens, headings, buttons or icons.",
+  "finalArtifacts": [
+    "04-meeting-scenarios.png",
+    "05-start-join-members.png"
+  ]
+}

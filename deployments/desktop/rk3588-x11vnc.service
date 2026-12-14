@@ -1,0 +1,14 @@
+[Unit]
+Description=RK3588 desktop sharing over the USB tunnel
+After=display-manager.service
+Wants=display-manager.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/x11vnc -display :0 -auth /var/run/lightdm/root/:0 -forever -shared -localhost -listen 127.0.0.1 -rfbport 5900 -rfbauth /etc/rk3588-novnc/passwd -noxdamage -nolookup
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=graphical.target

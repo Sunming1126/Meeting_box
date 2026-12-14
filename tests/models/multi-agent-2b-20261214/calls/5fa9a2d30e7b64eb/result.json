@@ -1,0 +1,22 @@
+{
+  "stage": "extract/01/format-0",
+  "key": "5fa9a2d30e7b64eb973f7414a5129e363f1c68c2f5804f5c8c854e70e34efb89",
+  "text": "[]",
+  "usage": {
+    "prompt_tokens": 1077,
+    "completion_tokens": 1,
+    "total_tokens": 1078
+  },
+  "metrics": {
+    "prefill_ms": 8541.8818359375,
+    "prompt_tokens": 1077,
+    "generate_ms": 120.62899780273438,
+    "completion_tokens": 1,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 8.576958243000263,
+    "total_s": 8.697197572999357,
+    "tokens_per_second": 8.28988069382213
+  },
+  "finishReason": "stop",
+  "wallSeconds": 8.70299999999952
+}

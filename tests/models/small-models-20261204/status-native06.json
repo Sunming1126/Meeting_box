@@ -1,0 +1,9 @@
+{
+  "production_remains_stopped": true,
+  "models": {
+    "deepseek15": {
+      "status": "completed"
+    }
+  },
+  "disk_free_after": 3154132992
+}

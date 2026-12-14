@@ -1,0 +1,10 @@
+{
+  "rk3588-meeting-image.tar.gz": {
+    "sha256": "6b5fba38e325972d3ed6544c1512af1c032c9cfe3f3cd7975ff4e715ef6cbf07",
+    "bytes": 496096786
+  },
+  "rk3588-meeting-models.tar": {
+    "sha256": "6af624078b4db460746836920bf00d22fde49c709ae83fe1661a77af242a25f9",
+    "bytes": 3220664320
+  }
+}

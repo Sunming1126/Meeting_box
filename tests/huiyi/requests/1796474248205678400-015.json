@@ -1,0 +1,60 @@
+{
+  "label": {
+    "phase": "huiyi-default",
+    "model": "qwen253b",
+    "case": "c1",
+    "session": "huiyi-repro-qwen253b-c1"
+  },
+  "path": "/v1/chat/completions",
+  "wall_seconds": 233.18699999991804,
+  "http_status": 200,
+  "request": {
+    "model": "qwen2.5-3b-instruct",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You keep notes for a meeting that has just ended. Rewrite them from the whole transcript.\nThe meeting started 2026年12月2日（周三）14:00 (local time). Notes template: 通用会议.\nWrite the notes in Simplified Chinese. Return JSON only.\n\nTranscript (id, mm:ss since the start, speaker 对方=the other side / 你=me / a name or 发言人N=one person on the other side, told apart by voice and possibly wrong / 未识别=someone on the other side not identified, text). Speech recognition makes mistakes, often in names: correct them from context, and write a public figure's name as the news spells it.\n[L1 00:00 张伟] 本次确定先交付安卓版本，\n[L2 00:04 张伟] iOS后续安排。\n[L3 00:08 李明] 我负责语音转写，\n[L4 00:12 李明] 本周五提交测试结果。\n[L5 00:16 王芳] 我负责安卓界面，\n[L6 00:20 王芳] 下周二交付安装包。\n[L7 00:24 张伟] 预算上限是3000元，\n[L8 00:28 张伟] 不是5000元。\n[L9 00:32 张伟] 所有录音与文字只在盒子本地处理，\n[L10 00:36 张伟] 不上传云端。\n[L11 00:40 张伟] 声纹识别暂不开发。\n[L12 00:44 张伟] 下次会议时间尚未确定。\n\nThis meeting ran 00:44: use at most 1 topic.\n\nReturn the full notes as one JSON object with exactly these keys:\n{\"title\": \"the meeting's name: what it is about, a few words\",\n \"summary\": \"2-3 sentences on the whole meeting so far\",\n \"topics\": [{\"start\": seconds, \"title\": \"short title\", \"summary\": \"one sentence\", \"points\": [{\"text\": \"key point\", \"evidence\": [\"L4\"]}], \"evidence\": [\"L3\"],\n             \"fishbone\": null or {\"question\": \"the problem or question\", \"branches\": [{\"label\": \"2-6 words\", \"detail\": \"one short line\", \"t\": seconds, \"evidence\": [\"L5\"]}]}}],\n \"conclusions\": [{\"text\": \"...\", \"evidence\": [\"L7\"]}],\n \"todos\": [{\"text\": \"...\", \"owner\": the person's label from the transcript (a name like \"George\", or \"发言人2\"), \"你\", or null when unclear, \"due\": a real date resolved against the meeting date, like \"11月6日（周三）\" or \"11月30日前\", or null when no deadline was said, \"evidence\": [\"L7\"]}],\n \"terms\": [{\"name\": \"correct spelling\", \"note\": \"who or what, a few words\", \"heard\": [\"how it was misrecognised\"]}]}\nRules (be brief: these notes are read at a glance during the meeting):\n- Focus: 抓住讨论了什么、定下了什么、接下来谁做什么、什么时候完成。\n- title: a name for the whole meeting, like a calendar entry (at most 12 Chinese characters or 6 words; no date, no quotes, not \"会议\" alone). Keep the current title unless the meeting's subject has clearly changed.\n- summary: at most 3 short sentences.\n- Topics in time order, at most 8 in total. A topic is a stretch of the meeting, usually 3-10 minutes, not a single remark: start a new one only when the subject clearly changes and the current topic started at least 2 minutes before the newest line. Otherwise add to the current one, and merge small neighbouring topics. Keep earlier topics as they are unless new lines correct them. The last topic is the one being discussed now.\n- At most 4 points per topic, each one short phrase. Merge rather than repeat.\n- Add a fishbone only to a topic that discusses causes, reasons or factors (3-5 branches); otherwise null.\n- conclusions (决策与结论): 会上明确定下来、大家达成一致的事项，每条一句；没有明确定下的不要写. At most 8 items, each one short line; [] when the meeting said nothing for it.\n- todos (待办事项): 有人认领的具体行动，每条以动词开头；负责人写实际去做的人，截止时间写成具体日期. At most 8 items, each one short line; [] when the meeting said nothing for it.\n- owner: only someone the transcript names or clearly implies; never guess.\n- Dates and times: whenever an item mentions when (a deadline, a milestone, the next meeting, \"tomorrow\", \"周三前\", \"下周一\", \"月底\"), write it as a real date resolved against the meeting date 2026年12月2日（周三）, e.g. \"11月6日（周三）\"; keep a clock time if one was said (\"11月6日 15:00\"). Never leave a relative word alone, and never invent a date that was not said.\n- Every topic, point, branch and item needs evidence: the ids of the lines that say it. Never state anything the transcript does not say.\n- terms: at most 10 in total, replacing less useful ones rather than adding: first names the transcript misspells (heard), then the people, places and jargon a reader would not know. Leave out what everyone knows unless it was misheard. name is the correct spelling in the transcript's language; heard lists only the wrong forms the transcript used; note is a few words.\n- Write the meeting title and every summary, title, point, branch and item in Simplified Chinese, even when the transcript is in another language. Only term names keep the transcript's spelling.\n- Write about what was said, never about the transcript or recognition quality.\n- Use empty arrays when there is nothing. No markdown, no text outside the JSON."
+      },
+      {
+        "role": "user",
+        "content": "Update the notes. Write them in Simplified Chinese."
+      }
+    ],
+    "temperature": 0.2,
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "response": {
+    "id": "chatcmpl-d05331cb2a754bdd83f2caf0",
+    "object": "chat.completion",
+    "created": 1742548511,
+    "model": "qwen2.5-3b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"title\": \"软件开发计划\",\n    \"summary\": \"会议确定了安卓版本的交付时间和预算，并安排了语音转写和界面开发的工作。\",\n    \"topics\": [\n        {\n            \"start\": 8,\n            \"title\": \"预算与交付时间\",\n            \"summary\": \"确定预算上限为3000元，不包括云端上传。\",\n            \"points\": [\n                {\n                    \"text\": \"预算上限3000元\",\n                    \"evidence\": [\"L9\"]\n                },\n                {\n                    \"text\": \"不上传云端\",\n                    \"evidence\": [\"L10\"]\n                }\n            ],\n            \"evidence\": [\"L9\", \"L10\"]\n        },\n        {\n            \"start\": 20,\n            \"title\": \"界面开发\",\n            \"summary\": \"王芳负责安卓界面的开发，计划下周二交付安装包。\",\n            \"points\": [\n                {\n                    \"text\": \"王芳负责安卓界面\",\n                    \"evidence\": [\"L6\"]\n                },\n                {\n                    \"text\": \"下周二交付安装包\",\n                    \"evidence\": [\"L6\"]\n                }\n            ],\n            \"evidence\": [\"L6\"]\n        },\n        {\n            \"start\": 32,\n            \"title\": \"语音转写\",\n            \"summary\": \"李明负责语音转写工作，本周五提交测试结果。\",\n            \"points\": [\n                {\n                    \"text\": \"李明负责语音转写\",\n                    \"evidence\": [\"L4\"]\n                },\n                {\n                    \"text\": \"本周五提交测试结果\",\n                    \"evidence\": [\"L4\"]\n                }\n            ],\n            \"evidence\": [\"L3\", \"L4\"]\n        },\n        {\n            \"start\": 44,\n            \"title\": \"声纹识别\",\n            \"summary\": \"声纹识别暂不开发。\",\n            \"points\": [\n                {\n                    \"text\": \"声纹识别暂不开发\",\n                    \"evidence\": [\"L11\"]\n                }\n            ],\n            \"evidence\": [\"L11\"]\n        }\n    ],\n    \"conclusions\": [\n        {\n            \"text\": \"预算上限3000元，不上传云端。\",\n            \"evidence\": [\"L9\", \"L10\"]\n        },\n        {\n            \"text\": \"王芳负责安卓界面开发，下周二交付安装包。\",\n            \"evidence\": [\"L6\"]\n        },\n        {\n            \"text\": \"李明负责语音转写工作，本周五提交测试结果。\",\n            \"evidence\": [\"L4\"]\n        },\n        {\n            \"text\": \"声纹识别暂不开发。\",\n            \"evidence\": [\"L11\"]\n        }\n    ],\n    \"todos\": [\n        {\n            \"text\": \"王芳负责安卓界面开发\",\n            \"owner\": \"王芳\",\n            \"due\": \"2026年12月9日（周三）\",\n            \"evidence\": [\"L6\"]\n        },\n        {\n            \"text\": \"李明本周五提交测试结果\",\n            \"owner\": \"李明\",\n            \"due\": null,\n            \"evidence\": [\"L4\"]\n        }\n    ],\n    \"terms\": [\n        {\n            \"name\": \"安卓\",\n            \"note\": \"手机操作系统\"\n        },\n        {\n            \"name\": \"声纹识别\",\n            \"note\": \"语音识别技术的一种\"\n        }\n    ]\n}"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1369,
+      "completion_tokens": 723,
+      "total_tokens": 2092
+    },
+    "metrics": {
+      "prefill_ms": 13913.21875,
+      "prompt_tokens": 1369,
+      "generate_ms": 218948.53125,
+      "completion_tokens": 723,
+      "memory_mb": 3331.5859375,
+      "first_token_s": 13.954055588983465,
+      "total_s": 233.15838171495125,
+      "tokens_per_second": 3.3021459238493978
+    }
+  }
+}

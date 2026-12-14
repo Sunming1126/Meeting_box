@@ -1,0 +1,57 @@
+{
+  "label": "calibration",
+  "repeats": 256,
+  "expectedPromptTokens": null,
+  "initialMemory": {
+    "MemAvailable": 4087548,
+    "SwapTotal": 8388604,
+    "SwapFree": 8214780,
+    "swapUsedKiB": 173824
+  },
+  "response": {
+    "id": "chatcmpl-f4875d3edbb949f9a66c9bfa",
+    "object": "chat.completion",
+    "created": 1742613437,
+    "model": "qwen3.5-2b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"code\": \"M"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 7,
+      "total_tokens": 370
+    },
+    "metrics": {
+      "prefill_ms": 2860.739013671875,
+      "prompt_tokens": 363,
+      "generate_ms": 1044.5550537109375,
+      "completion_tokens": 7,
+      "memory_mb": 2420.58984375,
+      "first_token_s": 2.899224903958384,
+      "total_s": 3.948731684999075,
+      "tokens_per_second": 6.7014179627310755
+    }
+  },
+  "http": 200,
+  "actualPromptTokens": 363,
+  "inputCountMatches": true,
+  "retrievalScore": 0,
+  "elapsedSeconds": 3.9548162440187298,
+  "finalMemory": {
+    "MemAvailable": 4069872,
+    "SwapTotal": 8388604,
+    "SwapFree": 8214780,
+    "swapUsedKiB": 173824
+  },
+  "safetyStop": [],
+  "minimumAvailableMiB": 3974.703125,
+  "maximumSwapUsedMiB": 169.75,
+  "maximumObservedRssMiB": 2414.89453125
+}

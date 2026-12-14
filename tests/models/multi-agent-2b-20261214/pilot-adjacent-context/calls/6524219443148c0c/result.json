@@ -1,0 +1,22 @@
+{
+  "stage": "extract/01/format-0",
+  "key": "6524219443148c0c0974884f51d15defac3a21d3fae5b7007e005c989434816a",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"会议室空调又坏了，宋启穿着外套都觉得冷。\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0002\",\"quote\":\"宋启：先说一句，会议室空调是不是又坏了？我穿着外套都觉得冷。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 870,
+    "completion_tokens": 89,
+    "total_tokens": 959
+  },
+  "metrics": {
+    "prefill_ms": 7120.91796875,
+    "prompt_tokens": 870,
+    "generate_ms": 10251.45703125,
+    "completion_tokens": 89,
+    "memory_mb": 2468.578125,
+    "first_token_s": 7.166222576001019,
+    "total_s": 17.446390690000044,
+    "tokens_per_second": 8.681692731940162
+  },
+  "finishReason": "stop",
+  "wallSeconds": 17.468000000000757
+}

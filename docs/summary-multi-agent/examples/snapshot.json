@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "snapshotId": "example-snapshot-1",
+  "sourceHash": "e086050a1a88bc00f69f82cc126b19173146b2a50805bdf7f22b43cbc9d05567",
+  "meetingId": "example-meeting",
+  "meetingDate": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "segments": [
+    {
+      "segmentId": "S0001",
+      "speaker": "吴桐",
+      "text": "下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定。",
+      "startMs": null,
+      "endMs": null
+    },
+    {
+      "segmentId": "S0002",
+      "speaker": "郑远",
+      "text": "总结模型的优化我继续调查，但现在不能承诺完成时间。",
+      "startMs": null,
+      "endMs": null
+    }
+  ]
+}

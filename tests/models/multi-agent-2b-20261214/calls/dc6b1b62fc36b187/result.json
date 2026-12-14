@@ -1,0 +1,22 @@
+{
+  "stage": "verify/04-source_coverage/format-0",
+  "key": "dc6b1b62fc36b187621a2a6acd751f9e9bddd3af4450162a7da77b165895f7fe",
+  "text": "```json\n{\n  \"audits\": {\n    \"sourceSegmentIds\": [\n      \"S0019\",\n      \"S0020\",\n      \"S0021\",\n      \"S0022\",\n      \"S0023\",\n      \"S0024\"\n    ],\n    \"factIds\": [],\n    \"claimIds\": [\n      \"C0005\"\n    ]\n  },\n  \"issues\": []\n}\n```",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 115,
+    "total_tokens": 1384
+  },
+  "metrics": {
+    "prefill_ms": 10045.4404296875,
+    "prompt_tokens": 1269,
+    "generate_ms": 13198.673828125,
+    "completion_tokens": 115,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 10.070599323000351,
+    "total_s": 23.306175215999247,
+    "tokens_per_second": 8.71299658568325
+  },
+  "finishReason": "stop",
+  "wallSeconds": 23.313000000000102
+}

@@ -1,0 +1,14 @@
+db51bb3bf432441c9efa21c34d5431a8b32c8d7eea59d28d5ebeef71c65b18ff  /home/sinz/rkllm-qwen35/models/qwen3.5-2b_w8a8_rk3588.rkllm
+
+               total        used        free      shared  buff/cache   available
+
+内存：          7916        6503          54        4773        6212        1412
+
+交换：          8191           1        8190
+
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   49G  6.2G   89% /
+
+{"status": "ready", "model": "qwen3.5-4b", "backend": "RKLLM NPU", "context": 2048, "busy": false, "last_metrics": {"prefill_ms": 931.416015625, "prompt_tokens": 17, "generate_ms": 618.7630004882812, "completion_tokens": 2, "memory_mb": 4820.6796875, "first_token_s": 0.954572921997169, "total_s": 1.572590889998537, "tokens_per_second": 3.232255319761767}}{"status": "ready", "asr": "SenseVoice INT8 CPU", "speaker_recognition": false, "service": "rk3588-meeting", "auth_required": true, "groups": true, "group_audio_ws": true, "group_audio_fallback": true}rk3588-meeting
+

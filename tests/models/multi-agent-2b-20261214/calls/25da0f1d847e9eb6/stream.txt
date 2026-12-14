@@ -1,0 +1,11 @@
+{
+"audits": {
+  "sourceSegmentIds": [
+    "S0025",
+    "S0026"
+  ],
+  "factIds": [],
+  "claimIds": []
+},
+"issues": []
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "elapsed": 1.000982009980362,
+    "MemAvailable": 4169576,
+    "SwapTotal": 8388604,
+    "SwapFree": 8214780,
+    "swapUsedKiB": 173824,
+    "VmHWMKiB": 2374684,
+    "VmRSSKiB": 2374684
+  },
+  {
+    "elapsed": 2.074476247013081,
+    "MemAvailable": 4169416,
+    "SwapTotal": 8388604,
+    "SwapFree": 8214780,
+    "swapUsedKiB": 173824
+  },
+  {
+    "elapsed": 3.0752735959831625,
+    "MemAvailable": 4164452,
+    "SwapTotal": 8388604,
+    "SwapFree": 8214780,
+    "swapUsedKiB": 173824
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "version": "1.6.0+10",
+  "ordinaryMainEntryColdLaunched": true,
+  "device": "emulator-5556",
+  "buildType": "debug x86_64 only for emulator; published APK is ARM64",
+  "noSeededMeetingsInMainDatabase": true,
+  "physicalArmPhoneTested": false
+}

@@ -1,0 +1,162 @@
+文件系统            1B的块        已用       可用 已用% 挂载点
+
+/dev/root      61218742272 52096122880 6559752192   89% /
+
+2035712	/packages
+
+24629010432	/home
+
+4096	/media
+
+3645440	/root
+
+12288	/mnt
+
+7983636480	/var
+
+16384	/opt
+
+4096	/srv
+
+16384	/lost+found
+
+94208	/.log
+
+4096	/boot
+
+14606336	/etc
+
+10872946688	/usr
+
+52095979520	/
+
+8565575680	/home/sinz/rkllm-qwen35
+
+18583552	/home/sinz/.local
+
+266240	/home/sinz/spark-logs
+
+4096	/home/sinz/视频
+
+4096	/home/sinz/.beeline
+
+36864	/home/sinz/.ssh
+
+1285193728	/home/sinz/miniconda3
+
+235220992	/home/sinz/.cache
+
+70389760	/home/sinz/meeting-docker
+
+2371584	/home/sinz/.trae-cn
+
+36864	/home/sinz/.conda
+
+23465984	/home/sinz/ocr
+
+8192	/home/sinz/桌面
+
+4096	/home/sinz/下载
+
+8192	/home/sinz/hivedata
+
+5823234048	/home/sinz/.trae-cn-server
+
+4096	/home/sinz/公共
+
+107884544	/home/sinz/.m2
+
+11771904	/home/sinz/cnn
+
+669601792	/home/sinz/meeting-app
+
+65536	/home/sinz/.ai_completion
+
+4096	/home/sinz/logs
+
+4096	/home/sinz/模板
+
+3349762048	/home/sinz/.vscode-server
+
+12288	/home/sinz/tools
+
+106496	/home/sinz/qwen35-4b-test-20261202
+
+4096	/home/sinz/图片
+
+581632	/home/sinz/.config
+
+4096	/home/sinz/.anaconda
+
+21778432	/home/sinz/oozie-5.2.1
+
+405504	/home/sinz/.log
+
+8192	/home/sinz/.vim
+
+876367872	/home/sinz/hue-work
+
+77824	/home/sinz/.pki
+
+3899392	/home/sinz/project_key
+
+57344	/home/sinz/.copilot
+
+188682240	/home/sinz/docker
+
+292360192	/home/sinz/.npm
+
+716730368	/home/sinz/rknpu2
+
+4096	/home/sinz/音乐
+
+1000632320	/home/sinz/hue-build
+
+4096	/home/sinz/文档
+
+24629006336	/home/sinz
+
+4295610368	/var/log/journal
+
+1921024	/var/log/mysql
+
+4096	/var/log/cups
+
+204800	/var/log/apt
+
+4096	/var/log/chrony
+
+90112	/var/log/lightdm
+
+4096	/var/log/speech-dispatcher
+
+4096	/var/log/private
+
+139264	/var/log/mosquitto
+
+6316224512	/var/log
+
+4096	/usr/local/src
+
+3112960	/usr/local/lib64
+
+25288704	/usr/local/share
+
+27344896	/usr/local/modules
+
+5558272	/usr/local/include
+
+4928045056	/usr/local/bigdata
+
+4096	/usr/local/games
+
+4096	/usr/local/sbin
+
+4096	/usr/local/etc
+
+28626944	/usr/local/lib
+
+15904768	/usr/local/bin
+
+5033902080	/usr/local
+

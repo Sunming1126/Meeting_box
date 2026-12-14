@@ -1,0 +1,53 @@
+{
+  "label": {
+    "phase": "huiyi-default",
+    "model": "qwen253b",
+    "case": "startup",
+    "session": null
+  },
+  "path": "/v1/chat/completions",
+  "wall_seconds": 2.4209999999729916,
+  "http_status": 200,
+  "request": {
+    "model": "qwen2.5-3b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      }
+    ],
+    "temperature": 0.2,
+    "stream": false
+  },
+  "response": {
+    "id": "chatcmpl-661dca2beac046478ddc437d",
+    "object": "chat.completion",
+    "created": 1742548505,
+    "model": "qwen2.5-3b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hello! How can I assist you today?"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 9,
+      "total_tokens": 18
+    },
+    "metrics": {
+      "prefill_ms": 275.5459899902344,
+      "prompt_tokens": 9,
+      "generate_ms": 2087.1630859375,
+      "completion_tokens": 9,
+      "memory_mb": 3323.25390625,
+      "first_token_s": 0.3053443069802597,
+      "total_s": 2.3919569659628905,
+      "tokens_per_second": 4.31207319669389
+    }
+  }
+}

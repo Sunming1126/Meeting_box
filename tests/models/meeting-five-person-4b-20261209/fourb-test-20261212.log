@@ -1,0 +1,8 @@
+rk3588-meeting
+START qwen4b
+798c953ac67dde592c6db3b1f787f123c396d105f1423539232cece05ea041f2
+DONE {"model": {"id": "qwen4b", "name": "qwen3.5-4b", "path": "/home/sinz/rkllm-qwen35/models/qwen3.5-4b_w8a8_rk3588.rkllm", "sha": "b85fa61156f5e3019291acffa4039644cb56048c86b35b99cbd32d3253203968", "native": 262144}, "error": null, "wall_seconds": 295.88168055999995, "usage": {"prompt_tokens": 1647, "completion_tokens": 694, "total_tokens": 2341}, "metrics": {"prefill_ms": 44790.8359375, "prompt_tokens": 1647, "generate_ms": 250805.109375, "completion_tokens": 694, "memory_mb": 4880.77734375, "first_token_s": 44.8273637719999, "total_s": 295.8697339759999, "tokens_per_second": 2.7670887635799386}, "near_limit": false, "prompt_plus_budget_within_context": true}
+rk3588-fourb-test
+rk3588-fourb-test
+rk3588-meeting
+RESTORED {"status": "ready", "model": "qwen3.5-2b", "backend": "RKLLM NPU", "context": 16384, "busy": false, "last_metrics": {}}

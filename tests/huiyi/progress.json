@@ -1,0 +1,116 @@
+{
+  "completed": 12,
+  "total": 15,
+  "results": [
+    {
+      "model": "qwen2b",
+      "case": "c1",
+      "client_status": "displayed",
+      "ui_seconds": 142.6720000000205,
+      "request_files": [
+        "1796473202247504300-007.json"
+      ]
+    },
+    {
+      "model": "qwen2b",
+      "case": "c2",
+      "client_status": "displayed",
+      "ui_seconds": 131.34400000004098,
+      "request_files": [
+        "1796473339632975100-008.json"
+      ]
+    },
+    {
+      "model": "qwen2b",
+      "case": "asr",
+      "client_status": "displayed",
+      "ui_seconds": 121.76600000006147,
+      "request_files": [
+        "1796473467388019600-009.json"
+      ]
+    },
+    {
+      "model": "qwen317b",
+      "case": "c1",
+      "client_status": "displayed",
+      "ui_seconds": 177.98400000005495,
+      "request_files": [
+        "1796473676563143800-011.json"
+      ]
+    },
+    {
+      "model": "qwen317b",
+      "case": "c2",
+      "client_status": "displayed",
+      "ui_seconds": 131.39100000006147,
+      "request_files": [
+        "1796473812819837300-012.json"
+      ]
+    },
+    {
+      "model": "qwen317b",
+      "case": "asr",
+      "client_status": "displayed",
+      "ui_seconds": 140.59299999999348,
+      "request_files": [
+        "1796473959406079100-013.json"
+      ]
+    },
+    {
+      "model": "qwen253b",
+      "case": "c1",
+      "client_status": "client_failed",
+      "ui_seconds": 183.75,
+      "request_files": [
+        "1796474248205678400-015.json"
+      ]
+    },
+    {
+      "model": "qwen253b",
+      "case": "c2",
+      "client_status": "displayed",
+      "ui_seconds": 175.40700000000652,
+      "request_files": [
+        "1796474427740753200-016.json"
+      ]
+    },
+    {
+      "model": "qwen253b",
+      "case": "asr",
+      "client_status": "client_failed",
+      "ui_seconds": 117.04599999997299,
+      "request_files": [
+        "1796474552217027200-017.json"
+      ]
+    },
+    {
+      "model": "deepseek15",
+      "case": "c1",
+      "client_status": "client_failed",
+      "ui_seconds": 183.7970000000205,
+      "request_files": [
+        "1796474815074090200-019.json"
+      ]
+    },
+    {
+      "model": "deepseek15",
+      "case": "c2",
+      "client_status": "displayed",
+      "ui_seconds": 147.2029999999795,
+      "request_files": [
+        "1796474966458323800-020.json"
+      ]
+    },
+    {
+      "model": "deepseek15",
+      "case": "asr",
+      "client_status": "client_failed",
+      "ui_seconds": 184.15600000007544,
+      "request_files": [
+        "1796475258812458400-021.json"
+      ]
+    }
+  ],
+  "errors": {},
+  "finished": true
+}

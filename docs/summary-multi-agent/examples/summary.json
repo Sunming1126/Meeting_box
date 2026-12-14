@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "snapshotId": "example-snapshot-1",
+  "sourceHash": "e086050a1a88bc00f69f82cc126b19173146b2a50805bdf7f22b43cbc9d05567",
+  "ledgerHash": "bbafd958602cae0df7697316a093be3c513d3ac9b66b569b2aaa75b501b82021",
+  "title": {
+    "claimId": "C0001",
+    "text": "会议助手内部试点与模型调查",
+    "factIds": [
+      "F0001",
+      "F0002"
+    ]
+  },
+  "background": [],
+  "decisions": [
+    {
+      "claimId": "C0002",
+      "text": "下一阶段开展12人内部试点，不对外发布，公开上线日期未定",
+      "factIds": [
+        "F0001"
+      ]
+    }
+  ],
+  "conclusion": {
+    "overview": [],
+    "actions": [
+      {
+        "factId": "F0002"
+      }
+    ],
+    "openIssues": [],
+    "constraints": []
+  }
+}

@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。","owner":"吴桐","proposedBy":"吴桐","dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0001","quote":"吴桐：都到齐了吧？今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。"}]}],"relations":[]}

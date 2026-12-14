@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0004","quote":"郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。"}]}],"relations":[]}

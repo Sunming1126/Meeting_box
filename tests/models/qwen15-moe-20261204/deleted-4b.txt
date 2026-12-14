@@ -1,0 +1,14 @@
+{
+
+  "deleted": "/home/sinz/rkllm-qwen35/models/qwen3.5-4b_w8a8_rk3588.rkllm",
+
+  "bytes": 5578247044,
+
+  "free_before": 3137183744,
+
+  "free_after": 8715440128,
+
+  "original_2b_kept": true
+
+}
+

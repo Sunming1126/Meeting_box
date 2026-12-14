@@ -1,0 +1,97 @@
+{
+  "audits": {
+    "sourceSegmentIds": [
+      "S0013",
+      "S0014",
+      "S0015",
+      "S0016",
+      "S0017",
+      "S0018"
+    ],
+    "factIds": [
+      "F0002",
+      "F0003"
+    ],
+    "claimIds": []
+  },
+  "issues": [
+    {
+      "issueId": "I0001",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0013"
+      ],
+      "explanation": "在 S0013 中，吴桐明确承诺了‘下一阶段先做 12 人的内部试点’，但摘要草稿（C0003）仅提取了‘不对外发布’这一背景信息，遗漏了核心的‘内部试点’决议内容。",
+      "evidence": [
+        {
+          "segmentId": "S0013",
+          "quote": "吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0002",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0018"
+      ],
+      "explanation": "在 S0018 中，郑远明确承诺了‘12 月 11 日下班前提交修复包’，但摘要草稿（C0008）仅提取了‘人员不足将提前说明’这一背景信息，遗漏了具体的交付期限承诺。",
+      "evidence": [
+        {
+          "segmentId": "S0018",
+          "quote": "郑远：我负责修复重连后偶尔重复显示字幕的问题，12 月 11 日下班前提交修复包。总结模型的优化我继续调查，但现在不能承诺完成时间。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0003",
+      "code": "wrong_ownership",
+      "target": "summarizer",
+      "severity": "minor",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0014"
+      ],
+      "explanation": "摘要草稿（C0003）将‘公开上线日期今天不定’的责任归属错误地归结为‘总结事实核对结果’，原文中吴桐明确表述为‘等稳定性和总结事实核对结果出来以后再讨论’，责任主体应为会议方或相关方，而非总结者。",
+      "evidence": [
+        {
+          "segmentId": "S0013",
+          "quote": "公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0004",
+      "code": "wrong_ownership",
+      "target": "summarizer",
+      "severity": "minor",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0016"
+      ],
+      "explanation": "摘要草稿（C0008）将‘名单工作’的责任归属错误地归结为‘相关人员负责’，原文中吴桐明确指定‘孟然负责收集名单’，责任主体应为孟然。",
+      "evidence": [
+        {
+          "segmentId": "S0016",
+          "quote": "吴桐：孟然负责收集名单，明天下午五点前发给大家。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0005",
+      "code": "uncertain",
+      "target": "summarizer",
+      "severity": "minor",
+      "factIds": [],
+      "claimIds": [],
+     

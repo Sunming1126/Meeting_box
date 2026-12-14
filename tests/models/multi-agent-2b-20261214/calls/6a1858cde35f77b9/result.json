@@ -1,0 +1,22 @@
+{
+  "stage": "verify/01-source_coverage/format-0",
+  "key": "6a1858cde35f77b98a013fd4d464a27cf9c9edb3c35ad88c3691477fe4c45e75",
+  "text": "{\n  \"audits\": {\n    \"sourceSegmentIds\": [\n      \"S0001\",\n      \"S0002\",\n      \"S0003\",\n      \"S0004\",\n      \"S0005\",\n      \"S0006\"\n    ],\n    \"factIds\": [],\n    \"claimIds\": []\n  },\n  \"issues\": [\n    {\n      \"issueId\": \"I0001\",\n      \"code\": \"missing_fact\",\n      \"target\": \"extractor\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0001\"\n      ],\n      \"explanation\": \"会议助手验证流程中未明确提及具体的验证步骤、所需数据或预期交付物。原文仅提到‘讨论会议助手下一步怎么验证’，属于对后续工作内容的模糊承诺，缺乏具体事实支撑。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0001\",\n          \"quote\": \"今天主要讨论会议助手下一步怎么验证\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0002\",\n      \"code\": \"missing_fact\",\n      \"target\": \"extractor\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0001\"\n      ],\n      \"explanation\": \"原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0001\",\n          \"quote\": \"尽量半小时结束\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0003\",\n      \"code\": \"missing_fact\",\n      \"target\": \"extractor\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0001\"\n      ],\n      \"explanation\": \"原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0001\",\n          \"quote\": \"尽量半小时结束\"\n        }\n      ]\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 977,
+    "completion_tokens": 597,
+    "total_tokens": 1574
+  },
+  "metrics": {
+    "prefill_ms": 7911.39501953125,
+    "prompt_tokens": 977,
+    "generate_ms": 69599.078125,
+    "completion_tokens": 597,
+    "memory_mb": 2469.19921875,
+    "first_token_s": 7.95891661999849,
+    "total_s": 77.75497467599962,
+    "tokens_per_second": 8.57769982136527
+  },
+  "finishReason": "stop",
+  "wallSeconds": 77.76599999999962
+}

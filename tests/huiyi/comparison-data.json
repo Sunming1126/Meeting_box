@@ -1,0 +1,1742 @@
+[
+  {
+    "model": "qwen08",
+    "case": "c1",
+    "client_status": "displayed",
+    "ui_seconds": 101.78099999995902,
+    "wall_seconds": 96.51500000001397,
+    "metrics": {
+      "prefill_ms": 7896.7099609375,
+      "prompt_tokens": 1487,
+      "generate_ms": 88284.5,
+      "completion_tokens": 1036,
+      "memory_mb": 1193.484375,
+      "first_token_s": 7.927335099957418,
+      "total_s": 96.486591053952,
+      "tokens_per_second": 11.734789232537988
+    },
+    "usage": {
+      "prompt_tokens": 1487,
+      "completion_tokens": 1036,
+      "total_tokens": 2523
+    },
+    "finish_reason": "stop",
+    "request_file": "1796472843243239500-003.json",
+    "notes": {
+      "title": "安卓版本交付与预算讨论",
+      "summary": "张伟决定先交付安卓版本，iOS后续安排；李明负责语音转写并承诺本周五提交测试结果；王芳负责安卓界面，下周二交付安装包。预算上限为3000元，非5000元。所有录音与文字仅在本地处理，不上传云端。声纹识别暂不开发。下次会议时间尚未确定。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "安卓版本交付计划",
+          "summary": "张伟决定先交付安卓版本，iOS后续安排；李明负责语音转写并承诺本周五提交测试结果；王芳负责安卓界面，下周二交付安装包。预算上限为3000元，非5000元。所有录音与文字仅在本地处理，不上传云端。声纹识别暂不开发。下次会议时间尚未确定。",
+          "points": [
+            "先交付安卓版本",
+            "语音转写由李明负责，本周五提交测试结果",
+            "安卓界面由王芳负责，下周二交付安装包",
+            "预算上限为3000元，非5000元",
+            "录音与文字仅在盒子本地处理，不上传云端",
+            "声纹识别暂不开发"
+          ],
+          "pointTimes": [
+            0,
+            8,
+            16,
+            24,
+            32,
+            40
+          ]
+        }
+      ],
+      "conclusions": [],
+      "todos": [
+        {
+          "text": "先交付安卓版本",
+          "owner": "张伟",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 0
+        },
+        {
+          "text": "语音转写由李明负责，本周五提交测试结果",
+          "owner": "李明",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 8
+        },
+        {
+          "text": "安卓界面由王芳负责，下周二交付安装包",
+          "owner": "王芳",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 16
+        },
+        {
+          "text": "预算上限为3000元，非5000元",
+          "owner": "张伟",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 24
+        },
+        {
+          "text": "录音与文字仅在盒子本地处理，不上传云端",
+          "owner": "张伟",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 32
+        },
+        {
+          "text": "声纹识别暂不开发",
+          "owner": "张伟",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 40
+        }
+      ],
+      "terms": [
+        {
+          "name": "安卓版本",
+          "note": "Android version",
+          "heard": []
+        },
+        {
+          "name": "语音转写",
+          "note": "Voice transcription",
+          "heard": [
+            "L3"
+          ]
+        },
+        {
+          "name": "测试结果",
+          "note": "Test results",
+          "heard": [
+            "L4"
+          ]
+        },
+        {
+          "name": "安装包",
+          "note": "APK package",
+          "heard": []
+        },
+        {
+          "name": "本地处理",
+          "note": "Local processing",
+          "heard": [
+            "L9"
+          ]
+        },
+        {
+          "name": "云端",
+          "note": "Cloud",
+          "heard": [
+            "L10"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": []
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "先交付安卓版本",
+              "owner": "张伟",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 0
+            },
+            {
+              "text": "语音转写由李明负责，本周五提交测试结果",
+              "owner": "李明",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 8
+            },
+            {
+              "text": "安卓界面由王芳负责，下周二交付安装包",
+              "owner": "王芳",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 16
+            },
+            {
+              "text": "预算上限为3000元，非5000元",
+              "owner": "张伟",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 24
+            },
+            {
+              "text": "录音与文字仅在盒子本地处理，不上传云端",
+              "owner": "张伟",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 32
+            },
+            {
+              "text": "声纹识别暂不开发",
+              "owner": "张伟",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 40
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 12,
+      "updatedAt": "2026-12-05T12:14:02Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen08",
+    "case": "c2",
+    "client_status": "displayed",
+    "ui_seconds": 58.51600000006147,
+    "wall_seconds": 52.375,
+    "metrics": {
+      "prefill_ms": 7940.2177734375,
+      "prompt_tokens": 1494,
+      "generate_ms": 44255.44140625,
+      "completion_tokens": 512,
+      "memory_mb": 1208.1015625,
+      "first_token_s": 7.962469000020064,
+      "total_s": 52.36151365103433,
+      "tokens_per_second": 11.569198808797612
+    },
+    "usage": {
+      "prompt_tokens": 1494,
+      "completion_tokens": 512,
+      "total_tokens": 2006
+    },
+    "finish_reason": "stop",
+    "request_file": "1796472907396973200-004.json",
+    "notes": {
+      "title": "2026年12月2日（周三）14:00 线上会议",
+      "summary": "主持人决定先完成测试，下周一上线日期未定，预算未批准。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "测试与上线时间",
+          "summary": "主持人提议下周三上线，但下周一太早，需先做测试。",
+          "points": [
+            "下周三上线",
+            "先完成测试"
+          ],
+          "pointTimes": [
+            12,
+            20
+          ]
+        },
+        {
+          "start": 1,
+          "title": "预算与负责人",
+          "summary": "预算未批准，测试负责人尚未确定。",
+          "points": [
+            "预算未批准",
+            "测试负责人未确定"
+          ],
+          "pointTimes": [
+            40,
+            36
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "先完成测试，下周三上线。",
+          "support": 1,
+          "t": 20
+        }
+      ],
+      "todos": [
+        {
+          "text": "确定测试负责人",
+          "owner": "乙",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 36
+        },
+        {
+          "text": "批准测试预算",
+          "owner": "乙",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 40
+        }
+      ],
+      "terms": [
+        {
+          "name": "测试负责人",
+          "note": "未识别",
+          "heard": [
+            "乙"
+          ]
+        },
+        {
+          "name": "预算",
+          "note": "未批准",
+          "heard": [
+            "L11"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "先完成测试，下周三上线。",
+              "support": 1,
+              "t": 20
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "确定测试负责人",
+              "owner": "乙",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 36
+            },
+            {
+              "text": "批准测试预算",
+              "owner": "乙",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 40
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:15:07Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen08",
+    "case": "asr",
+    "client_status": "displayed",
+    "ui_seconds": 51.98399999993853,
+    "wall_seconds": 46.23499999998603,
+    "metrics": {
+      "prefill_ms": 7319.212890625,
+      "prompt_tokens": 1366,
+      "generate_ms": 38719.671875,
+      "completion_tokens": 444,
+      "memory_mb": 1208.27734375,
+      "first_token_s": 7.345726241008379,
+      "total_s": 46.19384749501478,
+      "tokens_per_second": 11.467039323922473
+    },
+    "usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 444,
+      "total_tokens": 1810
+    },
+    "finish_reason": "stop",
+    "request_file": "1796472965801966300-005.json",
+    "notes": {
+      "title": "本地会议纪要项目第一阶段",
+      "summary": "会议决定将录音和文字处理移至本地，不上传云端。李明负责语音转文字，张伟负责录音页面，下周一进行测试。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "本地处理与时间规划",
+          "summary": "会议决定所有录音和文字在本地处理，不上传云端。",
+          "points": [
+            "本地处理",
+            "李明负责语音转文字"
+          ],
+          "pointTimes": [
+            20.494,
+            10.684
+          ]
+        },
+        {
+          "start": 0,
+          "title": "测试与时间规划",
+          "summary": "李明负责语音转文字，下周一进行测试。",
+          "points": [
+            "下周一进行测试"
+          ],
+          "pointTimes": [
+            10.684
+          ]
+        }
+      ],
+      "conclusions": [],
+      "todos": [
+        {
+          "text": "李明负责语音转文字",
+          "owner": "李明",
+          "due": "11月6日（周三）",
+          "support": 1,
+          "t": 10.684
+        }
+      ],
+      "terms": [
+        {
+          "name": "本地处理",
+          "note": "会议决定所有录音和文字都在本地处理，不上传云端。",
+          "heard": []
+        },
+        {
+          "name": "语音转文字",
+          "note": "李明负责语音转文字。",
+          "heard": [
+            "L2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": []
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "李明负责语音转文字",
+              "owner": "李明",
+              "due": "11月6日（周三）",
+              "support": 1,
+              "t": 10.684
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 4,
+      "updatedAt": "2026-12-05T12:16:05Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen2b",
+    "case": "c1",
+    "client_status": "displayed",
+    "ui_seconds": 142.6720000000205,
+    "wall_seconds": 136.60899999993853,
+    "metrics": {
+      "prefill_ms": 13980.646484375,
+      "prompt_tokens": 1487,
+      "generate_ms": 122353.5390625,
+      "completion_tokens": 684,
+      "memory_mb": 2275.44140625,
+      "first_token_s": 14.008691168972291,
+      "total_s": 136.59301600500476,
+      "tokens_per_second": 5.590357297720687
+    },
+    "usage": {
+      "prompt_tokens": 1487,
+      "completion_tokens": 684,
+      "total_tokens": 2171
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473202247504300-007.json",
+    "notes": {
+      "title": "2026年12月2日安卓版本交付会议",
+      "summary": "会议确定了安卓版本的交付计划，明确了预算限制、本地存储要求及语音识别功能暂缓。王芳负责安卓界面开发并承诺下周二交付安装包，李明负责测试并在本周五提交结果。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "版本交付计划",
+          "summary": "确定了安卓版本先交付、iOS后续安排及具体时间节点。",
+          "points": [
+            "安卓版本先于iOS交付",
+            "iOS后续安排待定",
+            "下周二交付安装包"
+          ],
+          "pointTimes": [
+            0,
+            4,
+            20
+          ]
+        },
+        {
+          "start": 0,
+          "title": "预算与存储要求",
+          "summary": "明确了3000元的预算上限及数据本地化处理策略。",
+          "points": [
+            "预算上限为3000元",
+            "录音与文字仅本地处理"
+          ],
+          "pointTimes": [
+            24,
+            32
+          ]
+        },
+        {
+          "start": 0,
+          "title": "功能开发进度",
+          "summary": "确定了声纹识别暂缓、测试提交时间及负责人分工。",
+          "points": [
+            "声纹识别暂不开发",
+            "本周五提交测试结果"
+          ],
+          "pointTimes": [
+            40,
+            44
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "安卓版本下周二交付",
+          "support": 0
+        },
+        {
+          "text": "预算上限3000元",
+          "support": 0
+        },
+        {
+          "text": "声纹识别暂缓开发",
+          "support": 0
+        },
+        {
+          "text": "测试本周五提交",
+          "support": 0
+        }
+      ],
+      "todos": [
+        {
+          "text": "王芳完成安卓界面开发",
+          "owner": "王芳",
+          "due": "12月14日（周三）",
+          "support": 1,
+          "t": 20
+        },
+        {
+          "text": "李明提交测试结果",
+          "owner": "李明",
+          "due": "12月7日（周三）",
+          "support": 1,
+          "t": 44
+        }
+      ],
+      "terms": [],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "安卓版本下周二交付",
+              "support": 0
+            },
+            {
+              "text": "预算上限3000元",
+              "support": 0
+            },
+            {
+              "text": "声纹识别暂缓开发",
+              "support": 0
+            },
+            {
+              "text": "测试本周五提交",
+              "support": 0
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "王芳完成安卓界面开发",
+              "owner": "王芳",
+              "due": "12月14日（周三）",
+              "support": 1,
+              "t": 20
+            },
+            {
+              "text": "李明提交测试结果",
+              "owner": "李明",
+              "due": "12月7日（周三）",
+              "support": 1,
+              "t": 44
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 12,
+      "updatedAt": "2026-12-05T12:20:01Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen2b",
+    "case": "c2",
+    "client_status": "displayed",
+    "ui_seconds": 131.34400000004098,
+    "wall_seconds": 125.21900000004098,
+    "metrics": {
+      "prefill_ms": 13891.431640625,
+      "prompt_tokens": 1494,
+      "generate_ms": 111038.1796875,
+      "completion_tokens": 623,
+      "memory_mb": 2290.3359375,
+      "first_token_s": 13.919838910980616,
+      "total_s": 125.16553699597716,
+      "tokens_per_second": 5.610682755727249
+    },
+    "usage": {
+      "prompt_tokens": 1494,
+      "completion_tokens": 623,
+      "total_tokens": 2117
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473339632975100-008.json",
+    "notes": {
+      "title": "云端备份与测试进度讨论",
+      "summary": "会议讨论了上线时间推迟至下周三，并探讨了是否增加云端备份。测试负责人和截止时间尚未确定，需下次讨论。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "上线日期调整",
+          "summary": "主持人提议将上线日期从下周一推迟到下周三，以完成稳定性测试。",
+          "points": [
+            "推迟上线至下周三",
+            "推迟原因：未完成稳定性测试"
+          ],
+          "pointTimes": [
+            12,
+            0
+          ]
+        },
+        {
+          "start": 0,
+          "title": "云端备份方案",
+          "summary": "主持人提出是否添加云端备份，但暂时未采纳，决定继续完全离线模式。",
+          "points": [
+            "暂不采纳云端备份",
+            "维持完全离线状态"
+          ],
+          "pointTimes": [
+            24,
+            28
+          ]
+        },
+        {
+          "start": 0,
+          "title": "测试负责人与截止时间",
+          "summary": "测试负责人和具体的截止时间尚未确定，需在下一次讨论中明确。",
+          "points": [
+            "测试负责人待定",
+            "截止时间待定"
+          ],
+          "pointTimes": [
+            36,
+            36
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "推迟上线至下周三",
+          "support": 0
+        },
+        {
+          "text": "暂不采用云端备份方案",
+          "support": 0
+        },
+        {
+          "text": "继续完全离线进行测试",
+          "support": 0
+        },
+        {
+          "text": "测试负责人和截止时间需下次讨论确定",
+          "support": 0
+        }
+      ],
+      "todos": [
+        {
+          "text": "确定测试负责人",
+          "owner": "乙",
+          "support": 1,
+          "t": 36
+        },
+        {
+          "text": "确定截止时间",
+          "owner": "主持人",
+          "support": 1,
+          "t": 36
+        }
+      ],
+      "terms": [],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "推迟上线至下周三",
+              "support": 0
+            },
+            {
+              "text": "暂不采用云端备份方案",
+              "support": 0
+            },
+            {
+              "text": "继续完全离线进行测试",
+              "support": 0
+            },
+            {
+              "text": "测试负责人和截止时间需下次讨论确定",
+              "support": 0
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "确定测试负责人",
+              "owner": "乙",
+              "support": 1,
+              "t": 36
+            },
+            {
+              "text": "确定截止时间",
+              "owner": "主持人",
+              "support": 1,
+              "t": 36
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:22:19Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen2b",
+    "case": "asr",
+    "client_status": "displayed",
+    "ui_seconds": 121.76600000006147,
+    "wall_seconds": 115.45300000009593,
+    "metrics": {
+      "prefill_ms": 12671.0048828125,
+      "prompt_tokens": 1366,
+      "generate_ms": 102525.6875,
+      "completion_tokens": 578,
+      "memory_mb": 2290.51953125,
+      "first_token_s": 12.711129244009499,
+      "total_s": 115.43094202497741,
+      "tokens_per_second": 5.637611549788438
+    },
+    "usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 578,
+      "total_tokens": 1944
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473467388019600-009.json",
+    "notes": {
+      "title": "本地会议纪要项目第一阶段规划",
+      "summary": "会议确定了本地会议纪要项目的开发阶段，决定优先开发电脑网页版，暂不开发手机软件及声纹识别功能。所有录音和文字处理将保留在本地，不上传云端。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "项目范围与分工",
+          "summary": "明确了电脑网页版开发、语音转文字及本地化处理的具体分工和时间节点。",
+          "points": [
+            "电脑网页版优先开发，暂不开发手机软件。",
+            "语音转文字由李明负责，下周一进行测试。",
+            "录音页面由张伟负责，周五前完成。"
+          ],
+          "pointTimes": [
+            0.424,
+            10.684,
+            10.684
+          ]
+        },
+        {
+          "start": 20,
+          "title": "数据处理策略",
+          "summary": "会议决定所有录音和文字处理均保留在本地，不上传云端。",
+          "points": [
+            "所有录音和文字都在本地处理，不上传云端。"
+          ],
+          "pointTimes": [
+            20.494
+          ]
+        },
+        {
+          "start": 28,
+          "title": "开发进度安排",
+          "summary": "讨论了手机端的开发时间，由发言人1提出相关疑问。",
+          "points": [
+            "需决定手机端的开发时间。"
+          ],
+          "pointTimes": [
+            28.358
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "电脑网页版优先开发，暂不开发手机软件及声纹识别功能。",
+          "support": 0
+        },
+        {
+          "text": "所有录音和文字处理将保留在本地，不上传云端。",
+          "support": 0
+        }
+      ],
+      "todos": [
+        {
+          "text": "确定手机端的开发时间。",
+          "owner": "发言人1",
+          "support": 1,
+          "t": 28.358
+        }
+      ],
+      "terms": [],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "电脑网页版优先开发，暂不开发手机软件及声纹识别功能。",
+              "support": 0
+            },
+            {
+              "text": "所有录音和文字处理将保留在本地，不上传云端。",
+              "support": 0
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "确定手机端的开发时间。",
+              "owner": "发言人1",
+              "support": 1,
+              "t": 28.358
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 4,
+      "updatedAt": "2026-12-05T12:24:27Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen317b",
+    "case": "c1",
+    "client_status": "displayed",
+    "ui_seconds": 177.98400000005495,
+    "wall_seconds": 173.26599999994505,
+    "metrics": {
+      "prefill_ms": 9670.6259765625,
+      "prompt_tokens": 1373,
+      "generate_ms": 163308.75,
+      "completion_tokens": 949,
+      "memory_mb": 2301.41015625,
+      "first_token_s": 9.773530710022897,
+      "total_s": 173.24545401800424,
+      "tokens_per_second": 5.8110787082749695
+    },
+    "usage": {
+      "prompt_tokens": 1373,
+      "completion_tokens": 949,
+      "total_tokens": 2322
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473676563143800-011.json",
+    "notes": {
+      "title": "会议",
+      "summary": "会议讨论了安卓版本的交付安排，iOS后续工作，语音转写责任，测试结果提交时间，安卓界面开发，预算限制，数据处理方式，声纹识别现状以及下一次会议时间。",
+      "topics": [
+        {
+          "start": 4,
+          "title": "安卓版本交付",
+          "summary": "确定先交付安卓版本，iOS后续安排。",
+          "points": [
+            "安卓版本先交付",
+            "iOS后续安排"
+          ],
+          "pointTimes": [
+            0,
+            4
+          ]
+        },
+        {
+          "start": 8,
+          "title": "语音转写与测试结果",
+          "summary": "李明负责语音转写，本周五提交测试结果。",
+          "points": [
+            "李明负责语音转写",
+            "本周五提交测试结果"
+          ],
+          "pointTimes": [
+            8,
+            12
+          ]
+        },
+        {
+          "start": 12,
+          "title": "安卓界面开发",
+          "summary": "王芳负责安卓界面，下周二交付安装包。",
+          "points": [
+            "王芳负责安卓界面",
+            "下周二交付安装包"
+          ],
+          "pointTimes": [
+            16,
+            20
+          ]
+        },
+        {
+          "start": 16,
+          "title": "预算限制",
+          "summary": "张伟提到预算上限是3000元，不是5000元。",
+          "points": [
+            "预算上限是3000元",
+            "不是5000元"
+          ],
+          "pointTimes": [
+            24,
+            28
+          ]
+        },
+        {
+          "start": 20,
+          "title": "数据处理方式",
+          "summary": "所有录音与文字只在盒子本地处理，不上传云端。",
+          "points": [
+            "录音与文字只在盒子本地处理",
+            "不上传云端"
+          ],
+          "pointTimes": [
+            32,
+            36
+          ]
+        },
+        {
+          "start": 24,
+          "title": "声纹识别开发",
+          "summary": "声纹识别暂不开发。",
+          "points": [
+            "声纹识别暂不开发"
+          ],
+          "pointTimes": [
+            40
+          ]
+        },
+        {
+          "start": 28,
+          "title": "下一次会议时间",
+          "summary": "下次会议时间尚未确定。",
+          "points": [
+            "下次会议时间尚未确定"
+          ],
+          "pointTimes": [
+            44
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "安卓版本先交付，iOS后续安排",
+          "support": 2,
+          "t": 0
+        }
+      ],
+      "todos": [
+        {
+          "text": "李明负责语音转写，本周五提交测试结果",
+          "owner": "李明",
+          "due": "12月5日（周三）",
+          "support": 2,
+          "t": 8
+        },
+        {
+          "text": "王芳负责安卓界面，下周二交付安装包",
+          "owner": "王芳",
+          "due": "12月6日（周四）",
+          "support": 2,
+          "t": 16
+        },
+        {
+          "text": "张伟说明预算上限是3000元，不是5000元",
+          "owner": "张伟",
+          "due": "12月2日（周三）",
+          "support": 2,
+          "t": 24
+        }
+      ],
+      "terms": [
+        {
+          "name": "正确拼写",
+          "note": "李明、王芳、张伟等人的名字",
+          "heard": [
+            "张伟",
+            "李明",
+            "王芳"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "安卓版本先交付，iOS后续安排",
+              "support": 2,
+              "t": 0
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "李明负责语音转写，本周五提交测试结果",
+              "owner": "李明",
+              "due": "12月5日（周三）",
+              "support": 2,
+              "t": 8
+            },
+            {
+              "text": "王芳负责安卓界面，下周二交付安装包",
+              "owner": "王芳",
+              "due": "12月6日（周四）",
+              "support": 2,
+              "t": 16
+            },
+            {
+              "text": "张伟说明预算上限是3000元，不是5000元",
+              "owner": "张伟",
+              "due": "12月2日（周三）",
+              "support": 2,
+              "t": 24
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 12,
+      "updatedAt": "2026-12-05T12:27:56Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen317b",
+    "case": "c2",
+    "client_status": "displayed",
+    "ui_seconds": 131.39100000006147,
+    "wall_seconds": 125.31199999991804,
+    "metrics": {
+      "prefill_ms": 9662.919921875,
+      "prompt_tokens": 1379,
+      "generate_ms": 115440.2890625,
+      "completion_tokens": 684,
+      "memory_mb": 2301.78515625,
+      "first_token_s": 9.743264240969438,
+      "total_s": 125.3019684709725,
+      "tokens_per_second": 5.925141088564658
+    },
+    "usage": {
+      "prompt_tokens": 1379,
+      "completion_tokens": 684,
+      "total_tokens": 2063
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473812819837300-012.json",
+    "notes": {
+      "title": "会议",
+      "summary": "会议讨论了上线日期、稳定性测试、云端备份、测试负责人和预算问题。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "上线日期",
+          "summary": "讨论了上线日期的确定。",
+          "points": [
+            "甲建议下周一上线，但尚未进行稳定性测试。",
+            "乙建议下周三，但主持人表示今天不决定上线日期。"
+          ],
+          "pointTimes": [
+            0,
+            8
+          ]
+        },
+        {
+          "start": 40,
+          "title": "测试与备份",
+          "summary": "讨论了测试和云端备份的问题。",
+          "points": [
+            "甲提议添加云端备份，但主持人表示暂不采纳。",
+            "主持人表示继续完全离线。"
+          ],
+          "pointTimes": [
+            24,
+            32
+          ]
+        },
+        {
+          "start": 80,
+          "title": "测试负责人与预算",
+          "summary": "讨论了测试负责人和预算问题。",
+          "points": [
+            "乙提到测试负责人尚未确定，预算也没有批准。"
+          ],
+          "pointTimes": [
+            36
+          ]
+        },
+        {
+          "start": 120,
+          "title": "结论与下一步",
+          "summary": "会议明确了先完成测试，负责人和截止时间将在下次讨论。",
+          "points": [
+            "主持人表示今天唯一确定的事项是先做测试。",
+            "主持人表示负责人和截止时间将在下次讨论。"
+          ],
+          "pointTimes": [
+            44,
+            48
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "先完成测试，负责人和截止时间将在下次讨论。",
+          "support": 2,
+          "t": 44
+        }
+      ],
+      "todos": [
+        {
+          "text": "甲提议添加云端备份，但主持人表示暂不采纳。",
+          "owner": "甲",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 24
+        },
+        {
+          "text": "乙提到测试负责人尚未确定，预算也没有批准。",
+          "owner": "乙",
+          "due": "2026年12月2日（周三）",
+          "support": 2,
+          "t": 36
+        }
+      ],
+      "terms": [
+        {
+          "name": "correct spelling",
+          "note": "甲、乙",
+          "heard": [
+            "甲",
+            "乙"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "先完成测试，负责人和截止时间将在下次讨论。",
+              "support": 2,
+              "t": 44
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "甲提议添加云端备份，但主持人表示暂不采纳。",
+              "owner": "甲",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 24
+            },
+            {
+              "text": "乙提到测试负责人尚未确定，预算也没有批准。",
+              "owner": "乙",
+              "due": "2026年12月2日（周三）",
+              "support": 2,
+              "t": 36
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:30:12Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen317b",
+    "case": "asr",
+    "client_status": "displayed",
+    "ui_seconds": 140.59299999999348,
+    "wall_seconds": 134.35999999998603,
+    "metrics": {
+      "prefill_ms": 8616.56640625,
+      "prompt_tokens": 1263,
+      "generate_ms": 125487.1953125,
+      "completion_tokens": 743,
+      "memory_mb": 2301.921875,
+      "first_token_s": 8.699436697992496,
+      "total_s": 134.32265656196978,
+      "tokens_per_second": 5.920922833199926
+    },
+    "usage": {
+      "prompt_tokens": 1263,
+      "completion_tokens": 743,
+      "total_tokens": 2006
+    },
+    "finish_reason": "stop",
+    "request_file": "1796473959406079100-013.json",
+    "notes": {
+      "title": "本地会议纪要项目",
+      "summary": "讨论了本地会议纪要项目的开发计划，决定先开发电脑网页版，不开发手机软件和声纹识别功能。明确了张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。所有录音和文字将本地处理，不上传云端。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "项目开发计划",
+          "summary": "讨论了本地会议纪要项目的开发计划，决定先开发电脑网页版，不开发手机软件和声纹识别功能。",
+          "points": [
+            "先开发电脑网页版",
+            "不开发手机软件和声纹识别功能"
+          ],
+          "pointTimes": [
+            0.424,
+            0.424
+          ]
+        },
+        {
+          "start": 10,
+          "title": "分工与测试安排",
+          "summary": "明确了张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。",
+          "points": [
+            "张伟负责录音页面",
+            "李明负责语音转文字",
+            "测试将在下周一进行"
+          ],
+          "pointTimes": [
+            10.684,
+            10.684,
+            10.684
+          ]
+        },
+        {
+          "start": 20,
+          "title": "数据处理要求",
+          "summary": "会议决定所有录音和文字将本地处理，不上传云端。",
+          "points": [
+            "所有录音和文字本地处理"
+          ],
+          "pointTimes": [
+            20.494
+          ]
+        },
+        {
+          "start": 28,
+          "title": "手机端开发时间安排",
+          "summary": "讨论了手机端的开发时间安排。",
+          "points": [
+            "你决定手机端的开发时间"
+          ],
+          "pointTimes": [
+            28.358
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "项目先开发电脑网页版，不开发手机软件和声纹识别功能。",
+          "support": 1,
+          "t": 0.424
+        },
+        {
+          "text": "张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。",
+          "support": 1,
+          "t": 10.684
+        },
+        {
+          "text": "所有录音和文字将本地处理，不上传云端。",
+          "support": 1,
+          "t": 20.494
+        }
+      ],
+      "todos": [
+        {
+          "text": "张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。",
+          "owner": "发言人1",
+          "due": "12月6日（周日）",
+          "support": 1,
+          "t": 10.684
+        },
+        {
+          "text": "手机端开发时间安排由你决定。",
+          "owner": "你",
+          "due": "12月6日（周日）",
+          "support": 1,
+          "t": 28.358
+        }
+      ],
+      "terms": [
+        {
+          "name": "correct spelling",
+          "note": "谁或什么，几句话",
+          "heard": [
+            "如何它被识别"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "项目先开发电脑网页版，不开发手机软件和声纹识别功能。",
+              "support": 1,
+              "t": 0.424
+            },
+            {
+              "text": "张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。",
+              "support": 1,
+              "t": 10.684
+            },
+            {
+              "text": "所有录音和文字将本地处理，不上传云端。",
+              "support": 1,
+              "t": 20.494
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "张伟负责录音页面，李明负责语音转文字，测试将在下周一进行。",
+              "owner": "发言人1",
+              "due": "12月6日（周日）",
+              "support": 1,
+              "t": 10.684
+            },
+            {
+              "text": "手机端开发时间安排由你决定。",
+              "owner": "你",
+              "due": "12月6日（周日）",
+              "support": 1,
+              "t": 28.358
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 4,
+      "updatedAt": "2026-12-05T12:32:39Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen253b",
+    "case": "c1",
+    "client_status": "client_failed",
+    "ui_seconds": 183.75,
+    "wall_seconds": 233.18699999991804,
+    "metrics": {
+      "prefill_ms": 13913.21875,
+      "prompt_tokens": 1369,
+      "generate_ms": 218948.53125,
+      "completion_tokens": 723,
+      "memory_mb": 3331.5859375,
+      "first_token_s": 13.954055588983465,
+      "total_s": 233.15838171495125,
+      "tokens_per_second": 3.3021459238493978
+    },
+    "usage": {
+      "prompt_tokens": 1369,
+      "completion_tokens": 723,
+      "total_tokens": 2092
+    },
+    "finish_reason": "stop",
+    "request_file": "1796474248205678400-015.json",
+    "notes": null
+  },
+  {
+    "model": "qwen253b",
+    "case": "c2",
+    "client_status": "displayed",
+    "ui_seconds": 175.40700000000652,
+    "wall_seconds": 170.4220000000205,
+    "metrics": {
+      "prefill_ms": 13862.8154296875,
+      "prompt_tokens": 1375,
+      "generate_ms": 156289.078125,
+      "completion_tokens": 521,
+      "memory_mb": 3332.33203125,
+      "first_token_s": 13.903090644977055,
+      "total_s": 170.37717114400584,
+      "tokens_per_second": 3.333566275074604
+    },
+    "usage": {
+      "prompt_tokens": 1375,
+      "completion_tokens": 521,
+      "total_tokens": 1896
+    },
+    "finish_reason": "stop",
+    "request_file": "1796474427740753200-016.json",
+    "notes": {
+      "title": "上线日期讨论",
+      "summary": "会议讨论了上线日期，但未决定具体日期，同意先完成测试。",
+      "topics": [
+        {
+          "start": 4,
+          "title": "上线日期",
+          "summary": "讨论上线日期，未达成一致。",
+          "points": [
+            "建议下周三上线"
+          ],
+          "pointTimes": [
+            4
+          ]
+        },
+        {
+          "start": 16,
+          "title": "云端备份",
+          "summary": "云端备份未被采纳。",
+          "points": [
+            "云端备份提议被否决"
+          ],
+          "pointTimes": [
+            28
+          ]
+        },
+        {
+          "start": 20,
+          "title": "测试负责人",
+          "summary": "测试负责人尚未确定。",
+          "points": [
+            "测试负责人未确定"
+          ],
+          "pointTimes": [
+            36
+          ]
+        },
+        {
+          "start": 24,
+          "title": "预算批准",
+          "summary": "预算尚未批准。",
+          "points": [
+            "预算未批准"
+          ],
+          "pointTimes": [
+            40
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "今天不决定上线日期，先完成测试。",
+          "support": 1,
+          "t": 20
+        }
+      ],
+      "todos": [
+        {
+          "text": "确定测试负责人",
+          "owner": "发言人2",
+          "due": "12月9日前",
+          "support": 0
+        },
+        {
+          "text": "批准预算",
+          "support": 0
+        }
+      ],
+      "terms": [
+        {
+          "name": "云端备份",
+          "note": "云备份",
+          "heard": []
+        },
+        {
+          "name": "测试负责人",
+          "note": "测试负责人",
+          "heard": []
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "今天不决定上线日期，先完成测试。",
+              "support": 1,
+              "t": 20
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "确定测试负责人",
+              "owner": "发言人2",
+              "due": "12月9日前",
+              "support": 0
+            },
+            {
+              "text": "批准预算",
+              "support": 0
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:40:27Z",
+      "final": true
+    }
+  },
+  {
+    "model": "qwen253b",
+    "case": "asr",
+    "client_status": "client_failed",
+    "ui_seconds": 117.04599999997299,
+    "wall_seconds": 113.31200000003446,
+    "metrics": {
+      "prefill_ms": 12571.3857421875,
+      "prompt_tokens": 1259,
+      "generate_ms": 100537.3359375,
+      "completion_tokens": 343,
+      "memory_mb": 3332.56640625,
+      "first_token_s": 12.620902362978086,
+      "total_s": 113.27916507498594,
+      "tokens_per_second": 3.411667882399721
+    },
+    "usage": {
+      "prompt_tokens": 1259,
+      "completion_tokens": 343,
+      "total_tokens": 1602
+    },
+    "finish_reason": "stop",
+    "request_file": "1796474552217027200-017.json",
+    "notes": null
+  },
+  {
+    "model": "deepseek15",
+    "case": "c1",
+    "client_status": "client_failed",
+    "ui_seconds": 183.7970000000205,
+    "wall_seconds": 222.23399999993853,
+    "metrics": {
+      "prefill_ms": 8245.9248046875,
+      "prompt_tokens": 1362,
+      "generate_ms": 213503.546875,
+      "completion_tokens": 1202,
+      "memory_mb": 1812.2109375,
+      "first_token_s": 8.292296789993998,
+      "total_s": 222.18785505497362,
+      "tokens_per_second": 5.629883051562302
+    },
+    "usage": {
+      "prompt_tokens": 1362,
+      "completion_tokens": 1202,
+      "total_tokens": 2564
+    },
+    "finish_reason": "stop",
+    "request_file": "1796474815074090200-019.json",
+    "notes": null
+  },
+  {
+    "model": "deepseek15",
+    "case": "c2",
+    "client_status": "displayed",
+    "ui_seconds": 147.2029999999795,
+    "wall_seconds": 141.3279999999795,
+    "metrics": {
+      "prefill_ms": 8228.0439453125,
+      "prompt_tokens": 1368,
+      "generate_ms": 132796.734375,
+      "completion_tokens": 739,
+      "memory_mb": 1812.51953125,
+      "first_token_s": 8.265308552014176,
+      "total_s": 141.31440918700537,
+      "tokens_per_second": 5.5648958799932835
+    },
+    "usage": {
+      "prompt_tokens": 1368,
+      "completion_tokens": 739,
+      "total_tokens": 2107
+    },
+    "finish_reason": "stop",
+    "request_file": "1796474966458323800-020.json",
+    "notes": {
+      "title": "本次会议总结",
+      "summary": "今天讨论的主要事项包括：1. 下周一上线测试计划；2. 提议下周三的上线日期；3. 提到云端备份是否需要加到测试计划中。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "测试计划",
+          "summary": "测试负责人尚未确定，预算也未批准。",
+          "points": [
+            "L7"
+          ],
+          "pointTimes": [
+            24
+          ]
+        },
+        {
+          "start": 0,
+          "title": "测试计划",
+          "summary": "测试负责人尚未确定，预算也未批准。",
+          "points": [
+            "L9"
+          ],
+          "pointTimes": [
+            32
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "测试负责人尚未确定，预算也未批准。",
+          "support": 2,
+          "t": 24
+        }
+      ],
+      "todos": [
+        {
+          "text": "测试负责人尚未确定，预算也未批准。",
+          "owner": "测试负责人",
+          "due": "11月6日（周三）",
+          "support": 2,
+          "t": 24
+        }
+      ],
+      "terms": [
+        {
+          "name": "正确的拼写错误",
+          "note": "对方",
+          "heard": [
+            "L5",
+            "L8",
+            "L10",
+            "L11"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "测试负责人尚未确定，预算也未批准。",
+              "support": 2,
+              "t": 24
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "测试负责人尚未确定，预算也未批准。",
+              "owner": "测试负责人",
+              "due": "11月6日（周三）",
+              "support": 2,
+              "t": 24
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:49:26Z",
+      "final": true
+    }
+  },
+  {
+    "model": "deepseek15",
+    "case": "asr",
+    "client_status": "client_failed",
+    "ui_seconds": 184.15600000007544,
+    "wall_seconds": 280.34399999992456,
+    "metrics": {
+      "prefill_ms": 7452.44189453125,
+      "prompt_tokens": 1252,
+      "generate_ms": 272340.09375,
+      "completion_tokens": 1535,
+      "memory_mb": 1812.7578125,
+      "first_token_s": 7.495092894998379,
+      "total_s": 280.3203896660125,
+      "tokens_per_second": 5.636334991531154
+    },
+    "usage": {
+      "prompt_tokens": 1252,
+      "completion_tokens": 1535,
+      "total_tokens": 2787
+    },
+    "finish_reason": "length",
+    "request_file": "1796475258812458400-021.json",
+    "notes": null
+  }
+]

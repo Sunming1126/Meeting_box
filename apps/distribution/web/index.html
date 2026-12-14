@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>盒子会议 · 下载</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#1d1d1f;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}main{max-width:520px;margin:48px auto;padding:0 22px 40px}.card{background:#fff;border-radius:24px;padding:28px;margin:18px 0}.icon{width:66px;height:66px;border-radius:18px;background:#007aff;display:grid;place-items:center;color:#fff;margin-bottom:18px}h1{font-size:28px;letter-spacing:-1px;margin:0}h2{font-size:18px;margin:0 0 14px}.muted{color:#6e6e73;font-size:14px}p{margin:8px 0 18px}.button{display:block;text-align:center;border-radius:14px;background:#007aff;color:#fff;text-decoration:none;padding:14px 10px;font-weight:600;margin:22px 0 10px}ol{margin:0;padding-left:23px}li{padding:5px 0}.notice{background:#fff3d6;color:#754b00;border-radius:14px;padding:16px;margin:18px 0}.qr{display:block;width:180px;height:180px;margin:18px auto}.address{text-align:center;overflow-wrap:anywhere;font-size:14px}.hash{font-size:11px;overflow-wrap:anywhere;color:#86868b}details{margin-top:20px}summary{font-size:14px;color:#6e6e73;cursor:pointer}footer{text-align:center;font-size:13px;color:#86868b}@media(max-width:400px){main{margin-top:28px}.card{padding:23px}}
+</style></head><body><main>
+<div class="card"><div class="icon"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="13" y="4" width="10" height="19" rx="5" stroke="currentColor" stroke-width="2.5"/><path d="M8 17v2a10 10 0 0 0 20 0v-2M18 29v4M13 33h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+<h1>盒子会议</h1><p class="muted">Android · ARM64 · v@@VERSION@@</p>
+<div id="wechat" class="notice" hidden>请点击微信右上角「…」，选择「在浏览器中打开」，再下载安装。</div>
+<a class="button" href="/app.apk">下载安卓版 · @@SIZE@@ MB</a>
+<p class="muted">安装包已包含手机离线语音识别模型，无需另外下载语音包。仅适用于 Android ARM64 手机。</p>
+</div>
+<section class="card"><h2>下载后直接安装</h2><ol><li>保持手机连接@@WIFI@@，点击上方下载按钮。</li><li>下载完成后，点击浏览器提示中的「打开」，或下拉通知栏点击下载完成通知。不用去文件管理器查找。</li><li>按系统提示安装。如询问权限，允许当前浏览器「安装未知应用」。</li><li>安装完成，点击「打开」进入盒子会议。</li></ol><p class="muted" style="margin-bottom:0">如果没看到下载通知，可在浏览器菜单的「下载内容」中打开安装包。微信内请先用右上角菜单在系统浏览器中打开。iPhone 无法安装此 APK。</p></section>
+<section class="card"><h2>分享给同一局域网的手机</h2><p class="muted">先连接@@WIFI@@，再扫描二维码打开本页。此链接不能在外地直接访问。</p><img class="qr" src="/qr.png" width="180" height="180" alt="盒子会议局域网下载页面二维码"><div class="address">@@URL@@</div><details><summary>安装包校验信息</summary><p class="hash">SHA256<br>@@SHA@@</p></details></section>
+<footer>由当前盒子提供下载</footer></main><script>if(/MicroMessenger/i.test(navigator.userAgent)){document.getElementById('wechat').hidden=false;}</script></body></html>

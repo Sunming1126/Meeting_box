@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "zip": "RK3588_会议部署包_无模型_20261127.zip",
+  "bytes": 612030635,
+  "sha256": "3c3aeadafefa041f209b97c9ea041372777a52409ea4246a402c160d82587690",
+  "zip_crc_verified": true,
+  "files": 90,
+  "allowlist_source_copy": true,
+  "private_values_in_loose_files": false,
+  "clean_built_image": true,
+  "model_weights_bundled": false,
+  "docker_layers_model_free": 10,
+  "second_hardware_tested": false
+}

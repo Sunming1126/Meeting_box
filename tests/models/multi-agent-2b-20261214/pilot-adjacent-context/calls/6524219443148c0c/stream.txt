@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"会议室空调又坏了，宋启穿着外套都觉得冷。","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0002","quote":"宋启：先说一句，会议室空调是不是又坏了？我穿着外套都觉得冷。"}]}],"relations":[]}

@@ -1,0 +1,1372 @@
+using HuiYi.Localization;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Media;
+using HuiYi.Speak;
+using HuiYi.Speech;
+using HuiYi.Sync;
+
+namespace HuiYi.App;
+
+public partial class SettingsWindow : Window
+{
+    private readonly AppModel model;
+    private bool loading = true;
+    private AsrModel? downloadingModel;
+    private int downloadPercent;
+    private CancellationTokenSource? modelDownloadCts;
+
+    public SettingsWindow(AppModel model)
+    {
+        this.model = model;
+        InitializeComponent();
+        UiText.Set(this, "Title", () => L.F("{0} · 设置", L.T("会译")));
+        Icon = Icons.Mark(64, false);
+        var s = model.Settings;
+        FillUiLanguages();
+        PropertyChangedEventManager.AddHandler(L.Instance, LanguageChanged, "Item[]");
+
+        Fill(TargetBox, [("auto", L.T("自动")), .. Languages.Target.Select(l => (l.Code, l.Name))], s.Target);
+        FillMachines();
+        ModeNotes.IsChecked = s.Display == DisplayMode.Notes;
+        ModeSubs.IsChecked = s.Display == DisplayMode.Subtitles;
+        FontSlider.Value = s.SubtitleFontSize;
+        UiText.Set(FontText, "Text", () => L.F("悬浮字幕字号  {0:0}", s.SubtitleFontSize));
+        var opacityPct = Math.Round(AppSettings.ClampOpacity(s.OverlayOpacity) * 100);
+        OpacitySlider.Value = opacityPct;
+        UiText.Set(OpacityText, "Text", () => L.F("窗口不透明度  {0:0}%", OpacitySlider.Value));
+        TranslateOn.IsChecked = s.TranslationOn;
+        VoicesOn.IsChecked = s.SpeakerVoices;
+        RedoOn.IsChecked = s.RedoSpeakers;
+        FillSpeakerDisplay();
+        RenderSpeakerKeywordsCount();
+        RenderVoiceLibraryCount();
+        FillAsrLanguages();
+        RenderModels();
+        LiveNotesOn.IsChecked = s.LiveNotes;
+        GlossaryOn.IsChecked = s.GlossaryOn;
+        GlossaryAiOn.IsChecked = s.GlossaryAiCheck;
+        UiText.Set(GlossaryHelp, "Text", () => L.F("词库里有 {0} 个词条。人名、产品名、术语被认错时会自动改对，翻译和纪要也按词库的写法和译法来。", model.Glossary.Terms.Count));
+        model.Glossary.Changed += () => Dispatcher.BeginInvoke(() => UiText.Set(GlossaryHelp, "Text", () => L.F("词库里有 {0} 个词条。人名、产品名、术语被认错时会自动改对，翻译和纪要也按词库的写法和译法来。", model.Glossary.Terms.Count)));
+        Capturable.IsChecked = s.HideFromCaptures;
+        RenderFrom();
+
+        Fill(PresetBox, ProviderPreset.All.Select(p => (p.Id, L.T(p.Name))).ToArray(), "");
+        FillTemplates();
+        Fill(NotesLangBox, [("auto", L.T("跟字幕一致")), .. Languages.Target.Select(l => (l.Code, l.Name))], s.NotesLanguage);
+
+        SpeakOn.IsChecked = s.SpeakEnabled;
+        KeyCtrl.IsChecked = s.SpeakKey == SpeakKey.RightCtrl;
+        KeyAlt.IsChecked = s.SpeakKey == SpeakKey.RightAlt;
+        Fill(SpeakTargetBox, [("auto", L.T("自动（对方用的语言）")), .. Languages.Target.Select(l => (l.Code, l.Name))], s.SpeakTarget);
+        MonitorOn.IsChecked = s.SpeakMonitor;
+        RouteOn.IsChecked = s.SpeakRouteMic;
+        FillMics();
+
+        FollowApps.IsChecked = s.FollowMeetingApps;
+        MeetingDetectOn.IsChecked = s.MeetingDetectPrompt;
+        KeepAudioOn.IsChecked = s.KeepAudio;
+        Fill(AudioRetentionBox, [("7", L.T("7 天后自动清理")), ("30", L.T("30 天后自动清理")), ("90", L.T("90 天后自动清理")), ("0", L.T("不自动清理"))], s.AudioRetentionDays.ToString());
+        Fill(SilenceBox, [("Prompt", L.T("先提醒再结束")), ("End", L.T("直接结束")), ("Off", L.T("不处理"))], s.SilenceEnd.ToString());
+        Fill(SilenceMinBox, new[] { 5, 10, 15, 30 }.Select(m => (m.ToString(), L.F("{0} 分钟", m))).ToArray(), s.SilenceMinutes.ToString());
+        LoginOn.IsChecked = s.LaunchAtLogin;
+        TrayStartOn.IsChecked = s.TrayClickStarts;
+        UiText.Set(AboutText, "Text", () => L.T("语音识别与发言人区分都在本机完成。开源组件与许可见安装目录里的 NOTICE。"));
+        App.Updates.Changed += () => Dispatcher.BeginInvoke(RenderUpdates);
+        RenderUpdates();
+
+        model.Ai.Changed += () => Dispatcher.BeginInvoke(RenderKey);
+        // The translation switch also lives in the panel and the tray menu.
+        model.StateChanged += () =>
+        {
+            // Templates may have changed in the template center.
+            if (!TemplateDefaultBox.IsDropDownOpen) FillTemplates();
+            var was = loading;
+            loading = true;
+            TranslateOn.IsChecked = model.Settings.TranslationOn;
+            loading = was;
+            RenderModels();
+            RenderSyncStatus();
+        };
+        model.Voices.Changed += OnVoicesChanged;
+        Closed += (_, _) =>
+        {
+            model.Voices.Changed -= OnVoicesChanged;
+            modelDownloadCts?.Cancel();
+        };
+        Activated += (_, _) => { _ = RefreshDevices(); RenderVoices(); RenderVoiceLibraryCount(); RenderModels(); RenderSyncStatus(); };
+        RenderProviders();
+        RenderKey();
+        RenderCable();
+        _ = RefreshDevices();
+        RenderVoices();
+        RenderModels();
+        InitSyncUi();
+        loading = false;
+    }
+
+    private static void Fill(ComboBox box, (string Tag, string Text)[] items, string selected)
+    {
+        box.Items.Clear();
+        foreach (var (tag, text) in items)
+        {
+            var item = new ComboBoxItem { Content = text, Tag = tag };
+            box.Items.Add(item);
+            if (tag == selected) box.SelectedItem = item;
+        }
+        if (box.SelectedItem == null && box.Items.Count > 0) box.SelectedIndex = 0;
+    }
+
+    private void FillMachines() => Fill(MachineBox,
+        [(MachineTranslators.Auto, L.T("自动（推荐）")), (MachineTranslators.Ai, L.T("AI 大模型")), .. MachineTranslators.All.Select(e => (e.Id, L.T(e.Name)))], model.Settings.MachineTranslator);
+
+    private void FillSpeakerDisplay() => Fill(SpeakerDisplayBox,
+        [(nameof(SpeakerDisplayMode.Name), L.T("仅姓名")),
+         (nameof(SpeakerDisplayMode.NameWithNumber), L.T("姓名（编号）")),
+         (nameof(SpeakerDisplayMode.NumberOnly), L.T("仅编号（匿名）"))],
+        model.Settings.SpeakerDisplay.ToString());
+
+    private void RenderSpeakerKeywordsCount() =>
+        UiText.Set(SpeakerKeywordsCount, "Text", () => L.F("{0} 个触发词", SpeakerNameGuess.EffectiveKeywords(model.Settings.SpeakerNameKeywords).Count));
+
+    private void OnVoicesChanged() => Dispatcher.BeginInvoke(RenderVoiceLibraryCount);
+
+    private void RenderVoiceLibraryCount() =>
+        UiText.Set(VoiceLibraryCount, "Text", () => L.F("已记住 {0} 人", model.Voices.Count));
+
+    private void VoiceLibrary_Click(object sender, RoutedEventArgs e)
+    {
+        new VoiceLibraryWindow(model) { Owner = this }.ShowDialog();
+        RenderVoiceLibraryCount();
+    }
+
+    private static string TagOf(ComboBox box) => (box.SelectedItem as ComboBoxItem)?.Tag as string ?? "";
+
+    private void FillUiLanguages() => Fill(UiLanguageBox,
+        [("auto", L.T("跟随系统")), ("zh-CN", "简体中文"), ("zh-TW", "繁體中文"),
+         ("en", "English"), ("ja", "日本語"), ("ko", "한국어")], model.Settings.UiLanguage);
+
+    private void UiLanguage_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading) return;
+        model.Settings.UiLanguage = TagOf(UiLanguageBox);
+        model.Settings.Save();
+        L.SetLanguage(model.Settings.UiLanguage);
+    }
+
+    private void LanguageChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
+    {
+        var wasLoading = loading;
+        loading = true;
+        FillUiLanguages();
+        Fill(TargetBox, [("auto", L.T("自动")), .. Languages.Target.Select(l => (l.Code, l.Name))], model.Settings.Target);
+        FillMachines();
+        FillSpeakerDisplay();
+        RenderSpeakerKeywordsCount();
+        RenderVoiceLibraryCount();
+        FillAsrLanguages();
+        RenderModels();
+        Fill(NotesLangBox, [("auto", L.T("跟字幕一致")), .. Languages.Target.Select(l => (l.Code, l.Name))], model.Settings.NotesLanguage);
+        Fill(SpeakTargetBox, [("auto", L.T("自动（对方用的语言）")), .. Languages.Target.Select(l => (l.Code, l.Name))], model.Settings.SpeakTarget);
+        Fill(SilenceBox, [("Prompt", L.T("先提醒再结束")), ("End", L.T("直接结束")), ("Off", L.T("不处理"))], model.Settings.SilenceEnd.ToString());
+        Fill(SilenceMinBox, new[] { 5, 10, 15, 30 }.Select(m => (m.ToString(), L.F("{0} 分钟", m))).ToArray(), model.Settings.SilenceMinutes.ToString());
+        FillMics();
+        FillTemplates();
+        var preset = TagOf(PresetBox);
+        Fill(PresetBox, ProviderPreset.All.Select(p => (p.Id, L.T(p.Name))).ToArray(), preset);
+        RenderUpdates();
+        RenderVoices();
+        RenderKey();
+        FillSyncPresets();
+        RenderSyncFieldsForPreset();
+        RenderSyncStatus();
+        loading = wasLoading;
+    }
+
+    private void Changed(object sender, RoutedEventArgs e)
+    {
+        if (loading) return;
+        // Applied first: saving raises StateChanged, which puts the switch back to the stored value.
+        model.SetTranslation(TranslateOn.IsChecked == true);
+        var s = model.Settings;
+        var oldDisplay = s.Display;
+        var oldCapturable = s.HideFromCaptures;
+        s.Target = TagOf(TargetBox);
+        s.MachineTranslator = TagOf(MachineBox) is { Length: > 0 } machine ? machine : MachineTranslators.Auto;
+        s.Display = ModeSubs.IsChecked == true ? DisplayMode.Subtitles : DisplayMode.Notes;
+        s.SpeakerVoices = VoicesOn.IsChecked == true;
+        s.RedoSpeakers = RedoOn.IsChecked == true;
+        if (Enum.TryParse<SpeakerDisplayMode>(TagOf(SpeakerDisplayBox), out var spMode)) s.SpeakerDisplay = spMode;
+        s.LiveNotes = LiveNotesOn.IsChecked == true;
+        s.GlossaryOn = GlossaryOn.IsChecked == true;
+        s.GlossaryAiCheck = GlossaryAiOn.IsChecked == true;
+        s.HideFromCaptures = Capturable.IsChecked == true;
+        s.NotesLanguage = TagOf(NotesLangBox);
+        if (TagOf(TemplateDefaultBox) is { Length: > 0 } tid) s.DefaultTemplateId = tid;
+        s.SpeakEnabled = SpeakOn.IsChecked == true;
+        s.SpeakKey = KeyAlt.IsChecked == true ? SpeakKey.RightAlt : SpeakKey.RightCtrl;
+        s.SpeakTarget = TagOf(SpeakTargetBox);
+        s.SpeakMonitor = MonitorOn.IsChecked == true;
+        s.SpeakRouteMic = RouteOn.IsChecked == true;
+        s.SpeakMicId = TagOf(MicBox) is { Length: > 0 } mic ? mic : null;
+        s.ListenMicId = TagOf(ListenMicBox) is { Length: > 0 } room ? room : null;
+        s.FollowMeetingApps = FollowApps.IsChecked == true;
+        s.MeetingDetectPrompt = MeetingDetectOn.IsChecked == true;
+        s.KeepAudio = KeepAudioOn.IsChecked == true;
+        s.AudioRetentionDays = int.TryParse(TagOf(AudioRetentionBox), out var rd) ? rd : 30;
+        s.SilenceEnd = Enum.TryParse<MeetingEndWatch.Silence>(TagOf(SilenceBox), out var sil) ? sil : MeetingEndWatch.Silence.Prompt;
+        s.SilenceMinutes = int.TryParse(TagOf(SilenceMinBox), out var m) ? m : 10;
+        s.TrayClickStarts = TrayStartOn.IsChecked == true;
+        if (s.LaunchAtLogin != (LoginOn.IsChecked == true))
+        {
+            s.LaunchAtLogin = LoginOn.IsChecked == true;
+            Native.SetLaunchAtLogin(s.LaunchAtLogin);
+        }
+        model.SaveSettings();
+        if (oldDisplay != s.Display || oldCapturable != s.HideFromCaptures) ((App)Application.Current).SwitchDisplay();
+        if (sender == SpeakTargetBox) RenderVoices();
+    }
+
+    private void Font_Changed(object sender, RoutedPropertyChangedEventArgs<double> e)
+    {
+        if (FontText == null) return;
+        UiText.Set(FontText, "Text", () => L.F("悬浮字幕字号  {0:0}", FontSlider.Value));
+        if (loading) return;
+        model.Settings.SubtitleFontSize = FontSlider.Value;
+        model.SaveSettings();
+    }
+
+    private void Opacity_Changed(object sender, RoutedPropertyChangedEventArgs<double> e)
+    {
+        if (OpacityText == null) return;
+        UiText.Set(OpacityText, "Text", () => L.F("窗口不透明度  {0:0}%", OpacitySlider.Value));
+        if (loading) return;
+        model.Settings.OverlayOpacity = AppSettings.ClampOpacity(OpacitySlider.Value / 100.0);
+        model.SaveSettings();
+        ((App)Application.Current).ApplyOverlayOpacity();
+    }
+
+    // MARK: Notes templates
+
+    private void FillTemplates()
+    {
+        var was = loading;
+        loading = true;
+        Fill(TemplateDefaultBox, model.Templates.Select(t => (t.Id, $"{(t.BuiltIn ? L.T(t.Name) : t.Name)}　· {L.T(t.Category)}")).ToArray(), model.Settings.DefaultTemplateId);
+        loading = was;
+    }
+
+    private void Templates_Click(object sender, RoutedEventArgs e) => ((App)Application.Current).OpenTemplates();
+
+    private void SpeakerKeywords_Click(object sender, RoutedEventArgs e)
+    {
+        var items = SpeakerNameGuess.EffectiveKeywords(model.Settings.SpeakerNameKeywords).ToList();
+        var dlg = new Window
+        {
+            Owner = this,
+            Title = L.T("姓名识别触发词"),
+            Width = 480,
+            Height = 420,
+            MinWidth = 420,
+            MinHeight = 350,
+            Background = Background,
+            Foreground = Theme.Ink,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            Icon = Icons.Mark(64, false),
+        };
+
+        var chipBg = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0xEC, 0xEE, 0xFC));
+        var chipBorder = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0xD5, 0xDA, 0xFA));
+        var chipInk = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0x36, 0x40, 0xA8));
+        chipBg.Freeze(); chipBorder.Freeze(); chipInk.Freeze();
+
+        var root = new DockPanel { Margin = new Thickness(20, 16, 20, 16) };
+
+        var top = new StackPanel { Margin = new Thickness(0, 0, 0, 12) };
+        top.Children.Add(new TextBlock
+        {
+            Text = L.T("对话中出现这些词时，会更快触发 AI 识别发言人姓名，并将其作为提取线索。"),
+            Style = (Style)FindResource("Helper"),
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 0, 0, 10),
+        });
+
+        var addRow = new DockPanel();
+        var addBtn = new Button
+        {
+            Content = L.T("添加"),
+            Style = (Style)FindResource("PrimaryBtn"),
+            Margin = new Thickness(8, 0, 0, 0),
+            Padding = new Thickness(14, 6, 14, 6),
+        };
+        DockPanel.SetDock(addBtn, Dock.Right);
+        addRow.Children.Add(addBtn);
+
+        var inputGrid = new Grid();
+        var addBox = new TextBox { FontSize = 13, Padding = new Thickness(10, 6, 10, 6), VerticalContentAlignment = VerticalAlignment.Center };
+        var placeholder = new TextBlock
+        {
+            Text = L.T("输入触发词，如：有请、总、老师"),
+            Foreground = Theme.Grey2,
+            FontSize = 12.5,
+            Margin = new Thickness(12, 0, 8, 0),
+            VerticalAlignment = VerticalAlignment.Center,
+            IsHitTestVisible = false,
+        };
+        addBox.TextChanged += (_, _) => placeholder.Visibility = string.IsNullOrEmpty(addBox.Text) ? Visibility.Visible : Visibility.Collapsed;
+        inputGrid.Children.Add(addBox);
+        inputGrid.Children.Add(placeholder);
+        addRow.Children.Add(inputGrid);
+        top.Children.Add(addRow);
+
+        DockPanel.SetDock(top, Dock.Top);
+        root.Children.Add(top);
+
+        var bar = new DockPanel { Margin = new Thickness(0, 14, 0, 0) };
+        var resetBtn = new Button { Content = L.T("恢复默认"), Style = (Style)FindResource("GhostBtn"), HorizontalAlignment = HorizontalAlignment.Left };
+        DockPanel.SetDock(resetBtn, Dock.Left);
+        bar.Children.Add(resetBtn);
+
+        var actions = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        var cancelBtn = new Button { Content = L.T("取消"), Style = (Style)FindResource("Btn"), Margin = new Thickness(0, 0, 8, 0) };
+        cancelBtn.Click += (_, _) => dlg.DialogResult = false;
+        var saveBtn = new Button { Content = L.T("保存"), Style = (Style)FindResource("PrimaryBtn") };
+        actions.Children.Add(cancelBtn);
+        actions.Children.Add(saveBtn);
+        bar.Children.Add(actions);
+        DockPanel.SetDock(bar, Dock.Bottom);
+        root.Children.Add(bar);
+
+        var card = new Border
+        {
+            Style = (Style)FindResource("Panel"),
+            Margin = new Thickness(0),
+            Padding = new Thickness(14, 12, 14, 12),
+        };
+        var cardDock = new DockPanel();
+        var countText = new TextBlock
+        {
+            FontSize = 11.5,
+            Foreground = Theme.Grey,
+            Margin = new Thickness(0, 0, 0, 8),
+        };
+        DockPanel.SetDock(countText, Dock.Top);
+        cardDock.Children.Add(countText);
+
+        var chipsWrap = new WrapPanel();
+        var emptyHint = new TextBlock
+        {
+            Text = L.T("暂无触发词，可在上方添加或点恢复默认"),
+            Foreground = Theme.Grey2,
+            FontSize = 12.5,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Center,
+            Margin = new Thickness(0, 24, 0, 24),
+        };
+        var scrollContent = new Grid();
+        scrollContent.Children.Add(chipsWrap);
+        scrollContent.Children.Add(emptyHint);
+        cardDock.Children.Add(new ScrollViewer { VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Content = scrollContent });
+        card.Child = cardDock;
+        root.Children.Add(card);
+
+        void RenderChips()
+        {
+            chipsWrap.Children.Clear();
+            countText.Text = L.F("{0} 个触发词", items.Count);
+            emptyHint.Visibility = items.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
+            foreach (var word in items.ToList())
+            {
+                var kw = word;
+                var row = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+                row.Children.Add(new TextBlock
+                {
+                    Text = kw,
+                    FontSize = 12.5,
+                    FontWeight = FontWeights.Medium,
+                    Foreground = chipInk,
+                    VerticalAlignment = VerticalAlignment.Center,
+                });
+                var delBtn = new Button
+                {
+                    Content = "×",
+                    FontSize = 13,
+                    Foreground = Theme.Grey,
+                    Background = System.Windows.Media.Brushes.Transparent,
+                    BorderThickness = new Thickness(0),
+                    Padding = new Thickness(5, 0, 2, 1),
+                    Margin = new Thickness(2, 0, 0, 0),
+                    Cursor = System.Windows.Input.Cursors.Hand,
+                    VerticalAlignment = VerticalAlignment.Center,
+                };
+                delBtn.Click += (_, _) =>
+                {
+                    items.Remove(kw);
+                    RenderChips();
+                };
+                row.Children.Add(delBtn);
+
+                chipsWrap.Children.Add(new Border
+                {
+                    Background = chipBg,
+                    BorderBrush = chipBorder,
+                    BorderThickness = new Thickness(1),
+                    CornerRadius = new CornerRadius(14),
+                    Padding = new Thickness(10, 4, 6, 4),
+                    Margin = new Thickness(0, 0, 8, 8),
+                    Child = row,
+                });
+            }
+        }
+
+        void AddFromInput()
+        {
+            var added = SpeakerNameGuess.ParseKeywords(addBox.Text);
+            if (added.Count == 0) return;
+            foreach (var kw in added)
+                if (!items.Any(x => string.Equals(x, kw, StringComparison.OrdinalIgnoreCase))) items.Add(kw);
+            addBox.Clear();
+            addBox.Focus();
+            RenderChips();
+        }
+
+        addBtn.Click += (_, _) => AddFromInput();
+        addBox.KeyDown += (_, ke) =>
+        {
+            if (ke.Key == System.Windows.Input.Key.Enter)
+            {
+                AddFromInput();
+                ke.Handled = true;
+            }
+        };
+        resetBtn.Click += (_, _) =>
+        {
+            items = SpeakerNameGuess.DefaultKeywords.ToList();
+            RenderChips();
+        };
+        saveBtn.Click += (_, _) =>
+        {
+            if (!string.IsNullOrWhiteSpace(addBox.Text)) AddFromInput();
+            var isDefault = items.SequenceEqual(SpeakerNameGuess.DefaultKeywords, StringComparer.OrdinalIgnoreCase);
+            model.Settings.SpeakerNameKeywords = isDefault ? null : items;
+            model.SaveSettings();
+            RenderSpeakerKeywordsCount();
+            model.Say(isDefault ? L.T("已恢复默认触发词") : L.T("已保存触发词"));
+            dlg.DialogResult = true;
+        };
+
+        RenderChips();
+        dlg.Content = root;
+        dlg.ShowDialog();
+    }
+
+    // MARK: AI services
+
+    /// The service being edited: always the one in use (switching the active one switches the editor).
+    private AiProvider? editing;
+
+    private void RenderProviders()
+    {
+        var s = model.Settings;
+        var was = loading;
+        loading = true;
+        Fill(ActiveBox, s.Providers.Select(p => (p.Id, $"{p.Name} · {p.Model}")).ToArray(), s.ActiveProvider()?.Id ?? "");
+        if (s.Providers.Count == 0) ActiveBox.Items.Add(UiText.Bind(new ComboBoxItem { Content = L.T("还没有添加 AI 服务"), Tag = "", IsEnabled = false }, ("Content", () => L.T("还没有添加 AI 服务"))));
+        if (s.Providers.Count == 0) ActiveBox.SelectedIndex = 0;
+        loading = was;
+        LoadEditor(s.ActiveProvider());
+    }
+
+    private void LoadEditor(AiProvider? p)
+    {
+        editing = p;
+        EditorCard.Visibility = p == null ? Visibility.Collapsed : Visibility.Visible;
+        if (p == null) return;
+        var was = loading;
+        loading = true;
+        PresetBox.SelectedItem = PresetBox.Items.Cast<ComboBoxItem>().FirstOrDefault(i => (string)i.Tag == p.Preset);
+        NameBox.Text = p.Name;
+        UrlBox.Text = p.BaseUrl;
+        KeyBox.Clear();
+        SetModels(p.Info.Models, p.Model);
+        loading = was;
+        RenderPresetHints(p.Info, p.Id);
+    }
+
+    private void SetModels(IEnumerable<string> models, string current)
+    {
+        ModelBox.Items.Clear();
+        foreach (var m in models) ModelBox.Items.Add(new ComboBoxItem { Content = m, Tag = m });
+        ModelBox.Text = current;
+    }
+
+    private void RenderPresetHints(ProviderPreset info, string providerId)
+    {
+        UiText.Set(PresetHint, "Text", () => L.T(info.Hint ?? ""));
+        PresetHint.Visibility = info.Hint == null ? Visibility.Collapsed : Visibility.Visible;
+        UrlBox.IsReadOnly = false;
+        var saved = AIKey.Read(providerId);
+        UiText.Set(KeyHint, "Text", () => info.KeyOptional ? L.T("这个服务不需要 key") : saved != null ? L.F("已保存 {0}，留空则不修改", AIKey.Masked(saved)) : L.T("还没有填写"));
+        UiText.Set(KeyLink, "Content", () => info.KeyOptional ? L.T("打开服务官网 ↗") : L.T("去申请 key ↗"));
+        KeyLink.Visibility = info.KeyUrl.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
+        UiText.Set(ModelHint, "Text", () => info.Models.Length > 0 ? L.T("可以从列表里选，也可以直接输入模型名") : L.T("直接输入模型名，或先填 key 再获取列表"));
+    }
+
+    private void RenderKey()
+    {
+        var ai = model.Ai;
+        UiText.Set(KeyState, "Text", () => ai.Current == null ? L.T("未设置：添加一个 AI 服务后即可生成纪要") : ai.State switch
+        {
+            AiClient.KeyState.None => L.F("{0}：还没有填写 API key", ai.Current.Name),
+            AiClient.KeyState.Checking => L.F("正在验证 {0}…", ai.Describe),
+            AiClient.KeyState.Ok => L.F("✓ {0} 可用 · 响应 {1:0.0} 秒", ai.Describe, ai.CheckSeconds),
+            AiClient.KeyState.Invalid => L.F("{0}：key 不可用，请检查后重新填写", ai.Current.Name),
+            AiClient.KeyState.Unreachable => $"{ai.Current.Name}：{ai.CheckError ?? "暂时连不上，请检查网络或代理"}",
+            _ => L.F("{0}（尚未验证）", ai.Describe),
+        });
+        KeyState.Foreground = ai.State is AiClient.KeyState.Invalid or AiClient.KeyState.Unreachable ? Theme.Warn
+            : ai.State == AiClient.KeyState.Ok ? Theme.OnAir : Theme.Ink;
+    }
+
+    private void Active_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading || TagOf(ActiveBox) is not { Length: > 0 } id) return;
+        model.Settings.ActiveProviderId = id;
+        model.SaveSettings();
+        model.Ai.Refresh();
+        _ = model.Ai.Check();
+        LoadEditor(model.Settings.ActiveProvider());
+    }
+
+    private void AddProvider_Click(object sender, RoutedEventArgs e)
+    {
+        // A new service starts as the aggregator (one key, many models); the platform is one click away.
+        var p = ProviderPreset.Find("ucloud").Create();
+        if (model.Settings.Providers.Any(x => x.Name == p.Name)) p.Name += $" {model.Settings.Providers.Count + 1}";
+        model.Settings.Providers.Add(p);
+        model.Settings.ActiveProviderId = p.Id;
+        model.SaveSettings();
+        model.Ai.Refresh();
+        RenderProviders();
+        RenderKey();
+        PresetBox.Focus();
+    }
+
+    /// Picking a platform fills in its address and a model; the name follows unless the user set one.
+    private void Preset_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading || editing == null) return;
+        var info = ProviderPreset.Find(TagOf(PresetBox));
+        var oldInfo = editing.Info;
+        if (NameBox.Text.Trim().Length == 0 || NameBox.Text.StartsWith(oldInfo.Name)) NameBox.Text = info.Name;
+        if (info.BaseUrl.Length > 0 || oldInfo.Id != "custom") UrlBox.Text = info.BaseUrl;
+        SetModels(info.Models, info.Models.FirstOrDefault() ?? "");
+        RenderPresetHints(info, editing.Id);
+    }
+
+    /// The editor's values into the service (the key only when one was typed).
+    private bool ApplyEditor()
+    {
+        if (editing == null) return false;
+        var info = ProviderPreset.Find(TagOf(PresetBox));
+        var url = info.NormalizeBaseUrl(UrlBox.Text);
+        if (!Uri.TryCreate(url, UriKind.Absolute, out var u) || u.Scheme is not ("http" or "https"))
+        {
+            UiText.Set(ModelHint, "Text", () => L.T("Base URL 不对，应该像 https://api.example.com/v1"));
+            ModelHint.Foreground = Theme.Warn;
+            return false;
+        }
+        ModelHint.ClearValue(ForegroundProperty);
+        editing.Preset = TagOf(PresetBox) is { Length: > 0 } preset ? preset : "custom";
+        editing.Name = NameBox.Text.Trim() is { Length: > 0 } n ? n : editing.Info.Name;
+        editing.BaseUrl = url.TrimEnd('/');
+        UrlBox.Text = editing.BaseUrl;
+        editing.Model = ModelBox.Text.Trim();
+        if (KeyBox.Password.Trim() is { Length: > 0 } key) AIKey.Save(editing.Id, key);
+        KeyBox.Clear();
+        model.SaveSettings();
+        return true;
+    }
+
+    private async void SaveProvider_Click(object sender, RoutedEventArgs e)
+    {
+        if (!ApplyEditor() || editing == null) return;
+        if (editing.Model.Length == 0)
+        {
+            UiText.Set(ModelHint, "Text", () => L.T("请先选择或输入一个模型"));
+            ModelHint.Foreground = Theme.Warn;
+            return;
+        }
+        model.Settings.ActiveProviderId = editing.Id;
+        model.SaveSettings();
+        SaveBtn.IsEnabled = false;
+        model.Ai.Refresh();
+        RenderProviders();
+        await model.Ai.Check();
+        SaveBtn.IsEnabled = true;
+        RenderKey();
+    }
+
+    private async void FetchModels_Click(object sender, RoutedEventArgs e)
+    {
+        if (!ApplyEditor() || editing == null) return;
+        FetchBtn.IsEnabled = false;
+        UiText.Set(ModelHint, "Text", () => L.T("正在获取…"));
+        try
+        {
+            var list = await AiClient.ListModels(editing);
+            SetModels(list, editing.Model);
+            UiText.Set(ModelHint, "Text", () => list.Count == 0 ? L.T("这个服务没有返回模型，请直接输入模型名") : L.F("共 {0} 个模型，点右侧箭头选择", list.Count));
+            if (list.Count > 0) ModelBox.IsDropDownOpen = true;
+        }
+        catch (AiException ex) when (ex.Failure == AiFailure.InvalidKey)
+        {
+            UiText.Set(ModelHint, "Text", () => L.T("key 不对或没有权限，请检查"));
+        }
+        catch (Exception)
+        {
+            UiText.Set(ModelHint, "Text", () => L.T("这个服务不支持获取模型列表，请直接输入模型名"));
+        }
+        FetchBtn.IsEnabled = true;
+    }
+
+    private void DeleteProvider_Click(object sender, RoutedEventArgs e)
+    {
+        if (editing == null) return;
+        if (!Dialog.Confirm(this, L.F("删除「{0}」？", editing.Name), L.T("这个 AI 服务和它的 API key 会一起删除。"), L.T("删除"), danger: true)) return;
+        AIKey.Remove(editing.Id);
+        model.Settings.Providers.Remove(editing);
+        if (model.Settings.ActiveProviderId == editing.Id) model.Settings.ActiveProviderId = model.Settings.Providers.FirstOrDefault()?.Id;
+        model.SaveSettings();
+        model.Ai.Refresh();
+        if (model.Ai.HasKey) _ = model.Ai.Check();
+        RenderProviders();
+        RenderKey();
+    }
+
+    private void GetKey_Click(object sender, RoutedEventArgs e)
+    {
+        var url = ProviderPreset.Find(TagOf(PresetBox)).KeyUrl;
+        if (url.Length > 0) Native.Open(url);
+    }
+
+    // MARK: Speaking
+
+    private string SpeakLanguage()
+    {
+        var t = TagOf(SpeakTargetBox);
+        var resolved = string.IsNullOrWhiteSpace(t) || t.Equals("auto", StringComparison.OrdinalIgnoreCase)
+            ? model.Speak?.Target() ?? "en"
+            : t;
+        return string.IsNullOrWhiteSpace(resolved) || resolved.Equals("auto", StringComparison.OrdinalIgnoreCase)
+            ? "en"
+            : resolved;
+    }
+
+    private void RenderVoices()
+    {
+        var lang = SpeakLanguage();
+        var voices = Voices.All.Where(v => Voices.Fits(v, lang)).ToList();
+        var was = loading;
+        loading = true;
+        VoiceBox.Items.Clear();
+        var preferred = Voices.For(lang, model.Settings.Voices.GetValueOrDefault(lang));
+        foreach (var v in voices)
+        {
+            var item = new ComboBoxItem { Content = v.DisplayName, Tag = v.Id };
+            VoiceBox.Items.Add(item);
+            if (v.Id == preferred?.Id) VoiceBox.SelectedItem = item;
+        }
+        loading = was;
+        var name = L.T(Languages.ChineseName(lang));
+        var ming = model.Ai.HasMingVoices && SpeakEngine.MingVoice(lang) != null;
+        var missing = voices.Count == 0;
+        VoiceRow.Visibility = missing && !ming ? Visibility.Collapsed : Visibility.Visible;
+        VoiceMissing.Visibility = missing && !ming ? Visibility.Visible : Visibility.Collapsed;
+        VoiceSettingsBtn.Visibility = missing ? Visibility.Visible : Visibility.Collapsed;
+        if (!installingVoice)
+        {
+            UiText.Set(VoiceMissingText, "Text", () => L.F("这台电脑还没有{0}语音", name));
+            UiText.Set(VoiceInstallBtn, "Content", () => L.F("一键安装{0}语音", name));
+            VoiceInstallBtn.IsEnabled = true;
+        }
+        UiText.Set(VoiceHelp, "Text", () => ming && !model.Settings.Voices.ContainsKey(lang)
+            ? L.F("当前使用蚂蚁百灵：{0}默认用 Ming 合成；选一个 Windows 声音则改用它。", name)
+            : missing
+                ? L.F("安装 Windows 自带的{0}语音包（从 Windows 更新下载，约几十 MB，需要管理员权限）。装好后在这里选声音、试听。", name)
+                : L.F("播报{0}时使用的 Windows 语音。", name));
+    }
+
+    private bool installingVoice;
+
+    private async void VoiceInstall_Click(object sender, RoutedEventArgs e)
+    {
+        var lang = SpeakLanguage();
+        var name = L.T(Languages.ChineseName(lang));
+        installingVoice = true;
+        VoiceInstallBtn.IsEnabled = false;
+        UiText.Set(VoiceInstallBtn, "Content", () => L.T("安装中…"));
+        // Windows reports no progress to us: show the time so far, so a slow download doesn't look frozen.
+        var started = DateTime.Now;
+        var tick = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+        tick.Tick += (_, _) =>
+        {
+            var t = DateTime.Now - started;
+            UiText.Set(VoiceMissingText, "Text", () => L.F("正在从 Windows 更新下载{0}语音 · 已用 {1}:{2:00}", name, (int)t.TotalMinutes, t.Seconds));
+        };
+        tick.Start();
+        UiText.Set(VoiceMissingText, "Text", () => L.F("正在从 Windows 更新下载{0}语音 · 已用 0:00", name));
+        UiText.Set(VoiceHelp, "Text", () => L.T("Windows 更新有时较慢，可能要几分钟；可以先关掉这个窗口，装好后重新打开设置就能选声音。"));
+        var result = await Voices.Install(lang);
+        tick.Stop();
+        installingVoice = false;
+        RenderVoices();
+        UiText.Set(VoiceHelp, "Text", () => result switch
+        {
+            Voices.InstallResult.Installed => L.F("✓ {0}语音装好了，可以试听。", name),
+            Voices.InstallResult.NeedsRestart => L.F("{0}语音已经安装，重启会译后就能在这里选到。", name),
+            Voices.InstallResult.Cancelled => L.T("安装已取消。"),
+            _ => L.F("没能自动安装（可能是公司电脑限制了 Windows 更新）。可以点下面的按钮，在系统设置 › 语音 › 添加语音 里手动添加{0}。", name),
+        });
+    }
+
+    private void VoiceSettings_Click(object sender, RoutedEventArgs e) => Native.Open("ms-settings:speech");
+
+    private void Voice_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading || VoiceBox.SelectedItem is not ComboBoxItem { Tag: string id }) return;
+        model.Settings.Voices[SpeakLanguage()] = id;
+        model.SaveSettings();
+    }
+
+    private async void TryVoice_Click(object sender, RoutedEventArgs e)
+    {
+        var lang = SpeakLanguage();
+        var sample = lang switch
+        {
+            "zh-CN" => "你好，我这边能听清楚。",
+            "zh-TW" => "你好，我這邊聽得很清楚。",
+            "ja" => "こんにちは、よく聞こえています。",
+            "ko" => "안녕하세요, 잘 들립니다.",
+            "es" => "Hola, te escucho bien.",
+            "fr" => "Bonjour, je vous entends bien.",
+            "de" => "Hallo, ich höre Sie gut.",
+            "pt" => "Olá, estou ouvindo bem.",
+            _ => "Hi, I can hear you clearly.",
+        };
+        if (!await model.EnsureEngines()) return;
+        await model.Speak!.SayIntoRoom(sample, lang, intoRoom: false);
+    }
+
+    private bool installing;
+
+    private void ListenMic_Changed(object sender, RoutedEventArgs e)
+    {
+        if (loading) return;
+        model.Settings.ListenMic = ListenMicOn.IsChecked == true;
+        model.SaveSettings();
+        RenderFrom();
+    }
+
+    private void RenderFrom()
+    {
+        var mic = model.Settings.ListenMic;
+        ListenMicOn.IsChecked = mic;
+        ListenMicRow.Visibility = mic ? Visibility.Visible : Visibility.Collapsed;
+        UiText.Set(FromHelp, "Text", () => mic
+            ? L.T("电脑放出来的声音（对方）和麦克风（你自己、会议室里的人）分开识别，两边同时说话也都能记下。用音箱外放时，麦克风收到的回声会自动去掉，同一句不会记两遍。")
+            : L.T("只听电脑放出来的声音，你自己和身边的人说的话不会记下来。"));
+        if (model.IsListening) UiText.Set(FromHelp, "Text", () => L.T("改动从下一场会议开始生效。"));
+    }
+
+
+    // The microphones and the virtual cable as last read. Reading them asks Windows about every audio
+    // device, about a tenth of a second each on a plain PC and far longer with many devices; done on
+    // the UI thread at every activation (six reads), the window took a second or more to open (issue #1).
+    private List<(string Id, string Name)> mics = [];
+    private bool devicesKnown, cable, routed;
+    private bool devicesBusy, devicesAgain;
+
+    private async Task RefreshDevices()
+    {
+        if (devicesBusy)
+        {
+            devicesAgain = true;
+            return;
+        }
+        devicesBusy = true;
+        try
+        {
+            do
+            {
+                devicesAgain = false;
+                (mics, cable, routed) = await Task.Run(() =>
+                {
+                    var installed = VirtualCable.Installed;
+                    return (DefaultDevices.Mics(), installed, installed && model.Routing.Routed);
+                });
+                devicesKnown = true;
+            } while (devicesAgain);
+        }
+        catch (Exception e) { Log.Debug($"settings: devices {e.GetType().Name}"); }
+        finally { devicesBusy = false; }
+        if (!installing) RenderCable();
+        FillMics();
+    }
+
+    private void FillMics()
+    {
+        var was = loading;
+        loading = true;
+        Fill(ListenMicBox, [("", L.T("自动（系统麦克风）")), .. mics], model.Settings.ListenMicId ?? "");
+        Fill(MicBox, [("", L.T("自动（系统原来的麦克风）")), .. mics], model.Settings.SpeakMicId ?? "");
+        loading = was;
+    }
+
+    private void RenderCable()
+    {
+        // Until the first read, nothing rather than a wrong "还没有虚拟麦克风".
+        CableRowVisible(devicesKnown);
+        if (!devicesKnown) return;
+        var ok = cable;
+        UiText.Set(CableText, "Text", () => ok ? L.T("✓ 已安装 VB-CABLE 虚拟麦克风") : L.T("还没有虚拟麦克风"));
+        UiText.Set(CableHelp, "Text", () => ok
+            ? routed ? L.T("系统麦克风现在是 CABLE Output，播报会送进会议。") : L.T("同声传译打开后，播报会从 CABLE Output 送进会议。")
+            : L.T("同声传译要靠它把译好的声音送进会议。点「一键安装」会从 VB-Audio 官网下载免费的 VB-CABLE，校验后打开它的安装程序，需要管理员权限。"));
+        CableBtn.Visibility = ok ? Visibility.Collapsed : Visibility.Visible;
+        CableBtn.IsEnabled = true;
+        UiText.Set(CableBtn, "Content", () => L.T("一键安装"));
+        RouteOn.IsEnabled = ok;
+    }
+
+    private void CableRowVisible(bool known)
+    {
+        var v = known ? Visibility.Visible : Visibility.Hidden;
+        CableText.Visibility = v;
+        CableHelp.Visibility = v;
+        if (!known) CableBtn.Visibility = Visibility.Collapsed;
+    }
+
+    private async void Cable_Click(object sender, RoutedEventArgs e)
+    {
+        installing = true;
+        CableBtn.IsEnabled = false;
+        UiText.Set(CableBtn, "Content", () => L.T("安装中…"));
+        var message = await model.InstallCable(new Progress<string>(m => CableHelp.Text = m));
+        installing = false;
+        await RefreshDevices();
+        if (message != null) CableHelp.Text = message;
+    }
+
+    // MARK: Updates
+
+    private void RenderUpdates()
+    {
+        var u = App.Updates;
+        VersionText.Text = $"{Brand.Name} {u.Version}";
+        var found = u.AvailableVersion;
+        UiText.Set(UpdateBtn, "Content", () => found != null ? L.F("查看新版本 {0}", found) : L.T("检查更新"));
+        UpdateBtn.Style = (Style)FindResource(found != null ? "PrimaryBtn" : "Btn");
+        UiText.Set(UpdateText, "Text", () => u.Status.Length > 0 ? u.Status
+            : u.Installed ? L.T("每 6 小时自动检查一次新版本，发现后会问你要不要更新。") : L.T("当前不是安装版（开发版），不能自动更新。"));
+    }
+
+    /// Checks GitHub; a newer version opens the 发现新版本 box, where the user decides.
+    private async void Update_Click(object sender, RoutedEventArgs e)
+    {
+        UpdateBtn.IsEnabled = false;
+        var found = App.Updates.AvailableVersion != null || await App.Updates.Check();
+        UpdateBtn.IsEnabled = true;
+        if (found) UpdateWindow.ShowFor(model, App.Updates);
+    }
+
+    // MARK: General & Speech Models
+
+    private void FillAsrLanguages()
+    {
+        var items = Languages.WhisperSource.Select(l => (l.Code, l.Code == "auto" ? L.T(l.Name) : l.Name)).ToArray();
+        Fill(AsrLangBox, items, model.Settings.AsrLanguage);
+    }
+
+    private async void AsrLang_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading) return;
+        var lang = TagOf(AsrLangBox);
+        if (lang.Length == 0 || lang == model.Settings.AsrLanguage) return;
+        if (model.IsListening)
+        {
+            model.Say(L.T("结束当前会议后可切换或删除模型"));
+            var was = loading;
+            loading = true;
+            FillAsrLanguages();
+            loading = was;
+            return;
+        }
+        await model.SwitchAsrModel(model.ActiveAsrModel, lang);
+        RenderModels();
+    }
+
+    private void RenderModels()
+    {
+        var active = model.ActiveAsrModel;
+        var activeInfo = AsrModels.InfoOf(active);
+        UiText.Set(ModelState, "Text", () => model.ModelsReady
+            ? L.F("当前模型：{0}", L.T(activeInfo.NameKey))
+            : L.T("识别模型未下载，首次收听前会自动下载"));
+
+        var busy = model.IsListening;
+        AsrBusyHint.Visibility = busy ? Visibility.Visible : Visibility.Collapsed;
+        AsrLangPanel.Visibility = AsrModels.IsWhisper(active) ? Visibility.Visible : Visibility.Collapsed;
+        AsrLangBox.IsEnabled = !busy && downloadingModel == null;
+
+        AsrModelList.Children.Clear();
+        foreach (var info in AsrModels.All)
+        {
+            var isActive = info.Model == active;
+            var installed = model.Models.IsReady(info.Model);
+            var isDownloading = downloadingModel == info.Model;
+
+            var card = new Border
+            {
+                Background = isActive ? new SolidColorBrush(Color.FromRgb(0xF3, 0xF5, 0xFF)) : Brushes.White,
+                BorderBrush = isActive ? Theme.Primary : new SolidColorBrush(Color.FromRgb(0xE4, 0xE7, 0xF0)),
+                BorderThickness = new Thickness(isActive ? 1.5 : 1),
+                CornerRadius = new CornerRadius(8),
+                Padding = new Thickness(12, 10, 12, 10),
+                Margin = new Thickness(0, 0, 0, 8),
+            };
+
+            var stack = new StackPanel();
+            var top = new DockPanel();
+            var actions = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(10, 0, 0, 0) };
+            DockPanel.SetDock(actions, Dock.Right);
+
+            var target = info.Model;
+            if (isDownloading)
+            {
+                actions.Children.Add(new TextBlock
+                {
+                    Text = L.F("下载中 {0}%", downloadPercent),
+                    Foreground = Theme.Primary,
+                    FontSize = 12,
+                    VerticalAlignment = VerticalAlignment.Center,
+                    Margin = new Thickness(0, 0, 8, 0),
+                });
+                var cancelBtn = new Button { Content = L.T("取消"), Style = (Style)FindResource("GhostBtn") };
+                cancelBtn.Click += (_, _) => modelDownloadCts?.Cancel();
+                actions.Children.Add(cancelBtn);
+            }
+            else if (isActive && installed)
+            {
+                actions.Children.Add(new Border
+                {
+                    Background = new SolidColorBrush(Color.FromRgb(0xE8, 0xEC, 0xFF)),
+                    CornerRadius = new CornerRadius(10),
+                    Padding = new Thickness(10, 3, 10, 3),
+                    Child = new TextBlock { Text = L.T("使用中"), Foreground = Theme.Primary, FontSize = 12, FontWeight = FontWeights.SemiBold },
+                });
+            }
+            else if (installed)
+            {
+                var useBtn = new Button { Content = L.T("切换"), Style = (Style)FindResource("PrimaryBtn"), IsEnabled = !busy && downloadingModel == null };
+                useBtn.Click += (_, _) => _ = SwitchModelAsync(target);
+                actions.Children.Add(useBtn);
+
+                var delBtn = new Button { Content = L.T("删除"), Style = (Style)FindResource("GhostBtn"), Margin = new Thickness(4, 0, 0, 0), IsEnabled = !busy && downloadingModel == null };
+                delBtn.Click += (_, _) => DeleteModel(target);
+                actions.Children.Add(delBtn);
+            }
+            else
+            {
+                var dlBtn = new Button { Content = L.T("下载"), Style = (Style)FindResource("Btn"), IsEnabled = !busy && downloadingModel == null };
+                dlBtn.Click += (_, _) => _ = DownloadAndSwitchModelAsync(target);
+                actions.Children.Add(dlBtn);
+            }
+
+            top.Children.Add(actions);
+
+            var labels = new StackPanel { VerticalAlignment = VerticalAlignment.Center };
+            labels.Children.Add(new TextBlock { Text = L.T(info.NameKey), FontSize = 13.5, FontWeight = FontWeights.SemiBold, Foreground = Theme.Ink });
+            labels.Children.Add(new TextBlock { Text = L.T(info.DescKey), FontSize = 11.5, Foreground = Theme.Grey, Margin = new Thickness(0, 2, 0, 0), TextWrapping = TextWrapping.Wrap });
+            top.Children.Add(labels);
+            stack.Children.Add(top);
+
+            if (isDownloading)
+            {
+                stack.Children.Add(new ProgressBar
+                {
+                    Height = 5,
+                    Margin = new Thickness(0, 8, 0, 0),
+                    Maximum = 100,
+                    Value = downloadPercent,
+                    Foreground = Theme.Primary,
+                    Background = new SolidColorBrush(Color.FromRgb(0xEC, 0xEE, 0xFC)),
+                    BorderThickness = new Thickness(0),
+                });
+            }
+
+            card.Child = stack;
+            AsrModelList.Children.Add(card);
+        }
+    }
+
+    private async Task SwitchModelAsync(AsrModel target)
+    {
+        if (model.IsListening) { model.Say(L.T("结束当前会议后可切换或删除模型")); return; }
+        var ok = await model.SwitchAsrModel(target);
+        RenderModels();
+        if (ok) model.Say(L.F("已切换为 {0}", L.T(AsrModels.InfoOf(target).NameKey)));
+    }
+
+    private void DeleteModel(AsrModel target)
+    {
+        if (model.IsListening) { model.Say(L.T("结束当前会议后可切换或删除模型")); return; }
+        if (target == model.ActiveAsrModel) { model.Say(L.T("无法删除当前正在使用的模型")); return; }
+        if (model.DeleteAsrModel(target))
+        {
+            RenderModels();
+            model.Say(L.F("已删除 {0}", L.T(AsrModels.InfoOf(target).NameKey)));
+        }
+    }
+
+    private async Task DownloadAndSwitchModelAsync(AsrModel target)
+    {
+        if (model.IsListening || downloadingModel != null) return;
+        downloadingModel = target;
+        downloadPercent = 0;
+        var cts = new CancellationTokenSource();
+        modelDownloadCts = cts;
+        RenderModels();
+        var lastPct = -1;
+        var progress = new Progress<(long Done, long Total)>(p =>
+        {
+            if (downloadingModel != target) return;
+            var pct = (int)Math.Clamp(p.Done * 100L / Math.Max(1, p.Total), 0, 100);
+            if (pct == lastPct) return;
+            lastPct = pct;
+            downloadPercent = pct;
+            RenderModels();
+        });
+        try
+        {
+            await model.Models.Download(target, progress, cts.Token);
+            if (!cts.IsCancellationRequested)
+            {
+                var ok = await model.SwitchAsrModel(target);
+                if (ok) model.Say(L.F("已切换为 {0}", L.T(AsrModels.InfoOf(target).NameKey)));
+            }
+        }
+        catch (OperationCanceledException) { }
+        catch (Exception e)
+        {
+            model.Say(L.F("切换模型失败：{0}", e.InnerException?.Message ?? e.Message));
+        }
+        finally
+        {
+            if (modelDownloadCts == cts) modelDownloadCts = null;
+            downloadingModel = null;
+            RenderModels();
+        }
+    }
+
+    private void OpenData_Click(object sender, RoutedEventArgs e) => Native.Open(Paths.Roaming);
+
+    private void OpenLog_Click(object sender, RoutedEventArgs e) => Native.Open(Paths.DebugLog);
+
+    private void Glossary_Click(object sender, RoutedEventArgs e) => ((App)Application.Current).OpenGlossary();
+
+    // MARK: Cloud sync (WebDAV / S3 / OSS / COS / R2)
+
+    private void InitSyncUi()
+    {
+        var cfg = model.Settings.Sync;
+        FillSyncPresets();
+        SyncEnabledOn.IsChecked = cfg.Enabled;
+        SyncAutoOn.IsChecked = cfg.AutoSync;
+        SyncUrlBox.Text = string.IsNullOrWhiteSpace(cfg.ServerUrl) ? SyncPresets.Find(cfg.Preset).DefaultEndpoint : cfg.ServerUrl;
+        SyncBucketBox.Text = cfg.Bucket;
+        SyncRegionBox.Text = cfg.Region;
+        SyncPathStyleOn.IsChecked = cfg.PathStyle;
+        SyncFolderBox.Text = cfg.NormalizedFolder();
+        SyncUserBox.Text = cfg.Username;
+        SyncEncryptOn.IsChecked = cfg.EncryptEnabled;
+        SyncEncryptPanel.Visibility = cfg.EncryptEnabled ? Visibility.Visible : Visibility.Collapsed;
+        RenderSyncFieldsForPreset();
+        RenderSyncStatus();
+    }
+
+    private void FillSyncPresets() => Fill(SyncPresetBox,
+        SyncPresets.All.Select(p => (p.Id, L.T(p.NameKey))).ToArray(),
+        string.IsNullOrWhiteSpace(model.Settings.Sync.Preset) ? SyncPresets.NutstoreId : model.Settings.Sync.Preset);
+
+    private void RenderSyncFieldsForPreset()
+    {
+        var preset = SyncPresets.Find(TagOf(SyncPresetBox));
+        var isS3 = preset.Kind == SyncBackendKind.S3;
+
+        SyncS3Fields.Visibility = isS3 ? Visibility.Visible : Visibility.Collapsed;
+        SyncPathStyleOn.Visibility = isS3 ? Visibility.Visible : Visibility.Collapsed;
+
+        UiText.Set(SyncUrlLabel, "Text", () => isS3 ? L.T("Endpoint 地址") : L.T("服务器地址"));
+        UiText.Set(SyncFolderLabel, "Text", () => isS3 ? L.T("同步前缀") : L.T("同步目录"));
+        UiText.Set(SyncUserLabel, "Text", () => preset.Id switch
+        {
+            SyncPresets.TencentCosId => "SecretId",
+            _ when isS3 => "Access Key ID",
+            _ => L.T("账号"),
+        });
+        UiText.Set(SyncPassLabel, "Text", () => preset.Id switch
+        {
+            SyncPresets.TencentCosId => "SecretKey",
+            _ when isS3 => "Secret Access Key",
+            _ => L.T("应用密码"),
+        });
+
+        if (isS3)
+        {
+            UiText.Set(SyncS3Hint, "Text", () => preset.Id switch
+            {
+                SyncPresets.AliyunOssId => L.T("阿里云示例：Endpoint 填 https://oss-cn-hangzhou.aliyuncs.com，Region 留空可自动识别（如 cn-hangzhou）。"),
+                SyncPresets.TencentCosId => L.T("腾讯云示例：Endpoint 填 https://cos.ap-shanghai.myqcloud.com，Bucket 需带 -APPID（如 huiyi-1250000000），Region 留空自动识别。"),
+                SyncPresets.CloudflareR2Id => L.T("Cloudflare R2 示例：Endpoint 填 https://<AccountID>.r2.cloudflarestorage.com，Region 填 auto，保持开启 Path-Style。"),
+                _ => L.T("支持 AWS S3、MinIO、RustFS、Backblaze B2 等兼容 S3 的对象存储；自建 MinIO 请开启下方 Path-Style。"),
+            });
+        }
+
+        var hasPass = !string.IsNullOrEmpty(SyncSecrets.ReadPassword());
+        UiText.Set(SyncPassHint, "Text", () => hasPass
+            ? L.T("密钥/密码已加密保存，留空则保持不变")
+            : isS3
+                ? L.T("建议使用仅拥有当前存储桶读写权限的子账号密钥（RAM / CAM / R2 API Token）")
+                : preset.Id == SyncPresets.NutstoreId
+                    ? L.T("坚果云请填写「第三方应用管理」生成的专用应用密码")
+                    : L.T("填写对应 WebDAV 服务的密码或访问令牌"));
+
+        var hasPhrase = !string.IsNullOrEmpty(SyncSecrets.ReadPassphrase());
+        UiText.Set(SyncPassphraseHint, "Text", () => hasPhrase
+            ? L.T("加密口令已加密保存，留空则保持不变。多台设备必须填写完全相同的口令。")
+            : L.T("所有设备必须填写完全相同的口令；忘记口令将无法解密云端历史数据。"));
+
+        SyncHelpLink.Visibility = !string.IsNullOrEmpty(preset.HelpUrl) ? Visibility.Visible : Visibility.Collapsed;
+        UiText.Set(SyncHelpLink, "Content", () => preset.Id == SyncPresets.NutstoreId
+            ? L.T("去坚果云获取应用密码 ↗")
+            : L.T("打开控制台 ↗"));
+    }
+
+    private void RenderSyncStatus()
+    {
+        var cfg = model.Settings.Sync;
+        var st = model.Sync.Status;
+        UiText.Set(SyncStateText, "Text", () => SyncText.FormatStatus(cfg, st));
+        SyncStateText.Foreground = st.State switch
+        {
+            SyncState.Succeeded => Theme.OnAir,
+            SyncState.Failed => Theme.Warn,
+            _ => Theme.Grey,
+        };
+        SyncNowBtn.IsEnabled = cfg.Enabled && st.State != SyncState.Syncing;
+    }
+
+    private void ShowSyncFeedback(string message, Brush brush)
+    {
+        SyncFeedbackText.Text = message;
+        SyncFeedbackText.Foreground = brush;
+        SyncFeedbackText.Visibility = Visibility.Visible;
+    }
+
+    private void SyncPreset_Changed(object sender, SelectionChangedEventArgs e)
+    {
+        if (loading) return;
+        var preset = SyncPresets.Find(TagOf(SyncPresetBox));
+        SyncUrlBox.Text = preset.DefaultEndpoint;
+        SyncRegionBox.Text = preset.DefaultRegion;
+        SyncPathStyleOn.IsChecked = preset.DefaultPathStyle;
+        RenderSyncFieldsForPreset();
+    }
+
+    private void SyncEncrypt_Changed(object sender, RoutedEventArgs e)
+    {
+        if (loading) return;
+        SyncEncryptPanel.Visibility = SyncEncryptOn.IsChecked == true ? Visibility.Visible : Visibility.Collapsed;
+        RenderSyncFieldsForPreset();
+    }
+
+    private void SyncAuto_Changed(object sender, RoutedEventArgs e)
+    {
+        if (loading) return;
+        model.Settings.Sync.AutoSync = SyncAutoOn.IsChecked == true;
+        model.SaveSettings();
+    }
+
+    private void SyncToggle_Changed(object sender, RoutedEventArgs e)
+    {
+        if (loading) return;
+        var wantOn = SyncEnabledOn.IsChecked == true;
+        if (!wantOn)
+        {
+            model.Settings.Sync.Enabled = false;
+            model.SaveSettings();
+            RenderSyncStatus();
+            return;
+        }
+
+        var draft = ReadSyncDraft();
+        var pwd = string.IsNullOrWhiteSpace(SyncPassBox.Password) ? SyncSecrets.ReadPassword() : SyncPassBox.Password.Trim();
+        var phrase = string.IsNullOrWhiteSpace(SyncPassphraseBox.Password) ? SyncSecrets.ReadPassphrase() : SyncPassphraseBox.Password.Trim();
+        var check = draft.Validate(pwd, phrase);
+        if (!check.Ok)
+        {
+            var was = loading;
+            loading = true;
+            SyncEnabledOn.IsChecked = false;
+            loading = was;
+            ShowSyncFeedback(SyncText.ValidationMessage(check.Error, draft.BackendKind), Theme.Warn);
+            if (check.Error == SyncValidationError.MissingBucket) SyncBucketBox.Focus();
+            else if (check.Error == SyncValidationError.MissingUsername) SyncUserBox.Focus();
+            else if (check.Error == SyncValidationError.MissingPassword) SyncPassBox.Focus();
+            else if (check.Error == SyncValidationError.MissingPassphrase) SyncPassphraseBox.Focus();
+            else SyncUrlBox.Focus();
+            return;
+        }
+
+        ApplySyncDraft(draft, pwd!, phrase, enable: true);
+        ShowSyncFeedback(L.T("已开启云同步，正在同步…"), Theme.OnAir);
+        _ = RunSyncAndRefreshAsync();
+    }
+
+    private SyncSettings ReadSyncDraft() => new()
+    {
+        Enabled = SyncEnabledOn.IsChecked == true,
+        Preset = TagOf(SyncPresetBox) is { Length: > 0 } p ? p : SyncPresets.NutstoreId,
+        ServerUrl = SyncUrlBox.Text.Trim(),
+        Bucket = SyncBucketBox.Text.Trim(),
+        Region = SyncRegionBox.Text.Trim(),
+        PathStyle = SyncPathStyleOn.IsChecked == true,
+        RemoteFolder = SyncFolderBox.Text.Trim(),
+        Username = SyncUserBox.Text.Trim(),
+        AutoSync = SyncAutoOn.IsChecked == true,
+        EncryptEnabled = SyncEncryptOn.IsChecked == true,
+        DeviceId = model.Settings.Sync.EnsureDeviceId(),
+    };
+
+    private void ApplySyncDraft(SyncSettings draft, string password, string? passphrase, bool enable)
+    {
+        var cfg = model.Settings.Sync;
+        cfg.Preset = draft.Preset;
+        cfg.ServerUrl = draft.NormalizedServerUrl();
+        cfg.Bucket = draft.Bucket.Trim();
+        cfg.Region = draft.Region.Trim();
+        cfg.PathStyle = draft.PathStyle;
+        cfg.RemoteFolder = draft.NormalizedFolder();
+        cfg.Username = draft.Username.Trim();
+        cfg.AutoSync = draft.AutoSync;
+        cfg.EncryptEnabled = draft.EncryptEnabled;
+        cfg.Enabled = enable;
+        cfg.EnsureDeviceId();
+        SyncSecrets.SavePassword(password);
+        if (cfg.EncryptEnabled && !string.IsNullOrWhiteSpace(passphrase))
+            SyncSecrets.SavePassphrase(passphrase);
+        else if (!cfg.EncryptEnabled)
+            SyncSecrets.RemovePassphrase();
+        SyncPassBox.Clear();
+        SyncPassphraseBox.Clear();
+        SyncUrlBox.Text = cfg.ServerUrl;
+        SyncFolderBox.Text = cfg.RemoteFolder;
+        model.SaveSettings();
+        RenderSyncFieldsForPreset();
+        RenderSyncStatus();
+    }
+
+    private async void SyncSave_Click(object sender, RoutedEventArgs e)
+    {
+        var draft = ReadSyncDraft();
+        var pwd = string.IsNullOrWhiteSpace(SyncPassBox.Password) ? SyncSecrets.ReadPassword() : SyncPassBox.Password.Trim();
+        var phrase = string.IsNullOrWhiteSpace(SyncPassphraseBox.Password) ? SyncSecrets.ReadPassphrase() : SyncPassphraseBox.Password.Trim();
+        var check = draft.Validate(pwd, phrase);
+        if (!check.Ok)
+        {
+            ShowSyncFeedback(SyncText.ValidationMessage(check.Error, draft.BackendKind), Theme.Warn);
+            return;
+        }
+
+        SyncSaveBtn.IsEnabled = false;
+        SyncNowBtn.IsEnabled = false;
+        ShowSyncFeedback(L.T("正在测试连接…"), Theme.Grey);
+        try
+        {
+            var test = await model.Sync.TestConnectionAsync(draft, pwd, phrase);
+            if (!test.Ok)
+            {
+                ShowSyncFeedback(SyncText.FailureMessage(test.Failure, draft.BackendKind), Theme.Warn);
+                return;
+            }
+
+            ApplySyncDraft(draft, pwd!, phrase, enable: true);
+            var was = loading;
+            loading = true;
+            SyncEnabledOn.IsChecked = true;
+            loading = was;
+            ShowSyncFeedback(L.T("连接成功，已开启云同步，正在首次同步…"), Theme.OnAir);
+            await RunSyncAndRefreshAsync();
+        }
+        finally
+        {
+            SyncSaveBtn.IsEnabled = true;
+            RenderSyncStatus();
+        }
+    }
+
+    private async void SyncNow_Click(object sender, RoutedEventArgs e) => await RunSyncAndRefreshAsync();
+
+    private void SyncPair_Click(object sender, RoutedEventArgs e)
+    {
+        var win = new PairingWindow(model) { Owner = this };
+        win.ShowDialog();
+    }
+
+    private async Task RunSyncAndRefreshAsync()
+    {
+        SyncNowBtn.IsEnabled = false;
+        RenderSyncStatus();
+        var result = await model.Sync.SyncNowAsync();
+        RenderSyncStatus();
+        if (result.Ok)
+            ShowSyncFeedback(SyncText.FormatStatus(model.Settings.Sync, model.Sync.Status), Theme.OnAir);
+        else
+            ShowSyncFeedback(SyncText.FailureMessage(result.Failure, model.Settings.Sync.BackendKind), Theme.Warn);
+    }
+
+    private void SyncClear_Click(object sender, RoutedEventArgs e)
+    {
+        if (!Dialog.Confirm(this, L.T("清除云同步配置？"), L.T("仅清除本机保存的同步账号与密码，不会删除本地或云端已有的会议记录。"), L.T("清除"), danger: true))
+            return;
+        SyncSecrets.RemovePassword();
+        SyncSecrets.RemovePassphrase();
+        var cfg = model.Settings.Sync;
+        cfg.Enabled = false;
+        cfg.Username = "";
+        cfg.Bucket = "";
+        cfg.EncryptEnabled = false;
+        model.SaveSettings();
+
+        var was = loading;
+        loading = true;
+        SyncEnabledOn.IsChecked = false;
+        SyncUserBox.Text = "";
+        SyncBucketBox.Text = "";
+        SyncPassBox.Clear();
+        SyncPassphraseBox.Clear();
+        SyncEncryptOn.IsChecked = false;
+        SyncEncryptPanel.Visibility = Visibility.Collapsed;
+        loading = was;
+        SyncFeedbackText.Visibility = Visibility.Collapsed;
+        RenderSyncFieldsForPreset();
+        RenderSyncStatus();
+    }
+
+    private void SyncHelp_Click(object sender, RoutedEventArgs e)
+    {
+        var url = SyncPresets.Find(TagOf(SyncPresetBox)).HelpUrl;
+        if (!string.IsNullOrEmpty(url)) Native.Open(url);
+    }
+}

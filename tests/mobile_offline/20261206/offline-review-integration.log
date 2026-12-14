@@ -1,0 +1,57 @@
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+00:00 +0: loading C:/Users/sun/Desktop/myprojects/RK3588/apps/meeting_mobile/integration_test/offline_review_flow_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/sun/.gradle/wrapper/dists/gradle-9.1.0-all/7wzd0jkjit61aq2p43wpjgij9/gradle-9.1.0/lib/native-platform-0.22-milestone-28.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.wasm" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-asr.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-tts.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-vad.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-kws.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-punctuation.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speaker-diarization.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speech-enhancement.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-forced-aligner.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Running Gradle task 'assembleDebug'...                             24.0s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           6.7s
+00:00 +0: Android real offline ASR recovery, review, glossary, evidence and sentence replay
+MOBILE_QA_STAGE_REQUEST
+MOBILE_QA_REVIEW_REPORT {"segments":6,"realPhoneAsr":true,"fixtureInjection":true,"rawRetained":true,"editStarNoteUi":true,"glossaryPreviewApplyUndoUi":true,"snapshotEvidenceUi":true,"sentenceReplayUi":true,"boxInferenceTested":false}
+00:59 +1: (tearDownAll)
+01:00 +1: All tests passed!

@@ -1,0 +1,109 @@
+{
+  "audits": {
+    "sourceSegmentIds": [
+      "S0001",
+      "S0002",
+      "S0003",
+      "S0004",
+      "S0005",
+      "S0006",
+      "S0007",
+      "S0008",
+      "S0009",
+      "S0010",
+      "S0011",
+      "S0012",
+      "S0013",
+      "S0014",
+      "S0015",
+      "S0016",
+      "S0017",
+      "S0018",
+      "S0019",
+      "S0020",
+      "S0021",
+      "S0022",
+      "S0023",
+      "S0024",
+      "S0025",
+      "S0026"
+    ],
+    "factIds": [],
+    "claimIds": []
+  },
+  "issues": [
+    {
+      "issueId": "I0001",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0013"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：下一阶段内部试点的具体人数为'12人’，且公开上线日期被明确推迟至'等稳定性和总结事实核对结果出来以后再讨论’。",
+      "evidence": [
+        {
+          "segmentId": "S0013",
+          "quote": "今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0002",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0018"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：郑远明确表示‘总结模型的优化我继续调查，但现在不能承诺完成时间’。",
+      "evidence": [
+        {
+          "segmentId": "S0018",
+          "quote": "总结模型的优化我继续调查，但现在不能承诺完成时间。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0003",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0019"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：何静补充了试点说明和问题反馈入口由她负责，且明确‘不要把“模型优化完成”写进我的交付范围’。",
+      "evidence": [
+        {
+          "segmentId": "S0019",
+          "quote": "那我补充一项，试点说明和问题反馈入口由我来做，12月10日下班前交。不要把“模型优化完成”写进我的交付范围。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0004",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0025"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：宋启询问‘下次评审时间确定了吗？’，表明该事项尚未有既定结论。",
+      "evidence": [
+        {
+          "segmentId": "S0025",
+          "quote": "好的。下次评审时间确定了吗？"
+        }
+      ]
+    },
+    {
+      "issueId": "I0005",
+      "code": "missing_fact",

@@ -1,0 +1,4 @@
+{
+  "status": "stopped",
+  "reason": "2B repeatedly ignored focus IDs when all transcript turns were supplied. Input planning changed to focus + adjacent turns; no gold answers injected."
+}

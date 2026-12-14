@@ -1,0 +1,22 @@
+{
+  "stage": "verify/03-source_coverage/format-1",
+  "key": "fab7436a34d3f27550bacac86ee19a1aa8a0f7c8bfc0c44d1091a70f0ff88731",
+  "text": "{\n\"audits\": {\n\"sourceSegmentIds\": [\n\"S0013\",\n\"S0014\",\n\"S0015\",\n\"S0016\",\n\"S0017\",\n\"S0018\"\n],\n\"factIds\": [\n\"F0002\",\n\"F0003\"\n],\n\"claimIds\": []\n},\n\"issues\": [\n{\n\"issueId\": \"I0001\",\n\"code\": \"missing_fact\",\n\"target\": \"summarizer\",\n\"severity\": \"blocking\",\n\"factIds\": [],\n\"claimIds\": [],\n\"sourceSegmentIds\": [\n\"S0013\",\n\"S0014\",\n\"S0015\",\n\"S0016\",\n\"S0017\",\n\"S0018\"\n],\n\"explanation\": \"摘要草稿中遗漏了关键事实：1) 吴桐明确拒绝将发布计划中的日期写入，并确定下一阶段为内部试点；2) 郑远承诺在12月11日前提交修复包；3) 宋启表示不负责招募全部12人，名单收集需明确责任。这些内容属于本次审计必须覆盖的决议与后续工作。\",\n\"evidence\": [\n{\n\"segmentId\": \"S0013\",\n\"quote\": \"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"\n},\n{\n\"segmentId\": \"S0018\",\n\"quote\": \"郑远：我负责修复重连后偶尔重复显示字幕的问题，12月11日下班前提交修复包。\"\n},\n{\n\"segmentId\": \"S0015\",\n\"quote\": \"宋启：内部试点我可以协调测试，但我不负责招募全部12个人。名单现在还没有，谁来收集需要明确。\"\n}\n]\n}\n}",
+  "usage": {
+    "prompt_tokens": 1640,
+    "completion_tokens": 458,
+    "total_tokens": 2098
+  },
+  "metrics": {
+    "prefill_ms": 13135.6376953125,
+    "prompt_tokens": 1640,
+    "generate_ms": 54347.83984375,
+    "completion_tokens": 458,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 13.163982128000498,
+    "total_s": 67.66087387900006,
+    "tokens_per_second": 8.42719786686554
+  },
+  "finishReason": "stop",
+  "wallSeconds": 67.67200000000048
+}

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "executionDate": "2026-12-14",
+  "meetingDate": "2026-12-09",
+  "inputSha256": "8c0bac34758f72ce2005fa11c119a5e13e939ab37c0e53d6b1e13ef804acc13a",
+  "segments": 26,
+  "model": "qwen3.5-2b",
+  "context": 16384,
+  "temperature": 0.1,
+  "thinking": false,
+  "maxTokensPerCall": 1024,
+  "maxSemanticRepairs": 1,
+  "extractionFocusSegments": 4,
+  "summaryFocusFacts": 8,
+  "verificationSourceSegments": 6,
+  "verificationFactBatch": 10,
+  "productionFlowChanged": false,
+  "calendarConversion": false,
+  "prompts": {
+    "extractor": "9e92f804c74fb231f2e90e96b47b0d338b8bef1ff787f21a35d7b5df78d67135",
+    "summarizer": "72b8f22b79c6ac751b14a66bec7d9645f6e36ef65e50bf137794e9d3f992c743",
+    "verifier": "54344b551bb0023bbff322f8cf9fb79bb2b27309755a6c7a930ce19f54a0e066"
+  },
+  "extractionContext": "focus plus one adjacent turn on each side; full-source audit is separate"
+}

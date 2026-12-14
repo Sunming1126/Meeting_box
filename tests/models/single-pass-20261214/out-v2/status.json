@@ -1,0 +1,1162 @@
+{
+  "meetingDate": "2026-12-09",
+  "createdMs": 1796781600000,
+  "segmentCount": 26,
+  "inputSha256": "8c0bac34758f72ce2005fa11c119a5e13e939ab37c0e53d6b1e13ef804acc13a",
+  "systemSha256": "2a45fe6a822dd8a90724ca063806e578fffbda8585686c7fea921ceb06e324bd",
+  "serverOutputCap": 1024,
+  "chunkBytes": 700,
+  "chunkCount": 7,
+  "initialHealth": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 16384,
+    "busy": false,
+    "last_metrics": {
+      "prefill_ms": 2334.6630859375,
+      "prompt_tokens": 270,
+      "generate_ms": 55674.71875,
+      "completion_tokens": 481,
+      "memory_mb": 2483.6953125,
+      "first_token_s": 2.361454153999148,
+      "total_s": 58.19859610599997,
+      "tokens_per_second": 8.639468879220876
+    }
+  },
+  "arms": {
+    "A_chunked700": {
+      "mode": "chunked700",
+      "perCallLimit": 600,
+      "calls": [
+        {
+          "limit": 600,
+          "requestBytes": 2135,
+          "userSha256": "5b2f281e683fb45c4d4440abc6a0350932695ecd8baf3e745834effb920651c7",
+          "wallSeconds": 50.42,
+          "rawText": "{\n\"summary\": \"会议讨论会议助手验证方案、空调故障及咖啡供应情况。\",\n\"items\": [\n  {\n    \"kind\": \"info\",\n    \"text\": \"吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L1]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"宋启：会议室空调是不是又坏了？我穿着外套都觉得冷。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L2]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"何静：可能刚开。我刚才买咖啡，店员还问我们是不是准备通宵，五杯里面有四杯美式。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L3]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L4]\"\n    ]\n  },\n  {\n    \"kind\": \"proposal\",\n    \"text\": \"吴桐：好，回到项目。我们做的是离线会议助手，手机负责录音和本地转写，连接局域网盒子后再生成总结。没有盒子时，至少要能把录音和文字完整保存下来。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L5]\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 273,
+            "completion_tokens": 414,
+            "total_tokens": 687
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 2354.492919921875,
+            "prompt_tokens": 273,
+            "generate_ms": 47883.21484375,
+            "completion_tokens": 414,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 2.401118416000827,
+            "total_s": 50.41995302500072,
+            "tokens_per_second": 8.646036013892198
+          },
+          "parsed": {
+            "summary": "会议讨论会议助手验证方案、空调故障及咖啡供应情况。",
+            "items": [
+              {
+                "kind": "info",
+                "text": "吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L1]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "宋启：会议室空调是不是又坏了？我穿着外套都觉得冷。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L2]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "何静：可能刚开。我刚才买咖啡，店员还问我们是不是准备通宵，五杯里面有四杯美式。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L3]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L4]"
+                ]
+              },
+              {
+                "kind": "proposal",
+                "text": "吴桐：好，回到项目。我们做的是离线会议助手，手机负责录音和本地转写，连接局域网盒子后再生成总结。没有盒子时，至少要能把录音和文字完整保存下来。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L5]"
+                ]
+              }
+            ]
+          },
+          "index": 0,
+          "labels": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "user": "[L1] 吴桐：都到齐了吧？今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。\n[L2] 宋启：先说一句，会议室空调是不是又坏了？我穿着外套都觉得冷。\n[L3] 何静：可能刚开。我刚才买咖啡，店员还问我们是不是准备通宵，五杯里面有四杯美式。\n[L4] 郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。\n[L5] 吴桐：好，回到项目。我们做的是离线会议助手，手机负责录音和本地转写，连接局域网盒子后再生成总结。没有盒子时，至少要能把录音和文字完整保存下来。\n",
+          "summary": "会议讨论会议助手验证方案、空调故障及咖啡供应情况。",
+          "itemCount": 5,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 1965,
+          "userSha256": "cb2d991ba8ea366153219e36778ef3d4dc5ff65050457736ba9b4d02316c0845",
+          "wallSeconds": 34.69,
+          "rawText": "{\n\"summary\": \"讨论目标用户群体、产品功能打通情况及字幕转录技术现状\",\n\"items\": [\n  {\n    \"kind\": \"info\",\n    \"text\": \"第一批目标用户为研发小组和项目经理，他们更关注负责人和截止时间是否记错，不一定要求总结写得漂亮。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L6]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"首页、会议列表和详情页已打通，用户可修改识别文字、标星并记个人笔记。个人笔记与共享逐字稿分开存储，加入会议室不会自动公开。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L7]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"转写目前仍为分段输出，连续讲话需等待停顿确认字幕，边说边出的版本仍在评估中，不能在产品介绍中直接写成逐字实时识别。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L8]\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 236,
+            "completion_tokens": 283,
+            "total_tokens": 519
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 2031.2239990234375,
+            "prompt_tokens": 236,
+            "generate_ms": 32547.283203125,
+            "completion_tokens": 283,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 2.0493470229994273,
+            "total_s": 34.68945201799943,
+            "tokens_per_second": 8.695042170918523
+          },
+          "parsed": {
+            "summary": "讨论目标用户群体、产品功能打通情况及字幕转录技术现状",
+            "items": [
+              {
+                "kind": "info",
+                "text": "第一批目标用户为研发小组和项目经理，他们更关注负责人和截止时间是否记错，不一定要求总结写得漂亮。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L6]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "首页、会议列表和详情页已打通，用户可修改识别文字、标星并记个人笔记。个人笔记与共享逐字稿分开存储，加入会议室不会自动公开。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L7]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "转写目前仍为分段输出，连续讲话需等待停顿确认字幕，边说边出的版本仍在评估中，不能在产品介绍中直接写成逐字实时识别。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L8]"
+                ]
+              }
+            ]
+          },
+          "index": 1,
+          "labels": [
+            "L6",
+            "L7",
+            "L8"
+          ],
+          "user": "[L6] 孟然：补充一下目标用户。第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。\n[L7] 何静：现在首页、会议列表和详情页已经打通。用户可以修改识别文字、标星，也能记个人笔记。个人笔记和共享逐字稿是分开的，不能因为加入了会议室就自动公开。\n[L8] 郑远：转写目前还是分段输出。连续讲话时要等停顿才确认字幕，真正边说边出的版本还在评估。这里不能在产品介绍里直接写成逐字实时识别。\n",
+          "summary": "讨论目标用户群体、产品功能打通情况及字幕转录技术现状",
+          "itemCount": 3,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 2097,
+          "userSha256": "34846b6b40f476fd7b0e979cc88e373e6ee2fcb429322126ac610a9286b03eb4",
+          "wallSeconds": 48.27,
+          "rawText": "{\n\"summary\": \"会议讨论录音测试进度、外部试用时间建议及界面上线时间，郑远提醒长会议可靠性风险。\",\n\"items\": [\n  {\n    \"kind\": \"info\",\n    \"text\": \"宋启：昨天短录音测试正常，但四十分钟以上的录音还没测完。还有一个问题，手机锁屏后重新打开，字幕列表偶尔没有滚到最新位置，录音文件倒是还在。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L9]\"\n    ]\n  },\n  {\n    \"kind\": \"proposal\",\n    \"text\": \"孟然：如果只是列表位置的问题，能不能下周一，也就是 12 月 14 日，就给外部客户试用？客户那边催了两次。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L10]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"何静：我原本想提 12 月 16 日对外上线，给界面再留两天。不过听起来，界面不是当前最大的风险。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L12]\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"郑远：我不建议直接给客户。现在短稿能总结，不代表长会议可靠。之前就出现过把建议写成决议，甚至给没有负责人的任务补上人名。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L11]\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 270,
+            "completion_tokens": 397,
+            "total_tokens": 667
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 2294.3720703125,
+            "prompt_tokens": 270,
+            "generate_ms": 45829.50390625,
+            "completion_tokens": 397,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 2.3102385040001536,
+            "total_s": 48.27069082900016,
+            "tokens_per_second": 8.662541947041655
+          },
+          "parsed": {
+            "summary": "会议讨论录音测试进度、外部试用时间建议及界面上线时间，郑远提醒长会议可靠性风险。",
+            "items": [
+              {
+                "kind": "info",
+                "text": "宋启：昨天短录音测试正常，但四十分钟以上的录音还没测完。还有一个问题，手机锁屏后重新打开，字幕列表偶尔没有滚到最新位置，录音文件倒是还在。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L9]"
+                ]
+              },
+              {
+                "kind": "proposal",
+                "text": "孟然：如果只是列表位置的问题，能不能下周一，也就是 12 月 14 日，就给外部客户试用？客户那边催了两次。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L10]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "何静：我原本想提 12 月 16 日对外上线，给界面再留两天。不过听起来，界面不是当前最大的风险。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L12]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "郑远：我不建议直接给客户。现在短稿能总结，不代表长会议可靠。之前就出现过把建议写成决议，甚至给没有负责人的任务补上人名。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L11]"
+                ]
+              }
+            ]
+          },
+          "index": 2,
+          "labels": [
+            "L9",
+            "L10",
+            "L11",
+            "L12"
+          ],
+          "user": "[L9] 宋启：昨天短录音测试正常，但四十分钟以上的录音还没测完。还有一个问题，手机锁屏后重新打开，字幕列表偶尔没有滚到最新位置，录音文件倒是还在。\n[L10] 孟然：如果只是列表位置的问题，能不能下周一，也就是12月14日，就给外部客户试用？客户那边催了两次。\n[L11] 郑远：我不建议直接给客户。现在短稿能总结，不代表长会议可靠。之前就出现过把建议写成决议，甚至给没有负责人的任务补上人名。\n[L12] 何静：我原本想提12月16日对外上线，给界面再留两天。不过听起来，界面不是当前最大的风险。\n",
+          "summary": "会议讨论录音测试进度、外部试用时间建议及界面上线时间，郑远提醒长会议可靠性风险。",
+          "itemCount": 4,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 1824,
+          "userSha256": "93fb0ea56f17e0e66b837e77880c55a4ce89ec8844254604ab08c7edbdf7e308",
+          "wallSeconds": 50.34,
+          "rawText": "{\n\"summary\": \"会议确认不对外发布上线计划，暂定内部试点为 12 人，具体日期待定；宋启表示可协调测试但无法负责全员招募。\",\n\"items\": [\n  {\n    \"kind\": \"decision\",\n    \"text\": \"下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L13] 吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L14] 孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。\"\n    ]\n  },\n  {\n    \"kind\": \"task\",\n    \"text\": \"宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L15] 宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 419,
+            "total_tokens": 648
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 1877.5,
+            "prompt_tokens": 229,
+            "generate_ms": 48308.09765625,
+            "completion_tokens": 419,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 1.893345517999478,
+            "total_s": 50.33849306799857,
+            "tokens_per_second": 8.67349409992324
+          },
+          "parsed": {
+            "summary": "会议确认不对外发布上线计划，暂定内部试点为 12 人，具体日期待定；宋启表示可协调测试但无法负责全员招募。",
+            "items": [
+              {
+                "kind": "decision",
+                "text": "下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L13] 吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L14] 孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。"
+                ]
+              },
+              {
+                "kind": "task",
+                "text": "宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L15] 宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。"
+                ]
+              }
+            ]
+          },
+          "index": 3,
+          "labels": [
+            "L13",
+            "L14",
+            "L15"
+          ],
+          "user": "[L13] 吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\n[L14] 孟然：明白，我刚才说的14日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。\n[L15] 宋启：内部试点我可以协调测试，但我不负责招募全部12个人。名单现在还没有，谁来收集需要明确。\n",
+          "summary": "会议确认不对外发布上线计划，暂定内部试点为 12 人，具体日期待定；宋启表示可协调测试但无法负责全员招募。",
+          "itemCount": 3,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 2062,
+          "userSha256": "ee5d9d9b6be32db05a007ec49afee343c5be92bb3a962ded10b854dd8ed5c85b",
+          "wallSeconds": 38.95,
+          "rawText": "{\n\"summary\":\"会议中明确了名单收集、测试方案提交及字幕修复等任务分工与截止时间。\",\n\"items\": [\n  {\n    \"kind\": \"task\",\n    \"text\": \"孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。\",\n    \"owner\": null,\n    \"dueRaw\": \"明天下午五点前；本周五中午十二点前\",\n    \"evidence\": [\n      \"[L16]\"\n    ]\n  },\n  {\n    \"kind\": \"task\",\n    \"text\": \"郑远负责修复重连后偶尔重复显示字幕的问题，12 月 11 日下班前提交修复包。\",\n    \"owner\": null,\n    \"dueRaw\": \"12 月 11 日下班前\",\n    \"evidence\": [\n      \"[L18]\"\n    ]\n  },\n  {\n    \"kind\": \"task\",\n    \"text\": \"何静负责试点说明和问题反馈入口，12 月 10 日下班前交。\",\n    \"owner\": null,\n    \"dueRaw\": \"12 月 10 日下班前\",\n    \"evidence\": [\n      \"[L19]\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 277,
+            "completion_tokens": 316,
+            "total_tokens": 593
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 2331.468017578125,
+            "prompt_tokens": 277,
+            "generate_ms": 36499.1328125,
+            "completion_tokens": 316,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 2.347213973998805,
+            "total_s": 38.94927374299914,
+            "tokens_per_second": 8.65773994202345
+          },
+          "parsed": {
+            "summary": "会议中明确了名单收集、测试方案提交及字幕修复等任务分工与截止时间。",
+            "items": [
+              {
+                "kind": "task",
+                "text": "孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。",
+                "owner": null,
+                "dueRaw": "明天下午五点前；本周五中午十二点前",
+                "evidence": [
+                  "[L16]"
+                ]
+              },
+              {
+                "kind": "task",
+                "text": "郑远负责修复重连后偶尔重复显示字幕的问题，12 月 11 日下班前提交修复包。",
+                "owner": null,
+                "dueRaw": "12 月 11 日下班前",
+                "evidence": [
+                  "[L18]"
+                ]
+              },
+              {
+                "kind": "task",
+                "text": "何静负责试点说明和问题反馈入口，12 月 10 日下班前交。",
+                "owner": null,
+                "dueRaw": "12 月 10 日下班前",
+                "evidence": [
+                  "[L19]"
+                ]
+              }
+            ]
+          },
+          "index": 4,
+          "labels": [
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "user": "[L16] 吴桐：孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。\n[L17] 孟然：名单这项我接。人员不够的话我会提前说明，不会为了凑人数随便拉人。\n[L18] 郑远：我负责修复重连后偶尔重复显示字幕的问题，12月11日下班前提交修复包。总结模型的优化我继续调查，但现在不能承诺完成时间。\n[L19] 何静：那我补充一项，试点说明和问题反馈入口由我来做，12月10日下班前交。不要把“模型优化完成”写进我的交付范围。\n",
+          "summary": "会议中明确了名单收集、测试方案提交及字幕修复等任务分工与截止时间。",
+          "itemCount": 3,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 1994,
+          "userSha256": "c99ae2de43149c15f454fc845aa1d389b7fce468d3bb1c60718bce07113d3091",
+          "wallSeconds": 45.41,
+          "rawText": "{\n\"summary\": \"会议讨论测试设备采购方案、云端识别备选方案及脱敏材料准备情况，但均处于未决状态。\",\n\"items\": [\n  {\n    \"kind\": \"open\",\n    \"text\": \"宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L20]\"\n    ]\n  },\n  {\n    \"kind\": \"open\",\n    \"text\": \"吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L21]\"\n    ]\n  },\n  {\n    \"kind\": \"open\",\n    \"text\": \"郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L22]\"\n    ]\n  },\n  {\n    \"kind\": \"open\",\n    \"text\": \"孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"[L23]\"\n    ]\n  }\n]\n}",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 254,
+            "completion_tokens": 375,
+            "total_tokens": 629
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 2003.655029296875,
+            "prompt_tokens": 254,
+            "generate_ms": 43261.23828125,
+            "completion_tokens": 375,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 2.0277783629990154,
+            "total_s": 45.41126813699884,
+            "tokens_per_second": 8.668267828166398
+          },
+          "parsed": {
+            "summary": "会议讨论测试设备采购方案、云端识别备选方案及脱敏材料准备情况，但均处于未决状态。",
+            "items": [
+              {
+                "kind": "open",
+                "text": "宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L20]"
+                ]
+              },
+              {
+                "kind": "open",
+                "text": "吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L21]"
+                ]
+              },
+              {
+                "kind": "open",
+                "text": "郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L22]"
+                ]
+              },
+              {
+                "kind": "open",
+                "text": "孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L23]"
+                ]
+              }
+            ]
+          },
+          "index": 5,
+          "labels": [
+            "L20",
+            "L21",
+            "L22",
+            "L23"
+          ],
+          "user": "[L20] 宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。\n[L21] 吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。\n[L22] 郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。\n[L23] 孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。\n",
+          "summary": "会议讨论测试设备采购方案、云端识别备选方案及脱敏材料准备情况，但均处于未决状态。",
+          "itemCount": 4,
+          "postprocessProblem": null
+        },
+        {
+          "limit": 600,
+          "requestBytes": 1404,
+          "userSha256": "55ff4d255d5aa0ed05ef800a69e495364fef445f6149a7c1078a9d671d95bda6",
+          "wallSeconds": 29.54,
+          "rawText": "```json\n{\n  \"summary\": \"会议讨论录音上传及后续评审安排，吴桐提议先内部试点推进，宋启确认下次评审时间待定。\",\n  \"items\": [\n    {\n      \"kind\": \"proposal\",\n      \"text\": \"先记作待评估，不安排上线，也没有授权上传任何会议录音\",\n      \"owner\": null,\n      \"dueRaw\": null,\n      \"evidence\": [\n        \"[L24]\"\n      ]\n    },\n    {\n      \"kind\": \"info\",\n      \"text\": \"今天先按内部试点推进，其他问题等有测试结果再说\",\n      \"owner\": null,\n      \"dueRaw\": null,\n      \"evidence\": [\n        \"[L24]\"\n      ]\n    },\n    {\n      \"kind\": \"open\",\n      \"text\": \"下次评审时间确定了吗？\",\n      \"owner\": null,\n      \"dueRaw\": null,\n      \"evidence\": [\n        \"[L25]\"\n      ]\n    }\n  ]\n}\n```",
+          "finishReason": "stop",
+          "usage": {
+            "prompt_tokens": 188,
+            "completion_tokens": 242,
+            "total_tokens": 430
+          },
+          "truncated": false,
+          "metrics": {
+            "prefill_ms": 1518.6490478515625,
+            "prompt_tokens": 188,
+            "generate_ms": 27915.240234375,
+            "completion_tokens": 242,
+            "memory_mb": 2483.6953125,
+            "first_token_s": 1.5418850319983903,
+            "total_s": 29.535942817999967,
+            "tokens_per_second": 8.669099673446468
+          },
+          "parsed": {
+            "summary": "会议讨论录音上传及后续评审安排，吴桐提议先内部试点推进，宋启确认下次评审时间待定。",
+            "items": [
+              {
+                "kind": "proposal",
+                "text": "先记作待评估，不安排上线，也没有授权上传任何会议录音",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L24]"
+                ]
+              },
+              {
+                "kind": "info",
+                "text": "今天先按内部试点推进，其他问题等有测试结果再说",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L24]"
+                ]
+              },
+              {
+                "kind": "open",
+                "text": "下次评审时间确定了吗？",
+                "owner": null,
+                "dueRaw": null,
+                "evidence": [
+                  "[L25]"
+                ]
+              }
+            ]
+          },
+          "index": 6,
+          "labels": [
+            "L24",
+            "L25",
+            "L26"
+          ],
+          "user": "[L24] 吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。\n[L25] 宋启：好的。下次评审时间确定了吗？\n[L26] 吴桐：还没有，先看周五材料是否齐全，再约时间。今天就到这里。\n",
+          "summary": "会议讨论录音上传及后续评审安排，吴桐提议先内部试点推进，宋启确认下次评审时间待定。",
+          "itemCount": 3,
+          "postprocessProblem": null
+        }
+      ],
+      "items": [
+        {
+          "kind": "info",
+          "text": "吴桐：今天主要讨论会议助手下一步怎么验证，尽量半小时结束。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L1]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0001"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "宋启：会议室空调是不是又坏了？我穿着外套都觉得冷。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L2]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0002"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "何静：可能刚开。我刚才买咖啡，店员还问我们是不是准备通宵，五杯里面有四杯美式。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L3]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0003"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L4]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0004"
+            }
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "吴桐：好，回到项目。我们做的是离线会议助手，手机负责录音和本地转写，连接局域网盒子后再生成总结。没有盒子时，至少要能把录音和文字完整保存下来。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L5]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0005"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "第一批目标用户为研发小组和项目经理，他们更关注负责人和截止时间是否记错，不一定要求总结写得漂亮。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L6]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0006"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "首页、会议列表和详情页已打通，用户可修改识别文字、标星并记个人笔记。个人笔记与共享逐字稿分开存储，加入会议室不会自动公开。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L7]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0007"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "转写目前仍为分段输出，连续讲话需等待停顿确认字幕，边说边出的版本仍在评估中，不能在产品介绍中直接写成逐字实时识别。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L8]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0008"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "宋启：昨天短录音测试正常，但四十分钟以上的录音还没测完。还有一个问题，手机锁屏后重新打开，字幕列表偶尔没有滚到最新位置，录音文件倒是还在。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L9]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0009"
+            }
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "孟然：如果只是列表位置的问题，能不能下周一，也就是 12 月 14 日，就给外部客户试用？客户那边催了两次。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L10]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0010"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "何静：我原本想提 12 月 16 日对外上线，给界面再留两天。不过听起来，界面不是当前最大的风险。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L12]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0012"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "郑远：我不建议直接给客户。现在短稿能总结，不代表长会议可靠。之前就出现过把建议写成决议，甚至给没有负责人的任务补上人名。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L11]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0011"
+            }
+          ]
+        },
+        {
+          "kind": "decision",
+          "text": "下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "[L13] 吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0013"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "[L14] 孟然：明白，我刚才说的 14 日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0014"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "[L15] 宋启：内部试点我可以协调测试，但我不负责招募全部 12 个人。名单现在还没有，谁来收集需要明确。"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0015"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": true,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L16]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0016"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "郑远负责修复重连后偶尔重复显示字幕的问题，12 月 11 日下班前提交修复包。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": true,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L18]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0018"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "何静负责试点说明和问题反馈入口，12 月 10 日下班前交。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": true,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L19]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0019"
+            }
+          ]
+        },
+        {
+          "kind": "open",
+          "text": "宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L20]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0020"
+            }
+          ]
+        },
+        {
+          "kind": "open",
+          "text": "吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L21]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0021"
+            }
+          ]
+        },
+        {
+          "kind": "open",
+          "text": "郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L22]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0022"
+            }
+          ]
+        },
+        {
+          "kind": "open",
+          "text": "孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L23]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0023"
+            }
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "先记作待评估，不安排上线，也没有授权上传任何会议录音",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L24]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0024"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "今天先按内部试点推进，其他问题等有测试结果再说",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L24]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0024"
+            }
+          ]
+        },
+        {
+          "kind": "open",
+          "text": "下次评审时间确定了吗？",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": true,
+          "rawEvidence": [
+            "[L25]"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0025"
+            }
+          ]
+        }
+      ],
+      "rejected": [],
+      "wallSeconds": 297.69,
+      "promptTokensTotal": 1727,
+      "completionTokensTotal": 2446,
+      "truncatedCalls": [],
+      "strictRejectedItems": 3
+    },
+    "B_single": {
+      "mode": "singleWholeTranscript",
+      "limit": 1024,
+      "labels": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L19",
+        "L20",
+        "L21",
+        "L22",
+        "L23",
+        "L24",
+        "L25",
+        "L26"
+      ],
+      "call": {
+        "limit": 1024,
+        "requestBytes": 8910,
+        "userSha256": "44a7ed58789982738a3a0b7a1e58d1608a186bd8523beed10f132d4657bc344a",
+        "wallSeconds": 51.46,
+        "rawText": "{\n\"summary\": \"会议讨论离线会议助手验证方案、内部试点计划及资源协调，明确暂不对外发布并推迟上线日期。\",\n\"items\": [\n  {\n    \"kind\": \"task\",\n    \"text\": \"孟然负责收集内部试点人员名单，需在明天下午五点前提交。\",\n    \"owner\": \"孟然\",\n    \"dueRaw\": \"明天下午五点前\",\n    \"evidence\": [\n      \"L16\"\n    ]\n  },\n  {\n    \"kind\": \"task\",\n    \"text\": \"宋启负责测试方案，需在本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。\",\n    \"owner\": \"宋启\",\n    \"dueRaw\": \"本周五中午十二点前\",\n    \"evidence\": [\n      \"L16\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"会议助手下一阶段先做 12 人的内部试点，不对外发布。公开上线日期待定，待稳定性和总结事实核对结果出来后再讨论。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"L13\"\n    ]\n  },\n  {\n    \"kind\": \"info\",\n    \"text\": \"云端识别可作为备选方案，但目前不安排上线，也没有授权上传任何会议录音。\",\n    \"owner\": null,\n    \"dueRaw\": null,\n    \"evidence\": [\n      \"L24\"\n    ]\n  }\n]\n}",
+        "finishReason": "stop",
+        "usage": {
+          "prompt_tokens": 1103,
+          "completion_tokens": 361,
+          "total_tokens": 1464
+        },
+        "truncated": false,
+        "metrics": {
+          "prefill_ms": 8900.5166015625,
+          "prompt_tokens": 1103,
+          "generate_ms": 42418.234375,
+          "completion_tokens": 361,
+          "memory_mb": 2483.6953125,
+          "first_token_s": 8.92380295699877,
+          "total_s": 51.460930776998794,
+          "tokens_per_second": 8.510490955577403
+        },
+        "parsed": {
+          "summary": "会议讨论离线会议助手验证方案、内部试点计划及资源协调，明确暂不对外发布并推迟上线日期。",
+          "items": [
+            {
+              "kind": "task",
+              "text": "孟然负责收集内部试点人员名单，需在明天下午五点前提交。",
+              "owner": "孟然",
+              "dueRaw": "明天下午五点前",
+              "evidence": [
+                "L16"
+              ]
+            },
+            {
+              "kind": "task",
+              "text": "宋启负责测试方案，需在本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。",
+              "owner": "宋启",
+              "dueRaw": "本周五中午十二点前",
+              "evidence": [
+                "L16"
+              ]
+            },
+            {
+              "kind": "info",
+              "text": "会议助手下一阶段先做 12 人的内部试点，不对外发布。公开上线日期待定，待稳定性和总结事实核对结果出来后再讨论。",
+              "owner": null,
+              "dueRaw": null,
+              "evidence": [
+                "L13"
+              ]
+            },
+            {
+              "kind": "info",
+              "text": "云端识别可作为备选方案，但目前不安排上线，也没有授权上传任何会议录音。",
+              "owner": null,
+              "dueRaw": null,
+              "evidence": [
+                "L24"
+              ]
+            }
+          ]
+        },
+        "user": "[L1] 吴桐：都到齐了吧？今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。\n[L2] 宋启：先说一句，会议室空调是不是又坏了？我穿着外套都觉得冷。\n[L3] 何静：可能刚开。我刚才买咖啡，店员还问我们是不是准备通宵，五杯里面有四杯美式。\n[L4] 郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。\n[L5] 吴桐：好，回到项目。我们做的是离线会议助手，手机负责录音和本地转写，连接局域网盒子后再生成总结。没有盒子时，至少要能把录音和文字完整保存下来。\n[L6] 孟然：补充一下目标用户。第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。\n[L7] 何静：现在首页、会议列表和详情页已经打通。用户可以修改识别文字、标星，也能记个人笔记。个人笔记和共享逐字稿是分开的，不能因为加入了会议室就自动公开。\n[L8] 郑远：转写目前还是分段输出。连续讲话时要等停顿才确认字幕，真正边说边出的版本还在评估。这里不能在产品介绍里直接写成逐字实时识别。\n[L9] 宋启：昨天短录音测试正常，但四十分钟以上的录音还没测完。还有一个问题，手机锁屏后重新打开，字幕列表偶尔没有滚到最新位置，录音文件倒是还在。\n[L10] 孟然：如果只是列表位置的问题，能不能下周一，也就是12月14日，就给外部客户试用？客户那边催了两次。\n[L11] 郑远：我不建议直接给客户。现在短稿能总结，不代表长会议可靠。之前就出现过把建议写成决议，甚至给没有负责人的任务补上人名。\n[L12] 何静：我原本想提12月16日对外上线，给界面再留两天。不过听起来，界面不是当前最大的风险。\n[L13] 吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\n[L14] 孟然：明白，我刚才说的14日只是建议，不是已经答应客户。我会告诉客户目前还在内部验证，不给具体上线承诺。\n[L15] 宋启：内部试点我可以协调测试，但我不负责招募全部12个人。名单现在还没有，谁来收集需要明确。\n[L16] 吴桐：孟然负责收集名单，明天下午五点前发给大家。宋启负责测试方案，本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。\n[L17] 孟然：名单这项我接。人员不够的话我会提前说明，不会为了凑人数随便拉人。\n[L18] 郑远：我负责修复重连后偶尔重复显示字幕的问题，12月11日下班前提交修复包。总结模型的优化我继续调查，但现在不能承诺完成时间。\n[L19] 何静：那我补充一项，试点说明和问题反馈入口由我来做，12月10日下班前交。不要把“模型优化完成”写进我的交付范围。\n[L20] 宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。\n[L21] 吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。\n[L22] 郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。\n[L23] 孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。\n[L24] 吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。\n[L25] 宋启：好的。下次评审时间确定了吗？\n[L26] 吴桐：还没有，先看周五材料是否齐全，再约时间。今天就到这里。\n"
+      },
+      "items": [
+        {
+          "kind": "task",
+          "text": "孟然负责收集内部试点人员名单，需在明天下午五点前提交。",
+          "owner": "孟然",
+          "dueRaw": null,
+          "due": null,
+          "needsReview": true,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "L16"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0016"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "宋启负责测试方案，需在本周五中午十二点前提交，重点覆盖长录音、断网重连和锁屏恢复。",
+          "owner": "宋启",
+          "dueRaw": "本周五中午十二点前",
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "L16"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0016"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "会议助手下一阶段先做 12 人的内部试点，不对外发布。公开上线日期待定，待稳定性和总结事实核对结果出来后再讨论。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "L13"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0013"
+            }
+          ]
+        },
+        {
+          "kind": "info",
+          "text": "云端识别可作为备选方案，但目前不安排上线，也没有授权上传任何会议录音。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "strictEvidenceAccepted": false,
+          "rawEvidence": [
+            "L24"
+          ],
+          "evidence": [
+            {
+              "segmentId": "S0024"
+            }
+          ]
+        }
+      ],
+      "rejected": [],
+      "summary": "会议讨论离线会议助手验证方案、内部试点计划及资源协调，明确暂不对外发布并推迟上线日期。",
+      "postprocessProblem": null,
+      "wallSeconds": 51.48,
+      "strictRejectedItems": 4
+    }
+  },
+  "finished": true,
+  "finalHealth": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 16384,
+    "busy": false,
+    "last_metrics": {
+      "prefill_ms": 8900.5166015625,
+      "prompt_tokens": 1103,
+      "generate_ms": 42418.234375,
+      "completion_tokens": 361,
+      "memory_mb": 2483.6953125,
+      "first_token_s": 8.92380295699877,
+      "total_s": 51.460930776998794,
+      "tokens_per_second": 8.510490955577403
+    }
+  }
+}

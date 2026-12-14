@@ -1,0 +1,14 @@
+{
+  "web_recovery_seconds": 11.335639953613281,
+  "web_health": {
+    "status": "ready",
+    "asr": "SenseVoice INT8 CPU",
+    "speaker_recognition": false
+  },
+  "ssh_services_desktop": "66cf1395-31ed-4a1f-a5d6-ef4f278fd935\nactive\nactive\nactive\nactive\nactive\n200",
+  "llm": "启动成功",
+  "preserved_meetings": 7,
+  "boot_id_before": "7b945fc5-b44e-4cf0-9904-f83034331e15",
+  "boot_id_after": "66cf1395-31ed-4a1f-a5d6-ef4f278fd935",
+  "reboot_confirmed": true
+}

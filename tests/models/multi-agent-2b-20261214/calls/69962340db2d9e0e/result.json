@@ -1,0 +1,22 @@
+{
+  "stage": "verify/06-draft_fidelity/format-0",
+  "key": "69962340db2d9e0eb1d06da7e8e3504a69402d6a5dc13328ddc85d1b51c85d4b",
+  "text": "{\n\"audits\": {\n\"sourceSegmentIds\": [\n\"S0009\",\n\"S0013\",\n\"S0017\",\n\"S0021\"\n],\n\"factIds\": [\n\"F0001\",\n\"F0002\",\n\"F0003\",\n\"F0004\"\n],\n\"claimIds\": [\n\"C0001\",\n\"C0002\",\n\"C0003\",\n\"C0004\",\n\"C0005\",\n\"C0006\",\n\"C0007\",\n\"C0008\",\n\"C0009\"\n]\n},\n\"issues\": []\n}",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 160,
+    "total_tokens": 2100
+  },
+  "metrics": {
+    "prefill_ms": 15931.203125,
+    "prompt_tokens": 1940,
+    "generate_ms": 19048.78515625,
+    "completion_tokens": 160,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 15.9614194220012,
+    "total_s": 35.06070788699981,
+    "tokens_per_second": 8.399485777574808
+  },
+  "finishReason": "stop",
+  "wallSeconds": 35.0619999999999
+}

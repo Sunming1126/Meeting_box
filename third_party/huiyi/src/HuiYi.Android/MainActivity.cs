@@ -1,0 +1,425 @@
+using Android.App;
+using Android.Content;
+using Android.Content.PM;
+using Android.Graphics;
+using Android.OS;
+using Android.Util;
+using Android.Views;
+using Android.Widget;
+using AndroidX.Activity.Result;
+using AndroidX.Activity.Result.Contract;
+using AndroidX.AppCompat.App;
+using AndroidX.Core.View;
+using Google.Android.Material.BottomNavigation;
+using HuiYi.App.Core;
+using HuiYi.App.Platform;
+using HuiYi.App.UI;
+using HuiYi.Localization;
+using Fragment = AndroidX.Fragment.App.Fragment;
+
+namespace HuiYi.App;
+
+[Activity(
+    Name = "io.github.lingyichen.huiyi.MainActivity",
+    MainLauncher = true,
+    Exported = true,
+    LaunchMode = LaunchMode.SingleTop,
+    Theme = "@style/Theme.HuiYi",
+    ConfigurationChanges = ConfigChanges.Orientation
+        | ConfigChanges.ScreenSize
+        | ConfigChanges.ScreenLayout
+        | ConfigChanges.SmallestScreenSize)]
+[MetaData("android.app.shortcuts", Resource = "@xml/shortcuts")]
+public sealed class MainActivity : AppCompatActivity
+{
+    public const string ActionStartMeeting = "io.github.lingyichen.huiyi.ACTION_START_MEETING";
+    public const string ActionOpenRecords = "io.github.lingyichen.huiyi.ACTION_OPEN_RECORDS";
+
+    private const string StateSelectedTab = "selected_tab";
+    private const string StateSetupLaunched = "setup_launched";
+
+    private View? rootLayout;
+    private View? topBar;
+    private View? topBarDivider;
+    private View? tabContainer;
+    private View? bottomNavDivider;
+    private TextView? toolbarTitle;
+    private BottomNavigationView? bottomNav;
+    private ActivityResultLauncher? setupLauncher;
+    private EdgeToEdgeInsetsListener? insetsListener;
+    private int currentTabId = Resource.Id.nav_meeting;
+    private bool setupLaunched;
+    private bool isResumed;
+    private AndroidX.AppCompat.App.AlertDialog? updateDialog;
+    private static bool keyStoreSelfTested;
+    private static bool startupUpdateChecked;
+
+    private AndroidAppModel Model => HuiYiApplication.CurrentModel;
+
+    protected override void OnCreate(Bundle? savedInstanceState)
+    {
+        base.OnCreate(savedInstanceState);
+        SetContentView(Resource.Layout.activity_main);
+
+        setupLauncher = RegisterForActivityResult(
+            new ActivityResultContracts.StartActivityForResult(),
+            new SetupResultCallback(this));
+
+        rootLayout = FindViewById<View>(Resource.Id.rootLayout);
+        topBar = FindViewById<View>(Resource.Id.topBar);
+        topBarDivider = FindViewById<View>(Resource.Id.topBarDivider);
+        toolbarTitle = FindViewById<TextView>(Resource.Id.toolbarTitle);
+        tabContainer = FindViewById<View>(Resource.Id.tabContainer);
+        bottomNavDivider = FindViewById<View>(Resource.Id.bottomNavDivider);
+        bottomNav = FindViewById<BottomNavigationView>(Resource.Id.bottomNav);
+
+        if (rootLayout != null)
+        {
+            insetsListener = new EdgeToEdgeInsetsListener(this, topBar, tabContainer, bottomNav);
+            ViewCompat.SetOnApplyWindowInsetsListener(rootLayout, insetsListener);
+            ViewCompat.RequestApplyInsets(rootLayout);
+        }
+
+        if (savedInstanceState != null)
+        {
+            currentTabId = savedInstanceState.GetInt(StateSelectedTab, Resource.Id.nav_meeting);
+            setupLaunched = savedInstanceState.GetBoolean(StateSetupLaunched, false);
+        }
+
+        if (bottomNav != null)
+        {
+            bottomNav.SelectedItemId = currentTabId;
+            bottomNav.ItemSelected += OnNavItemSelected;
+        }
+
+        L.Changed += OnLanguageChanged;
+        Model.StateChanged += OnModelStateChanged;
+        Model.MeetingEnded += OnMeetingEnded;
+        Model.Toast += OnModelToast;
+        ApplyLanguage();
+        if (SupportFragmentManager.FindFragmentById(Resource.Id.tabContainer) == null)
+        {
+            ShowTab(currentTabId);
+        }
+        CoordinateChrome();
+        RunKeyStoreSelfTestOnce();
+        Log.Debug($"main: ready models={(Model.Models.Ready ? "ready" : "missing")} ai={Model.Ai.State}");
+
+        if (!setupLaunched && (!Model.Settings.OnboardingDone || !Model.Models.Ready))
+        {
+            setupLaunched = true;
+            OpenSetup();
+        }
+        else
+        {
+            ScheduleStartupUpdateCheckOnce();
+        }
+
+        if (savedInstanceState == null)
+        {
+            HandleLaunchIntent(Intent);
+        }
+    }
+
+    protected override void OnNewIntent(Intent? intent)
+    {
+        base.OnNewIntent(intent);
+        if (intent != null) Intent = intent;
+        HandleLaunchIntent(intent);
+    }
+
+    private void HandleLaunchIntent(Intent? intent)
+    {
+        var action = intent?.Action;
+        if (string.IsNullOrEmpty(action)) return;
+
+        if (action == ActionOpenRecords)
+        {
+            SelectTab(Resource.Id.nav_records);
+            intent?.SetAction(null);
+            return;
+        }
+
+        if (action == ActionStartMeeting)
+        {
+            intent?.SetAction(null);
+            SelectTab(Resource.Id.nav_meeting);
+            if (Model.IsListening) return;
+            if (!Model.Settings.OnboardingDone || !Model.Models.Ready)
+            {
+                if (!setupLaunched)
+                {
+                    setupLaunched = true;
+                    OpenSetup();
+                }
+                return;
+            }
+            if (!SupportFragmentManager.IsDestroyed)
+            {
+                SupportFragmentManager.ExecutePendingTransactions();
+                if (SupportFragmentManager.FindFragmentById(Resource.Id.tabContainer) is LiveFragment live)
+                {
+                    live.TriggerQuickStart();
+                }
+            }
+        }
+    }
+
+    public void OpenSetup()
+    {
+        var intent = new Intent(this, typeof(SetupActivity));
+        if (setupLauncher != null) setupLauncher.Launch(intent);
+        else StartActivity(intent);
+    }
+
+    public void SelectTab(int itemId)
+    {
+        if (bottomNav != null && bottomNav.SelectedItemId != itemId)
+        {
+            bottomNav.SelectedItemId = itemId;
+        }
+    }
+
+    protected override void OnResume()
+    {
+        base.OnResume();
+        isResumed = true;
+        ApplyLanguage();
+    }
+
+    protected override void OnPause()
+    {
+        isResumed = false;
+        base.OnPause();
+    }
+
+    protected override void OnSaveInstanceState(Bundle outState)
+    {
+        base.OnSaveInstanceState(outState);
+        outState.PutInt(StateSelectedTab, currentTabId);
+        outState.PutBoolean(StateSetupLaunched, setupLaunched);
+    }
+
+    protected override void OnDestroy()
+    {
+        updateDialog?.Dismiss();
+        updateDialog = null;
+        L.Changed -= OnLanguageChanged;
+        Model.StateChanged -= OnModelStateChanged;
+        Model.MeetingEnded -= OnMeetingEnded;
+        Model.Toast -= OnModelToast;
+        if (bottomNav != null) bottomNav.ItemSelected -= OnNavItemSelected;
+        base.OnDestroy();
+    }
+
+    private void OnNavItemSelected(object? sender, BottomNavigationView.ItemSelectedEventArgs e)
+    {
+        e.Handled = true;
+        if (currentTabId == e.Item.ItemId && SupportFragmentManager.FindFragmentById(Resource.Id.tabContainer) != null)
+            return;
+
+        currentTabId = e.Item.ItemId;
+        ShowTab(currentTabId);
+        CoordinateChrome();
+    }
+
+    private void OnLanguageChanged() => Model.Ui(ApplyLanguage);
+
+    private void OnModelStateChanged() => Model.Ui(ApplyLanguage);
+
+    private void OnMeetingEnded(string sessionId) => Model.Ui(() =>
+    {
+        if (IsDestroyed || IsFinishing || !isResumed) return;
+        if (string.IsNullOrWhiteSpace(sessionId) || Model.Store.Get(sessionId) == null) return;
+        StartActivity(SessionDetailActivity.CreateIntent(this, sessionId, preferNotes: true));
+    });
+
+    private void OnModelToast(string message) => Model.Ui(() =>
+    {
+        if (IsDestroyed || IsFinishing || string.IsNullOrWhiteSpace(message)) return;
+        Android.Widget.Toast.MakeText(this, message, ToastLength.Long)?.Show();
+    });
+
+    private void ApplyLanguage()
+    {
+        if (IsDestroyed || IsFinishing) return;
+
+        if (toolbarTitle != null) toolbarTitle.Text = Brand.Name;
+        if (bottomNav?.Menu is { } menu)
+        {
+            menu.FindItem(Resource.Id.nav_meeting)?.SetTitle(L.T("会议"));
+            menu.FindItem(Resource.Id.nav_records)?.SetTitle(L.T("记录"));
+            menu.FindItem(Resource.Id.nav_settings)?.SetTitle(L.T("设置"));
+        }
+
+        CoordinateChrome();
+
+        if (!SupportFragmentManager.IsDestroyed)
+        {
+            var active = SupportFragmentManager.FindFragmentById(Resource.Id.tabContainer);
+            if (active is LiveFragment live)
+                live.RefreshLocalization();
+            else if (active is RecordsFragment records)
+                records.RefreshLocalization();
+            else if (active is SettingsFragment settings)
+                settings.RefreshLocalization();
+        }
+    }
+
+    private sealed class SetupResultCallback(MainActivity owner)
+        : Java.Lang.Object, IActivityResultCallback
+    {
+        public void OnActivityResult(Java.Lang.Object? result)
+        {
+            owner.ApplyLanguage();
+        }
+    }
+
+    private void ShowTab(int itemId)
+    {
+        var tag = itemId.ToString();
+        Fragment fragment = itemId switch
+        {
+            var id when id == Resource.Id.nav_meeting =>
+                SupportFragmentManager.FindFragmentByTag(tag) as LiveFragment ?? new LiveFragment(),
+            var id when id == Resource.Id.nav_records =>
+                SupportFragmentManager.FindFragmentByTag(tag) as RecordsFragment ?? new RecordsFragment(),
+            var id when id == Resource.Id.nav_settings =>
+                SupportFragmentManager.FindFragmentByTag(tag) as SettingsFragment ?? new SettingsFragment(),
+            _ =>
+                SupportFragmentManager.FindFragmentByTag(tag) as LiveFragment ?? new LiveFragment(),
+        };
+
+        SupportFragmentManager
+            .BeginTransaction()
+            .Replace(Resource.Id.tabContainer, fragment, tag)
+            .Commit();
+    }
+
+    private void CoordinateChrome()
+    {
+        if (IsDestroyed || IsFinishing) return;
+
+        var darkLiveChrome = currentTabId == Resource.Id.nav_meeting && Model.IsListening;
+        if (topBar != null) topBar.Visibility = darkLiveChrome ? ViewStates.Gone : ViewStates.Visible;
+        if (topBarDivider != null) topBarDivider.Visibility = darkLiveChrome ? ViewStates.Gone : ViewStates.Visible;
+
+        var topBg = Color.ParseColor(darkLiveChrome ? "#1B1E2B" : "#F5F6FA");
+        rootLayout?.SetBackgroundColor(topBg);
+        tabContainer?.SetBackgroundColor(topBg);
+        bottomNavDivider?.SetBackgroundColor(Color.ParseColor(darkLiveChrome ? "#2E3346" : "#E3E6EE"));
+
+        insetsListener?.ApplyCurrentPadding(darkLiveChrome);
+
+        if (Window != null)
+        {
+            if (!OperatingSystem.IsAndroidVersionAtLeast(35))
+            {
+#pragma warning disable CA1422
+                Window.SetStatusBarColor(Color.ParseColor(darkLiveChrome ? "#1B1E2B" : "#FFFFFF"));
+#pragma warning restore CA1422
+            }
+            var controller = WindowCompat.GetInsetsController(Window, Window.DecorView);
+            if (controller != null)
+            {
+                controller.AppearanceLightStatusBars = !darkLiveChrome;
+            }
+        }
+    }
+
+    private void RunKeyStoreSelfTestOnce()
+    {
+        if (keyStoreSelfTested) return;
+        keyStoreSelfTested = true;
+        if (AIKey.Backend is AndroidKeyStore ks)
+        {
+            Task.Run(() => ks.RunSelfTest());
+        }
+    }
+
+    private void ScheduleStartupUpdateCheckOnce()
+    {
+        if (startupUpdateChecked) return;
+        startupUpdateChecked = true;
+        _ = RunStartupUpdateCheckAsync();
+    }
+
+    private async Task RunStartupUpdateCheckAsync()
+    {
+        try
+        {
+            await Task.Delay(TimeSpan.FromSeconds(3));
+            if (IsDestroyed || IsFinishing) return;
+            var hasNew = await Model.Updates.CheckAsync(silent: true);
+            if (!hasNew || Model.Updates.Available is not { } release) return;
+            Model.Ui(() =>
+            {
+                if (IsDestroyed || IsFinishing || !isResumed || Model.IsListening) return;
+                updateDialog?.Dismiss();
+                updateDialog = AndroidUpdateDialog.Show(this, Model.Updates, release, Model.Ui);
+            });
+        }
+        catch (Exception e)
+        {
+            Log.Debug($"updates: startup check failed ({e.GetType().Name})");
+        }
+    }
+
+    private sealed class EdgeToEdgeInsetsListener(
+        MainActivity owner,
+        View? topBar,
+        View? tabContainer,
+        View? bottomNav)
+        : Java.Lang.Object, IOnApplyWindowInsetsListener
+    {
+        private readonly int topBasePadTop = topBar?.PaddingTop ?? 0;
+        private readonly int topBasePadLeft = topBar?.PaddingLeft ?? 0;
+        private readonly int topBasePadRight = topBar?.PaddingRight ?? 0;
+        private readonly int topBasePadBottom = topBar?.PaddingBottom ?? 0;
+        private readonly int navBasePadBottom = bottomNav?.PaddingBottom ?? 0;
+        private readonly int navBasePadLeft = bottomNav?.PaddingLeft ?? 0;
+        private readonly int navBasePadRight = bottomNav?.PaddingRight ?? 0;
+        private readonly int navBasePadTop = bottomNav?.PaddingTop ?? 0;
+
+        private int barLeft;
+        private int barTop;
+        private int barRight;
+        private int barBottom;
+
+        public WindowInsetsCompat? OnApplyWindowInsets(View? v, WindowInsetsCompat? insets)
+        {
+            if (insets == null) return insets;
+            var bars = insets.GetInsets(WindowInsetsCompat.Type.SystemBars());
+            if (bars == null) return insets;
+
+            barLeft = bars.Left;
+            barTop = bars.Top;
+            barRight = bars.Right;
+            barBottom = bars.Bottom;
+
+            ApplyCurrentPadding(owner.currentTabId == Resource.Id.nav_meeting && owner.Model.IsListening);
+            return insets;
+        }
+
+        public void ApplyCurrentPadding(bool darkLiveChrome)
+        {
+            topBar?.SetPadding(
+                topBasePadLeft + barLeft,
+                topBasePadTop + barTop,
+                topBasePadRight + barRight,
+                topBasePadBottom);
+
+            tabContainer?.SetPadding(
+                barLeft,
+                darkLiveChrome ? barTop : 0,
+                barRight,
+                0);
+
+            bottomNav?.SetPadding(
+                navBasePadLeft + barLeft,
+                navBasePadTop,
+                navBasePadRight + barRight,
+                navBasePadBottom + barBottom);
+        }
+    }
+}

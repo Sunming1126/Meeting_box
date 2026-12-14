@@ -1,0 +1,12 @@
+{
+  "running_containers": "",
+  "production_status": "exited",
+  "test_host_processes": [],
+  "own_pc_ports_listening": {
+    "18180": false,
+    "18181": false,
+    "18194": false
+  },
+  "df": "文件系统        大小  已用  可用 已用% 挂载点\n\n/dev/root        58G   53G  2.1G   97% /",
+  "memory": "total        used        free      shared  buff/cache   available\n\n内存：          7916        1150        1914         267        5200        6766\n\n交换：          8191         146        8045"
+}

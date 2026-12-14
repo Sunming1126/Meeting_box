@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "authorization": "用户明确指定删除 Qwen2.5-3B 与 Qwen3-1.7B 两个测试模型权重",
+  "deleted": [
+    {
+      "path": "/home/sinz/qwen25-qwen3-test-20261205/models/Qwen2.5-3B-Instruct_RK3588_w8a8.rkllm",
+      "bytes": 3755461260
+    },
+    {
+      "path": "/home/sinz/qwen25-qwen3-test-20261205/models/Qwen3-1.7B_RK3588_w8a8.rkllm",
+      "bytes": 2376414452
+    }
+  ],
+  "total_bytes": 6131875712,
+  "pre_checks": {
+    "running_container_mounts": [
+      "/home/sinz/rkllm-qwen35/models",
+      "/home/sinz/meeting-app/data",
+      "/home/sinz/meeting-app/models",
+      "/home/sinz/meeting-docker/api_key"
+    ],
+    "fuser_on_weights": "无进程占用",
+    "health_before": "ready"
+  },
+  "disk_root": {
+    "used_bytes_before": 50331172864,
+    "used_bytes_after": 44199284736,
+    "avail_bytes_before": 8324702208,
+    "avail_bytes_after": 14456590336,
+    "freed_bytes": 6131888128,
+    "usage_percent_before": 86,
+    "usage_percent_after": 76
+  },
+  "post_checks": {
+    "models_dir": "空目录，测试脚本/数据目录保留",
+    "health_after": "ready（8091，正式2B/16384未动）"
+  },
+  "pc_copies_retained": {
+    "dir": "downloads/qwen25-qwen3-20261205/",
+    "Qwen2.5-3B-Instruct_RK3588_w8a8.rkllm": 3755461260,
+    "Qwen3-1.7B_RK3588_w8a8.rkllm": 2376414452,
+    "note": "字节数与盒子删除前一致，可重新传入复测"
+  },
+  "not_touched": "正式2B/4B权重、0.8B/DeepSeek测试权重、会议数据、密钥、下载页服务、Trae（本次核查确认已不存在，无残留）"
+}

@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0006","quote":"孟然：补充一下目标用户。第一批主要是研发小组和项目经理，他们更关心负责人、截止时间有没有记错，不一定要求总结写得漂亮。"}]}],"relations":[]}

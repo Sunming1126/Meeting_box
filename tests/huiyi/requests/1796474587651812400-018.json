@@ -1,0 +1,53 @@
+{
+  "label": {
+    "phase": "huiyi-default",
+    "model": "deepseek15",
+    "case": "startup",
+    "session": null
+  },
+  "path": "/v1/chat/completions",
+  "wall_seconds": 9.297000000020489,
+  "http_status": 200,
+  "request": {
+    "model": "deepseek-r1-distill-qwen-1.5b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      }
+    ],
+    "temperature": 0.2,
+    "stream": false
+  },
+  "response": {
+    "id": "chatcmpl-e2ad7de6a8804c369e3eaf38",
+    "object": "chat.completion",
+    "created": 1742549075,
+    "model": "deepseek-r1-distill-qwen-1.5b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "\n\nHello! How can I assist you today?<｜end▁of▁sentence｜>"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7,
+      "completion_tokens": 64,
+      "total_tokens": 71
+    },
+    "metrics": {
+      "prefill_ms": 179.2830047607422,
+      "prompt_tokens": 7,
+      "generate_ms": 9051.7109375,
+      "completion_tokens": 64,
+      "memory_mb": 1804.5625,
+      "first_token_s": 0.20292626600712538,
+      "total_s": 9.274667423975188,
+      "tokens_per_second": 7.070486501602339
+    }
+  }
+}

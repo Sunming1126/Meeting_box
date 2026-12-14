@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0013","quote":"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。"}]}],"relations":[]}

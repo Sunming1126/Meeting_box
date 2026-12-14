@@ -1,0 +1,13 @@
+{
+  "realBoxNpu": true,
+  "model": "Qwen3.5-2B W8A8",
+  "runtimeContext": 4096,
+  "fullWindowTested": false,
+  "summary": "会议决定优先完成测试工作，未确定上线日期。",
+  "items": 1,
+  "sourceSnapshotChecked": true,
+  "annotationsPrivate": true,
+  "archiveCachedOffline": true,
+  "usbRelayNotWifi": true,
+  "actualDockerModelDownloadVerified": true
+}

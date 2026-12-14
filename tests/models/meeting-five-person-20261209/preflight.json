@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "source": "user supplied transcript in this turn; no assistant-added closing coffee lines",
+  "meetingDate": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "turns": 26,
+  "speakers": [
+    "吴桐",
+    "宋启",
+    "何静",
+    "郑远",
+    "孟然"
+  ],
+  "characters": 1394,
+  "inputSha256": "8c0bac34758f72ce2005fa11c119a5e13e939ab37c0e53d6b1e13ef804acc13a",
+  "generationStarted": false,
+  "currentApp": {
+    "model": "qwen3.5-2b",
+    "context": 16384,
+    "temperature": 0.1,
+    "maxOutputTokensPerChunk": 600,
+    "fewShot": false,
+    "chunkMaxUtf8Bytes": 700
+  },
+  "liveModelFileBytes": {
+    "Qwen3.5-2B": 2979493564,
+    "Qwen3.5-0.8B": 1337292780,
+    "Qwen3-1.7B": 2376414452,
+    "Qwen2.5-3B-Instruct": 3755461260,
+    "DeepSeek-R1-Distill-Qwen-1.5B": 2050726068
+  }
+}

@@ -1,0 +1,420 @@
+[
+  {
+    "elapsed": 1.0004541930393316,
+    "MemAvailable": 4197128,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 2352000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359220
+  },
+  {
+    "elapsed": 2.088841505057644,
+    "MemAvailable": 4189600,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000
+  },
+  {
+    "elapsed": 3.0901649210136384,
+    "MemAvailable": 4195848,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 4.092471681011375,
+    "MemAvailable": 4195848,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2352000
+  },
+  {
+    "elapsed": 5.095363506057765,
+    "MemAvailable": 4195848,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2352000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 6.1636443650349975,
+    "MemAvailable": 4195684,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 7.165811712038703,
+    "MemAvailable": 4194736,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2352000
+  },
+  {
+    "elapsed": 8.16772269300418,
+    "MemAvailable": 4194740,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 53615,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 9.168802741041873,
+    "MemAvailable": 4194740,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2352000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 10.238397809036542,
+    "MemAvailable": 4193884,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 53615,
+    "cpu4KHz": 2352000
+  },
+  {
+    "elapsed": 11.239581688016187,
+    "MemAvailable": 4193884,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 53615,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 12.24075185804395,
+    "MemAvailable": 4193884,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 13.24195206904551,
+    "MemAvailable": 4193644,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 53615,
+    "cpu4KHz": 2208000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 14.312131327053066,
+    "MemAvailable": 4193164,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 15.31375706702238,
+    "MemAvailable": 4193164,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 16.315069275035057,
+    "MemAvailable": 4193164,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2016000
+  },
+  {
+    "elapsed": 17.31700067105703,
+    "MemAvailable": 4194508,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 53615,
+    "cpu4KHz": 2016000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 18.382299624034204,
+    "MemAvailable": 4195168,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2016000
+  },
+  {
+    "elapsed": 19.3840084860567,
+    "MemAvailable": 4195168,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2016000
+  },
+  {
+    "elapsed": 20.385286861041095,
+    "MemAvailable": 4195168,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2016000
+  },
+  {
+    "elapsed": 21.386724023032002,
+    "MemAvailable": 4195168,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 22.46752682403894,
+    "MemAvailable": 4195088,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 2016000
+  },
+  {
+    "elapsed": 23.470073784003034,
+    "MemAvailable": 4195088,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 24.471448782016523,
+    "MemAvailable": 4195092,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 25.473839956044685,
+    "MemAvailable": 4195092,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 2016000,
+    "VmHWMKiB": 2359232,
+    "VmRSSKiB": 2359232
+  },
+  {
+    "elapsed": 26.547634309041314,
+    "MemAvailable": 4194104,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 27.549731658014935,
+    "MemAvailable": 4194584,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 28.55132935702568,
+    "MemAvailable": 4194608,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 29.55313517403556,
+    "MemAvailable": 4194608,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000,
+    "VmHWMKiB": 2359492,
+    "VmRSSKiB": 2359492
+  },
+  {
+    "elapsed": 30.62966898304876,
+    "MemAvailable": 4194632,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000
+  },
+  {
+    "elapsed": 31.63119230902521,
+    "MemAvailable": 4194632,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202748,
+    "swapUsedKiB": 185856,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000
+  },
+  {
+    "elapsed": 32.632947295031045,
+    "MemAvailable": 4195324,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 1200000
+  },
+  {
+    "elapsed": 33.63640139403287,
+    "MemAvailable": 4195068,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 51769,
+    "cpu4KHz": 1608000,
+    "VmHWMKiB": 2360280,
+    "VmRSSKiB": 2360280
+  },
+  {
+    "elapsed": 34.71790000604233,
+    "MemAvailable": 4193776,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 52692,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 35.720108977053314,
+    "MemAvailable": 4193524,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 1800000
+  },
+  {
+    "elapsed": 36.72308150702156,
+    "MemAvailable": 4193524,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 408000
+  },
+  {
+    "elapsed": 37.7266824770486,
+    "MemAvailable": 4191860,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 600000,
+    "VmHWMKiB": 2360544,
+    "VmRSSKiB": 2360544
+  },
+  {
+    "elapsed": 38.812558451027144,
+    "MemAvailable": 4192204,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 49923,
+    "cpu4KHz": 408000
+  },
+  {
+    "elapsed": 39.81481250404613,
+    "MemAvailable": 4192204,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 408000
+  },
+  {
+    "elapsed": 40.81700818403624,
+    "MemAvailable": 4192204,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 50846,
+    "cpu4KHz": 1200000
+  },
+  {
+    "elapsed": 41.81971655704547,
+    "MemAvailable": 4192204,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 49923,
+    "cpu4KHz": 408000,
+    "VmHWMKiB": 2360544,
+    "VmRSSKiB": 2360544
+  },
+  {
+    "elapsed": 42.90432007104391,
+    "MemAvailable": 4193544,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 49923,
+    "cpu4KHz": 408000
+  },
+  {
+    "elapsed": 43.9064371290151,
+    "MemAvailable": 4193484,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 49923,
+    "cpu4KHz": 408000
+  },
+  {
+    "elapsed": 44.90909971104702,
+    "MemAvailable": 4193484,
+    "SwapTotal": 8388604,
+    "SwapFree": 8202492,
+    "swapUsedKiB": 186112,
+    "temperatureMilliC": 49923,
+    "cpu4KHz": 408000
+  }
+]

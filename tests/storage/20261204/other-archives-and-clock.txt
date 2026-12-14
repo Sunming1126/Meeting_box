@@ -1,0 +1,20 @@
+2025-03-20T16:08:27+08:00
+
+74494089 /home/sinz/jdk-8u333-linux-aarch64.tar.gz
+
+359196911 /home/sinz/hadoop-3.2.1.tar.gz
+
+228834641 /home/sinz/spark-3.1.2-bin-hadoop3.2.tgz
+
+278813748 /home/sinz/apache-hive-3.1.2-bin.tar.gz
+
+195593076 /home/sinz/Miniconda3-latest-Linux-aarch64.sh
+
+66780393 /home/sinz/docker-26.0.2.tgz
+
+97629819 /home/sinz/hue-4.10.0.tgz
+
+482776014 /usr/local/bigdata/hue/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack 1827148 /usr/local/bigdata/hue/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack
+
+482776014 /home/sinz/hue-work/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack 2095363 /home/sinz/hue-work/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack
+

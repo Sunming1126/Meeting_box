@@ -1,0 +1,22 @@
+{
+  "stage": "extract/06/format-0",
+  "key": "d0b16affc5c0bae0f7684e0ace2a0031762d4391340b07bead46b55344fac66f",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0021\",\"quote\":\"吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 826,
+    "completion_tokens": 128,
+    "total_tokens": 954
+  },
+  "metrics": {
+    "prefill_ms": 6503.6318359375,
+    "prompt_tokens": 826,
+    "generate_ms": 14932.9169921875,
+    "completion_tokens": 128,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 6.525081091000175,
+    "total_s": 21.499850107000384,
+    "tokens_per_second": 8.571667549412226
+  },
+  "finishReason": "stop",
+  "wallSeconds": 21.515000000001237
+}

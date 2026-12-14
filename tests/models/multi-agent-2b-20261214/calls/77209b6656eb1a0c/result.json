@@ -1,0 +1,22 @@
+{
+  "stage": "summarize/01/format-0",
+  "key": "77209b6656eb1a0c13fd474cfc6e617e6e840545c91b80ae76131428daa8aca4",
+  "text": "{\"title\":{\"claimId\":\"C0001\",\"text\":\"会议总结：短录音测试进展与发布计划调整\"},\"background\":[],\"decisions\":[],\"conclusion\":{\"overview\":[],\"actions\":[{\"factId\":\"F0002\",\"text\":\"下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"}],\"openIssues\":[],\"constraints\":[]}}",
+  "usage": {
+    "prompt_tokens": 1413,
+    "completion_tokens": 93,
+    "total_tokens": 1506
+  },
+  "metrics": {
+    "prefill_ms": 11672.7138671875,
+    "prompt_tokens": 1413,
+    "generate_ms": 10930.3408203125,
+    "completion_tokens": 93,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 11.710170680000374,
+    "total_s": 22.670750511000733,
+    "tokens_per_second": 8.508426363720753
+  },
+  "finishReason": "stop",
+  "wallSeconds": 22.686999999999898
+}

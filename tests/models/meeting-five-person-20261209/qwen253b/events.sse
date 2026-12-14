@@ -1,0 +1,1113 @@
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"role": "assistant"}, "finish_reason": null}]}
+
+: working
+
+: working
+
+: working
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "#"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "标题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "离"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "线"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "助手"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "验证"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "与"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内部"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "规划"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "##"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "摘要"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "本次"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "主要"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "讨论"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "了"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "离"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "线"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "助手"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "的"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "验证"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "计划"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内部"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "方案"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "决定"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "将"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "离"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "线"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "助手"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "作为"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内部"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "不"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "对外"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "发布"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，并"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "明确了"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "设备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "、"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "及"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "优化"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "模型"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "的具体"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "任务"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "负责人"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "##"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 主"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "要"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "讨论"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内容"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " **"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "项目"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "背景"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "与"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "进展"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "**\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 离"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "线"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "助手"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "功能"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "包括"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "手机"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "本地"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "转"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "写"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "局"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "域"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "网"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "盒子"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "生成"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "总结"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 目"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "标"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "用户"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "为"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "研发"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "小组"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "项目经理"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "主要"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "关注"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "文字"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "的"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "完整"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "保存"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 首"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "页"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "、"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "列表"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "详情"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "页"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "已"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "打通"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "用户"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "可"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修改"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "识别"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "文字"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "、"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "标"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "星"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "并"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "记"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "个人"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "笔记"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 转"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "写"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "目前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "分"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "段"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "输出"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "长"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "仍在"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "进行"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "中"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " **"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "与"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "风险"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "**\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 手"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "机"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "锁"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "屏"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "后"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "重新"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "打开"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "字"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "幕"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "列表"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "位置"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "偶尔"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "不"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "更新"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "云端"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "识别"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "作为"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "选"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "方案"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "但"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "未"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "获得"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "授权"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "上传"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "##"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 已"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "确认"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "决议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " **"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内部"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "计划"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "**\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 下"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "一"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "阶段"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "进行"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "人的"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "内部"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "不"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "对外"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "发布"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 公"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "开"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "上线"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "日期"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "待"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "稳定"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "性和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "总结"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "事实"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "核"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "对"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "结果"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "出来"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "后再"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "讨论"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "说明"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "反馈"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "入口"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "由"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "何"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "静"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "负责"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "月"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "0"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "日"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "下班"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "提交"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " **"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "与"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "**\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "设备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "由"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "宋"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "启"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "协调"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "本周"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "五"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "中午"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "十二"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "提交"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "方案"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 长"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "、"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "断"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "网"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "重"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "连"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "及"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "锁"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "屏"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "恢复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "由"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "郑"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "远"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "负责"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "月"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "日"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "下班"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "提交"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "包"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 总"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "结"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "模型"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "优化"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "由"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "郑"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "远"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "继续"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "调查"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "但"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "无"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "明确"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "完成"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "时间"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "3"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "."}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " **"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "其他"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "事项"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "**\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "采购"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "建议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "中的"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "六"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "千元"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "设备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "预算"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "未"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "批准"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "先"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "借"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "现有"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "设备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "一部分"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "  "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " -"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "云端"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "识别"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "作为"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "备"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "选"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "方案"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "，"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "但"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "未"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "获得"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "授权"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "上传"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "会议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "录音"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "##"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 待"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "办"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "事项"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "任务"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 负"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "责"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "人"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 截"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "止"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "时间"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " ---"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " ---"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " ---"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 发"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "送"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "人"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "试点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "名单"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 孟"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "然"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 明"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "天"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "下午"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "五"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 提"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "交"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "测试"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "方案"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 宋"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "启"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "本周"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "五"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "中午"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "十二"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "点"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "修复"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "锁"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "屏"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "后"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "字"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "幕"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "位置"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 郑"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "远"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "2"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "月"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "1"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "日"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "下班"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "前"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "|"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 提"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "供"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "优化"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "总结"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "模型"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "所需"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "材料"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 孟"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "然"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "未"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "明确"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " |\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "##"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 提"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "与"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "未"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "决"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "问题"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "无"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "#"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 核"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "对"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "要求"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "-"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 确"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "保"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "把"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "提议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "写"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "成了"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "决议"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "-"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 检"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "查"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "并"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "确认"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "负责人"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "日期"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "-"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " 避"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "免"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "遗漏"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "否定"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "、"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "更"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "正"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "或"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "条件"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。\n"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "-"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": " "}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "保留"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "所有"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "明确"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "的"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "限制"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "和"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "期限"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {"content": "。"}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-410f73df9d83478e8bfa1f35", "object": "chat.completion.chunk", "created": 1742885006, "model": "qwen2.5-3b-instruct", "choices": [{"index": 0, "delta": {}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 1647, "completion_tokens": 582, "total_tokens": 2229}, "metrics": {"prefill_ms": 17466.29296875, "prompt_tokens": 1647, "generate_ms": 183279.0625, "completion_tokens": 582, "memory_mb": 3331.890625, "first_token_s": 17.516557793947868, "total_s": 200.99905441293959, "tokens_per_second": 3.175485470414822}}
+
+data: [DONE]

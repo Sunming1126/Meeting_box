@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "context_native_card": 32768,
+  "context_converted_log": 4096,
+  "context_tested": 2048,
+  "temperature": 0,
+  "max_output_tokens": 600,
+  "synthetic_cases_per_model": 2,
+  "asr_resident": true,
+  "production_remains_stopped": true,
+  "models": {
+    "qwen253b": {
+      "name": "qwen2.5-3b-instruct",
+      "context_actual": 2048,
+      "speed_tokens_s": [
+        4.1502507443158025,
+        4.160339458890482
+      ],
+      "wall_seconds": [
+        61.51526457298314,
+        53.76472601498244
+      ],
+      "first_text_seconds": [
+        1.4566519819782116,
+        1.3103277750196867
+      ],
+      "output_tokens": [
+        249,
+        218
+      ],
+      "peak_runtime_report_mb": 3256.4296875,
+      "minimum_available_gib": 2.8534011840820312,
+      "swap_free_unchanged": true,
+      "complete_outputs": true,
+      "review": "Invents test owner A/Monday, B owner selection, host budget approval; not recommended from these samples."
+    },
+    "qwen317b": {
+      "name": "qwen3-1.7b",
+      "context_actual": 2048,
+      "speed_tokens_s": [
+        5.830273141618584,
+        5.865964129723353
+      ],
+      "wall_seconds": [
+        44.09361980500398,
+        34.235935607983265
+      ],
+      "first_text_seconds": [
+        0.9753414380247705,
+        0.9414412920014001
+      ],
+      "output_tokens": [
+        251,
+        195
+      ],
+      "peak_runtime_report_mb": 2077.4765625,
+      "minimum_available_gib": 4.020641326904297,
+      "swap_free_unchanged": true,
+      "complete_outputs": true,
+      "review": "Case1 mostly preserves facts with awkward budget wording; case2 turns Wednesday proposal into decision and reopens rejected cloud backup; not recommended from these samples."
+    }
+  }
+}

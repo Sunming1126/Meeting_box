@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0",
+  "snapshotId": "five-person-20261209-v1",
+  "sourceHash": "b6b262845a307ef882dbc936c90cafb79d97bc9afe74fae0f60d3734e66d0d8d",
+  "ledgerHash": "b9433e77641efb247d65391a127788eeecab636fdf899e458472dee805ca6024",
+  "summaryHash": "4d2307137dc57c24573993ea6fbf089e6b3287d35ae787bfe2a2cd4fa3b7f7f1",
+  "audits": {
+    "sourceSegmentIds": [
+      "S0001",
+      "S0002",
+      "S0003",
+      "S0004",
+      "S0005",
+      "S0006",
+      "S0007",
+      "S0008",
+      "S0009",
+      "S0010",
+      "S0011",
+      "S0012",
+      "S0019",
+      "S0020",
+      "S0021",
+      "S0022",
+      "S0023",
+      "S0024",
+      "S0025",
+      "S0026",
+      "S0013",
+      "S0017"
+    ],
+    "factIds": [
+      "F0001",
+      "F0002",
+      "F0003",
+      "F0004"
+    ],
+    "claimIds": [
+      "C0005",
+      "C0001",
+      "C0002",
+      "C0003",
+      "C0004",
+      "C0006",
+      "C0007",
+      "C0008",
+      "C0009"
+    ]
+  },
+  "issues": [
+    {
+      "issueId": "I0001",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "会议助手验证流程中未明确提及具体的验证步骤、所需数据或预期交付物。原文仅提到‘讨论会议助手下一步怎么验证’，属于对后续工作内容的模糊承诺，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "今天主要讨论会议助手下一步怎么验证"
+        }
+      ]
+    },
+    {
+      "issueId": "I0002",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "尽量半小时结束"
+        }
+      ]
+    },
+    {
+      "issueId": "I0003",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "尽量半小时结束"
+        }
+      ]
+    },
+    {
+      "issueId": "I0004",
+      "code": "missing_fact",
+      "target": "summarizer",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0009"
+      ],
+      "explanation": "摘要草稿中遗漏了关键事实：'昨天短录音测试正常，但四十分钟以上的录音还没测完'。该信息在原文 S0009 中被宋启明确陈述，且属于当前待办事项（未完成状态），不应被概括为已完成或忽略。",
+      "evidence": [
+        {
+          "segmentId": "S0009",
+          "quote": "昨天短录音测试正常，但四十分钟以上的录音还没测完。"
+        }
+      ]
+    },
+    {
+      "issueId": "I0005",
+      "code": "uncertain",
+      "target": "both",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "核验批次存在技术失败，不能认定核验完成。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "吴桐：都到齐了吧？今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。"
+        }
+      ]
+    }
+  ]
+}

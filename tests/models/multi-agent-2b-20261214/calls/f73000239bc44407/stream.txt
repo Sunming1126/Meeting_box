@@ -1,0 +1,1 @@
+{"facts":[{"localId":"f1","kind":"background","state":"confirmed","text":"昨天短录音测试正常，但四十分钟以上的录音还没测完","owner":null,"proposedBy":null,"dueRaw":null,"qualifiers":[],"evidence":[{"segmentId":"S0009","quote":"昨天短录音测试正常，但四十分钟以上的录音还没测完。"}]}],"relations":[]}

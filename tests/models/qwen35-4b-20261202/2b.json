@@ -1,0 +1,99 @@
+{
+  "synthetic": true,
+  "health": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 2048,
+    "busy": false,
+    "last_metrics": {}
+  },
+  "memory_before": {
+    "MemTotal": 8106672,
+    "MemAvailable": 4089204,
+    "SwapTotal": 8388604,
+    "SwapFree": 8388092
+  },
+  "cases": [
+    {
+      "name": "明确决议",
+      "input": "张伟：本次确定先交付安卓版本，iOS后续安排。李明：我负责语音转写，本周五提交测试结果。王芳：我负责安卓界面，下周二交付安装包。张伟：预算上限是3000元，不是5000元。所有录音与文字只在盒子本地处理，不上传云端。声纹识别暂不开发。下次会议时间尚未确定。",
+      "wall_seconds": 29.921582295995904,
+      "response": {
+        "id": "chatcmpl-e7bb29697d4c4fd187a7a416",
+        "object": "chat.completion",
+        "created": 1742296861,
+        "model": "qwen3.5-2b",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "**会议纪要**\n\n**一、已确认决议**\n1. **交付版本安排**：本次确定先交付安卓版本，iOS 版本后续另行安排。\n2. **交付时间节点**：王芳负责安卓界面，承诺下周二交付安装包。\n3. **预算调整**：项目预算上限确认为 3000 元（原为 5000 元）。\n4. **数据处理方式**：所有录音与文字处理仅在盒子本地完成，不上传云端。\n5. **功能开发状态**：声纹识别功能暂不开发。\n\n**二、待办事项**\n| 负责人 | 内容 | 期限 |\n| :--- | :--- | :--- |\n| **李明** | 提交语音转写测试结果 | 本周五 |\n\n**三、未明确信息**\n1. 下次会议的具体时间尚未确定。"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 142,
+          "completion_tokens": 190,
+          "total_tokens": 332
+        },
+        "metrics": {
+          "prefill_ms": 1465.3310546875,
+          "prompt_tokens": 142,
+          "generate_ms": 28381.58984375,
+          "completion_tokens": 190,
+          "memory_mb": 2249.015625,
+          "first_token_s": 1.4847011439997004,
+          "total_s": 29.9164609569998,
+          "tokens_per_second": 6.694480508174933
+        }
+      }
+    },
+    {
+      "name": "提议与决议区分",
+      "input": "甲：我建议下周一上线，但还没做稳定性测试。乙：下周一太早，我提议下周三。主持人：今天不决定上线日期，先完成测试。甲：云端备份要不要加？主持人：暂不采纳，继续完全离线。乙：测试负责人还没确定，预算也没有批准。主持人：今天唯一确定的事项是先做测试，负责人和截止时间下次讨论。",
+      "wall_seconds": 34.38844966200122,
+      "response": {
+        "id": "chatcmpl-5238c6f33edb4132aab3e6ad",
+        "object": "chat.completion",
+        "created": 1742296891,
+        "model": "qwen3.5-2b",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "**会议纪要**\n\n**一、已确认决议**\n1. 会议决定暂缓上线日期，推迟至下周三。\n2. 会议决定暂不采纳云端备份方案，维持完全离线模式。\n3. 会议决定今日唯一确定的事项为“完成测试”，但具体负责人及截止时间需下次讨论确定。\n\n**二、待办事项**\n1. **负责人确认**：需尽快确定测试负责人。\n2. **预算审批**：需尽快获得相关预算批准。\n3. **截止时间明确**：需在下次会议中明确测试的具体截止时间。\n\n**三、未决问题**\n1. 云端备份方案（主持人：暂不采纳）。\n2. 测试的具体负责人（待确认）。\n3. 测试的具体截止时间（待确认）。\n\n**四、未明确信息**\n*   测试的具体开始时间（会议仅确定“今天完成测试”，未定具体日期）。\n*   测试的具体结束时间（会议仅确定“下次讨论”，未定具体日期）。"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 218,
+          "total_tokens": 358
+        },
+        "metrics": {
+          "prefill_ms": 1449.6629638671875,
+          "prompt_tokens": 140,
+          "generate_ms": 32862.1875,
+          "completion_tokens": 218,
+          "memory_mb": 2249.4765625,
+          "first_token_s": 1.4634128529942245,
+          "total_s": 34.38325903299847,
+          "tokens_per_second": 6.633764109586436
+        }
+      }
+    }
+  ],
+  "memory_after": {
+    "MemTotal": 8106672,
+    "MemAvailable": 4076292,
+    "SwapTotal": 8388604,
+    "SwapFree": 8388092
+  },
+  "minimum_available_kib": 4074092,
+  "minimum_swap_free_kib": 8388092
+}

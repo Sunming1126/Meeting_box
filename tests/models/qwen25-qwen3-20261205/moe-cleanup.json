@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-05",
+  "user_requested": "Delete both PC and box Qwen1.5-MoE weight files; retain test reports",
+  "size_each_bytes": 6345615328,
+  "pc": "C:/Users/sun/Desktop/myprojects/RK3588/downloads/qwen15-moe-20261204/Qwen1.5-MoE-A2.7B-Chat-IQ3_XXS.gguf",
+  "box": "/home/sinz/qwen15-moe-test-20261204/models/Qwen1.5-MoE-A2.7B-Chat-IQ3_XXS.gguf",
+  "pc_absent": true,
+  "box_unlink_succeeded": true,
+  "box_free_after_bytes": 8407613440
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Network
+Name[zh_CN]=网络
+Comment=Manage Wi-Fi and wired network connections
+Exec=nm-applet --indicator
+Icon=nm-device-wireless
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

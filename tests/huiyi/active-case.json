@@ -1,0 +1,6 @@
+{
+  "phase": "huiyi-default",
+  "model": "deepseek15",
+  "case": "asr",
+  "session": "huiyi-repro-deepseek15-asr"
+}

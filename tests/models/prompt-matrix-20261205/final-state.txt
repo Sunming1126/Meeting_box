@@ -1,0 +1,12 @@
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   53G  2.1G   97% /
+
+               total        used        free      shared  buff/cache   available
+
+内存：          7916        1201        2776         267        4288        6715
+
+交换：          8191          96        8095
+
+rk3588-meeting Exited (0) 20 hours ago
+

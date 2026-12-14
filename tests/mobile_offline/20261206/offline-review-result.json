@@ -1,0 +1,11 @@
+{
+  "segments": 6,
+  "realPhoneAsr": true,
+  "fixtureInjection": true,
+  "rawRetained": true,
+  "editStarNoteUi": true,
+  "glossaryPreviewApplyUndoUi": true,
+  "snapshotEvidenceUi": true,
+  "sentenceReplayUi": true,
+  "boxInferenceTested": false
+}

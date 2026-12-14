@@ -1,0 +1,41 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/sun/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+{
+  "version": "1.6.0+10",
+  "file": "���ӻ���-v1.6.0-arm64.apk",
+  "bytes": 218604534,
+  "sha256": "c9eca6c089e8491da9f0a3233143d1e92839674c2b1445e16590fcfe967e61ec",
+  "abi": "arm64-v8a",
+  "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='2010' versionName='1.6.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+  "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+  "signatureV2": true,
+  "clientTests": 18,
+  "flutterAnalyze": "passed",
+  "integration": {
+    "integration": {
+      "syntheticUiFixtures": true,
+      "referencePagesCaptured": 5,
+      "actualStarsPendingAndPrivateNoteSearch": true,
+      "actualMicrophoneStartStop": true,
+      "noPromotionalCopy": true,
+      "productionBoxTouched": false
+    },
+    "collaboration": {
+      "realPythonProtocol": true,
+      "modelInference": false,
+      "invitationCreated": true,
+      "sharedPreparation": true,
+      "roomAccepted": true,
+      "hostEndMemberLeave": true,
+      "accountIsolation": true,
+      "productionBoxTouched": false
+    }
+  },
+  "physicalArmPhoneTested": false,
+  "productionBoxTouched": false,
+  "referenceImages": "docs/mobile-ui-reference-20261206",
+  "screenshotsContainSyntheticQaData": true
+}

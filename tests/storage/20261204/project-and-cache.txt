@@ -1,0 +1,62 @@
+241197056	/home/sinz/meeting-app/models
+
+115015680	/home/sinz/meeting-app/venv
+
+28672	/home/sinz/meeting-app/web
+
+118296576	/home/sinz/meeting-app/data
+
+194985984	/home/sinz/meeting-app/wheels
+
+669601792	/home/sinz/meeting-app
+
+1040384	/home/sinz/meeting-docker/portable-check-20261127
+
+8192	/home/sinz/meeting-docker/release
+
+90112	/home/sinz/meeting-docker/portable-build-20261127
+
+69103616	/home/sinz/meeting-docker/context
+
+4096	/home/sinz/meeting-docker/portable-export-20261127
+
+20480	/home/sinz/meeting-docker/download-script-check-20261127
+
+70389760	/home/sinz/meeting-docker
+
+705609728	/home/sinz/rknpu2/examples
+
+11112448	/home/sinz/rknpu2/runtime
+
+716730368	/home/sinz/rknpu2
+
+lru.json
+
+Stable-1b6a188127eeaf9194f945eb6eb89a657e93c54c
+
+Stable-8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8
+
+Stable-c2d1b13fdc4a77628e5f3bb70173351c8f2fbad1
+
+Stable-df53daabb18cd157bdb08c7f01c34df936cf12f4
+
+Stable-e4c7e7b1d6d060162f4aa7f8225271b67ce1df75
+
+36090012 1 /home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314.conda
+
+24007972 1 /home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1.conda
+
+13061113 1 /home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0.conda
+
+10361943 1 /home/sinz/miniconda3/pkgs/py-rattler-0.25.0-py314h29eaca7_0.conda
+
+6775442 1 /home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0.conda
+
+5032084 1 /home/sinz/miniconda3/pkgs/pygments-2.20.0-py314hd43f75c_0.conda
+
+3969299 1 /home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0.conda
+
+3830999 1 /home/sinz/miniconda3/pkgs/libstdcxx-15.2.0-h9538471_8.conda
+
+-rw------- 1 root root 8589934592 2026年 7月21日 /swapfile
+

@@ -1,0 +1,46 @@
+Images space usage:
+
+
+
+REPOSITORY       TAG       IMAGE ID       CREATED                  SIZE      SHARED SIZE   UNIQUE SIZE   CONTAINERS
+
+rk3588-meeting   1.0       658fda9716cb   Less than a second ago   1.03GB    1.027GB       0B            1
+
+rk3588-meeting   1.1       a4063ef1af8c   35 hours ago             1.03GB    1.027GB       0B            0
+
+
+
+Containers space usage:
+
+
+
+CONTAINER ID   IMAGE                COMMAND                   LOCAL VOLUMES   SIZE      CREATED                  STATUS        NAMES
+
+72c6031b5d11   rk3588-meeting:1.0   "python /app/supervi…"   0               28.4kB    Less than a second ago   Up 44 hours   rk3588-meeting
+
+
+
+Local Volumes space usage:
+
+
+
+VOLUME NAME   LINKS     SIZE
+
+
+
+Build cache usage: 0B
+
+
+
+CACHE ID   CACHE TYPE   SIZE      CREATED   LAST USED   USAGE     SHARED
+
+Archived and active journals take up 4.0G in the file system.
+
+总计 8.0G
+
+-rw-r--r-- 1 root root 2.8G 2026年11月19日 qwen3.5-2b_w8a8_rk3588.rkllm
+
+-rw-rw-rw- 1 root root  579 2026年12月 2日 qwen3.5-4b-provenance.json
+
+-rw-r--r-- 1 root root 5.2G  3月18日 20:03 qwen3.5-4b_w8a8_rk3588.rkllm
+

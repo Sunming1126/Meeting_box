@@ -1,0 +1,17 @@
+{
+  "status": "ready",
+  "model": "qwen3.5-2b",
+  "backend": "RKLLM NPU",
+  "context": 16384,
+  "busy": false,
+  "last_metrics": {
+    "prefill_ms": 17677.84375,
+    "prompt_tokens": 2173,
+    "generate_ms": 122759.328125,
+    "completion_tokens": 1023,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 17.735839236000174,
+    "total_s": 140.82953573100167,
+    "tokens_per_second": 8.333378942562536
+  }
+}

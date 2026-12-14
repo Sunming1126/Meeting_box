@@ -1,0 +1,54 @@
+{
+  "model": "qwen317b",
+  "variant": "fewshot",
+  "temperature": 0.1,
+  "phase": "matrix",
+  "repeat": 0,
+  "case": "提议与决议区分",
+  "transcript": "甲：我建议下周一上线，但还没做稳定性测试。乙：下周一太早，我提议下周三。主持人：今天不决定上线日期，先完成测试。甲：云端备份要不要加？主持人：暂不采纳，继续完全离线。乙：测试负责人还没确定，预算也没有批准。主持人：今天唯一确定的事项是先做测试，负责人和截止时间下次讨论。",
+  "context": 4096,
+  "budget": 600,
+  "reasoning": false,
+  "memory_before": {
+    "MemTotal": 8106672,
+    "MemAvailable": 4041408,
+    "SwapTotal": 8388604,
+    "SwapFree": 8351484
+  },
+  "raw_text": "{\"摘要\":\"上线日期未定，测试需完成，备份暂不采纳，负责人及预算待定。\",\"已确认决议\":[],\"待办\":[{\"任务\":\"完成测试\",\"负责人\":\"未明确\",\"期限\":\"未明确\",\"依据\":\"今天唯一确定的事项是先做测试\"}],\"未决问题\":[\"上线日期\",\"云端备份\",\"测试负责人\",\"预算\"]}\"",
+  "final_text": "{\"摘要\":\"上线日期未定，测试需完成，备份暂不采纳，负责人及预算待定。\",\"已确认决议\":[],\"待办\":[{\"任务\":\"完成测试\",\"负责人\":\"未明确\",\"期限\":\"未明确\",\"依据\":\"今天唯一确定的事项是先做测试\"}],\"未决问题\":[\"上线日期\",\"云端备份\",\"测试负责人\",\"预算\"]}\"",
+  "first_final_s": 5.805087474989705,
+  "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 76,
+    "total_tokens": 985
+  },
+  "metrics": {
+    "prefill_ms": 5755.0068359375,
+    "prompt_tokens": 909,
+    "generate_ms": 13399.7802734375,
+    "completion_tokens": 76,
+    "memory_mb": 2301.953125,
+    "first_token_s": 5.800474910996854,
+    "total_s": 19.22476930898847,
+    "tokens_per_second": 5.6717347933425035
+  },
+  "finish_reason": "stop",
+  "near_limit": false,
+  "within_context_budget": true,
+  "automatic_checks": {
+    "json_valid": false,
+    "schema_valid": false,
+    "quote_errors": [],
+    "parse_error": "Extra data: line 1 column 152 (char 151)"
+  },
+  "wall_seconds": 19.230686164984945,
+  "memory_after": {
+    "MemTotal": 8106672,
+    "MemAvailable": 4042232,
+    "SwapTotal": 8388604,
+    "SwapFree": 8351484
+  },
+  "minimum_available_kib": 4040948,
+  "minimum_swap_free_kib": 8351484
+}

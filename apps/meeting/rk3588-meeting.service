@@ -1,0 +1,21 @@
+[Unit]
+Description=RK3588 local meeting transcription and minutes
+After=network.target
+
+[Service]
+Type=simple
+User=sinz
+Group=sinz
+WorkingDirectory=/home/sinz/meeting-app
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/sinz/meeting-app/venv/bin/python /home/sinz/meeting-app/server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/home/sinz/meeting-app/data
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

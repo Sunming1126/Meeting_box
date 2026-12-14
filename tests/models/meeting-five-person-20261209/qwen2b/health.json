@@ -1,0 +1,8 @@
+{
+  "status": "ready",
+  "model": "qwen3.5-2b",
+  "backend": "RKLLM NPU",
+  "context": 4096,
+  "busy": false,
+  "last_metrics": {}
+}

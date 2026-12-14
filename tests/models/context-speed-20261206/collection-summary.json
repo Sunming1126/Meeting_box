@@ -1,0 +1,188 @@
+{
+  "complete": true,
+  "trialCount": 24,
+  "medians": [
+    {
+      "context": 4096,
+      "bucket": 1024,
+      "inputTokens": 1007,
+      "trials": 3,
+      "outputTokens": [
+        55
+      ],
+      "totalRange": [
+        16.601419011014514,
+        16.612286504008807
+      ],
+      "totalSeconds": 16.609385927033145,
+      "prefillSeconds": 8.06081591796875,
+      "firstTokenSeconds": 8.087596578989178,
+      "generationSeconds": 8.4965048828125,
+      "generationTokensPerSecond": 6.4732499726162676,
+      "maxObservedRssMiB": 2305.20703125
+    },
+    {
+      "context": 16384,
+      "bucket": 1024,
+      "inputTokens": 1007,
+      "trials": 3,
+      "outputTokens": [
+        55
+      ],
+      "totalRange": [
+        16.71102195099229,
+        16.778664789977483
+      ],
+      "totalSeconds": 16.75881486997241,
+      "prefillSeconds": 8.07509814453125,
+      "firstTokenSeconds": 8.10557976498967,
+      "generationSeconds": 8.5943564453125,
+      "generationTokensPerSecond": 6.399548395505271,
+      "maxObservedRssMiB": 2437.41015625
+    },
+    {
+      "context": 4096,
+      "bucket": 2048,
+      "inputTokens": 2047,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        25.02542350598378,
+        25.1496191979968
+      ],
+      "totalSeconds": 25.130236388999037,
+      "prefillSeconds": 17.05406640625,
+      "firstTokenSeconds": 17.081689336977433,
+      "generationSeconds": 8.03498388671875,
+      "generationTokensPerSecond": 6.222787836904863,
+      "maxObservedRssMiB": 2303.32421875
+    },
+    {
+      "context": 16384,
+      "bucket": 2048,
+      "inputTokens": 2047,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        25.03756154299481,
+        25.10692791204201
+      ],
+      "totalSeconds": 25.09899566002423,
+      "prefillSeconds": 16.942240234375,
+      "firstTokenSeconds": 16.9799958980293,
+      "generationSeconds": 8.0692080078125,
+      "generationTokensPerSecond": 6.196394980968475,
+      "maxObservedRssMiB": 2436.69921875
+    },
+    {
+      "context": 4096,
+      "bucket": 3072,
+      "inputTokens": 3067,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        35.047374807007145,
+        35.67975445004413
+      ],
+      "totalSeconds": 35.30936863902025,
+      "prefillSeconds": 26.869814453125,
+      "firstTokenSeconds": 26.90735053695971,
+      "generationSeconds": 8.380703125,
+      "generationTokensPerSecond": 5.9660865268986605,
+      "maxObservedRssMiB": 2303.63671875
+    },
+    {
+      "context": 16384,
+      "bucket": 3072,
+      "inputTokens": 3067,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        35.316200758039486,
+        35.43159960099729
+      ],
+      "totalSeconds": 35.33629266999196,
+      "prefillSeconds": 26.830779296875,
+      "firstTokenSeconds": 26.882857721007895,
+      "generationSeconds": 8.409125,
+      "generationTokensPerSecond": 5.945921840857402,
+      "maxObservedRssMiB": 2436.9375
+    },
+    {
+      "context": 4096,
+      "bucket": 3968,
+      "inputTokens": 3967,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        44.76232426799834,
+        45.22478756896453
+      ],
+      "totalSeconds": 45.090384322043974,
+      "prefillSeconds": 36.33851171875,
+      "firstTokenSeconds": 36.40175778401317,
+      "generationSeconds": 8.5131513671875,
+      "generationTokensPerSecond": 5.87326570894963,
+      "maxObservedRssMiB": 2290.91796875
+    },
+    {
+      "context": 16384,
+      "bucket": 3968,
+      "inputTokens": 3967,
+      "trials": 3,
+      "outputTokens": [
+        50
+      ],
+      "totalRange": [
+        44.97372072696453,
+        45.13480655499734
+      ],
+      "totalSeconds": 45.09055581595749,
+      "prefillSeconds": 36.25390234375,
+      "firstTokenSeconds": 36.31587126699742,
+      "generationSeconds": 8.6697236328125,
+      "generationTokensPerSecond": 5.767196524092633,
+      "maxObservedRssMiB": 2437.16015625
+    }
+  ],
+  "comparisons": [
+    {
+      "inputTokens": 1007,
+      "bucket": 1024,
+      "totalChangePercent": 0.8996656685305693,
+      "prefillChangePercent": 0.17718090461118496,
+      "decodeSpeedChangePercent": -1.1385560178082899
+    },
+    {
+      "inputTokens": 2047,
+      "bucket": 2048,
+      "totalChangePercent": -0.12431530086395304,
+      "prefillChangePercent": -0.6557155883597288,
+      "decodeSpeedChangePercent": -0.4241323443467282
+    },
+    {
+      "inputTokens": 3067,
+      "bucket": 3072,
+      "totalChangePercent": 0.0762518051426131,
+      "prefillChangePercent": -0.14527512394287845,
+      "decodeSpeedChangePercent": -0.33798849464123926
+    },
+    {
+      "inputTokens": 3967,
+      "bucket": 3968,
+      "totalChangePercent": 0.0003803336700025639,
+      "prefillChangePercent": -0.23283665455220426,
+      "decodeSpeedChangePercent": -1.80596605216361
+    }
+  ]
+}

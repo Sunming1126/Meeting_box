@@ -1,0 +1,48 @@
+8589934592 /swapfile
+
+5578247044 /home/sinz/rkllm-qwen35/models/qwen3.5-4b_w8a8_rk3588.rkllm
+
+2979493564 /home/sinz/rkllm-qwen35/models/qwen3.5-2b_w8a8_rk3588.rkllm
+
+2011087681 /var/log/syslog
+
+484195760 /home/sinz/.trae-cn-server/manager-logs/1785983032563_723693/Modular/ai-agent_0_1785983064351_stdout.log
+
+482776014 /usr/local/bigdata/hue/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack
+
+482776014 /home/sinz/hue-work/.git/objects/pack/pack-004cf32dbfc1b3c242e6be186c21731530c70ce7.pack
+
+474071654 /home/sinz/.trae-cn-server/manager-logs/1785829962470_753851/Modular/ai-agent_0_1785829985359_stdout.log
+
+369652987 /home/sinz/.trae-cn-server/manager-logs/1785890577268_753499/Modular/ai-agent_0_1785890593356_stdout.log
+
+359196911 /home/sinz/hadoop-3.2.1.tar.gz
+
+343046344 /home/sinz/.trae-cn-server/manager-logs/1785662657882_668856/Modular/ai-agent_0_1785662675347_stdout.log
+
+m00_b_LT6911UXE 7-002b: byte_clk:0, mipi_clk:0, mipi_data_rate:0
+
+m00_b_LT6911UXE 7-002b: hfp:18950, hs:0, hbp:-18950, vfp:0, vs:38, vbp:-38, inerlaced:0
+
+m01_f_LT6911UXE 5-002b: lt6911uxe_rcv_supported_res do not support res wxh: 0x0
+
+m01_f_LT6911UXE 5-002b: lt6911uxe_get_detected_timings: rcv err res, return no signal!
+
+m01_f_LT6911UXE 5-002b: act:0x0, total:0x0, pixclk:0, fps:0, bus fmt:RGB_6Bit
+
+m01_f_LT6911UXE 5-002b: byte_clk:0, mipi_clk:0, mipi_data_rate:0
+
+m01_f_LT6911UXE 5-002b: hfp:18950, hs:0, hbp:-18950, vfp:0, vs:38, vbp:-38, inerlaced:0
+
+m00_b_LT6911UXE 7-002b: lt6911uxe_rcv_supported_res do not support res wxh: 0x0
+
+m00_b_LT6911UXE 7-002b: lt6911uxe_get_detected_timings: rcv err res, return no signal!
+
+m00_b_LT6911UXE 7-002b: act:0x0, total:0x0, pixclk:0, fps:0, bus fmt:RGB_6Bit
+
+m00_b_LT6911UXE 7-002b: byte_clk:0, mipi_clk:0, mipi_data_rate:0
+
+m00_b_LT6911UXE 7-002b: hfp:18950, hs:0, hbp:-18950, vfp:0, vs:38, vbp:-38, inerlaced:0
+
+-rw-r----- 1 syslog adm 1.9G  3月20日 16:06 /var/log/syslog
+

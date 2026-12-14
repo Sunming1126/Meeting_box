@@ -1,0 +1,33 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.014.237 I srv  llama_server: initializing ...
+0.00.014.301 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.023.113 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.029.023 I srv    load_model: loading model '/home/sinz/qwen15-moe-test-20261204/models/Qwen1.5-MoE-A2.7B-Chat-IQ3_XXS.gguf'
+0.00.956.835 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.12.756.223 I cmn          init: llama threadpool init, n_threads = 4
+0.14.951.226 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.14.991.120 I srv  server_run_i: model loaded
+0.14.992.250 I srv  server_on_li: listening on http://127.0.0.1:8180
+0.15.117.688 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.117.795 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.33.291.372 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =     64, progress = 0.44, t =  18.17 s / 3.52 tokens per second
+0.41.635.016 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    128, progress = 0.88, t =  26.52 s / 4.83 tokens per second
+0.57.536.995 I slot print_timing: id  0 | task 0 | prompt eval time =   28826.62 ms /   145 tokens (  198.80 ms per token,     5.03 tokens per second)
+0.57.537.000 I slot print_timing: id  0 | task 0 |        eval time =   13592.52 ms /    90 tokens (  152.72 ms per token,     6.55 tokens per second)
+0.57.537.001 I slot print_timing: id  0 | task 0 |       total time =   42419.13 ms /   235 tokens
+0.57.537.008 I slot print_timing: id  0 | task 0 |    graphs reused =         91
+0.57.537.009 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.57.537.059 I slot      release: id  0 | task 0 | stop processing: n_tokens = 234, truncated = 0
+0.57.547.261 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.359 (> 0.100 thold), f_keep = 0.218
+0.57.562.319 I slot launch_slot_: id  0 | task 93 | processing task, is_child = 0
+1.05.236.158 I slot print_timing: id  0 | task 93 | prompt processing, n_tokens =     64, progress = 0.45, t =   7.67 s / 8.34 tokens per second
+1.12.949.345 I slot print_timing: id  0 | task 93 | prompt processing, n_tokens =    128, progress = 0.90, t =  15.39 s / 8.32 tokens per second
+1.28.329.705 I slot print_timing: id  0 | task 93 | prompt eval time =   17160.44 ms /   142 tokens (  120.85 ms per token,     8.27 tokens per second)
+1.28.329.710 I slot print_timing: id  0 | task 93 |        eval time =   13606.90 ms /    93 tokens (  147.90 ms per token,     6.76 tokens per second)
+1.28.329.712 I slot print_timing: id  0 | task 93 |       total time =   30767.34 ms /   235 tokens
+1.28.329.713 I slot print_timing: id  0 | task 93 |    graphs reused =        185
+1.28.329.714 I slot print_timing: id  0 | task 93 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.28.329.751 I slot      release: id  0 | task 93 | stop processing: n_tokens = 234, truncated = 0
+1.28.341.190 I srv    operator(): operator(): cleaning up before exit...

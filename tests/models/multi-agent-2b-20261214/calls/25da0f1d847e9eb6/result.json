@@ -1,0 +1,22 @@
+{
+  "stage": "verify/05-source_coverage/format-0",
+  "key": "25da0f1d847e9eb6d8055ecd9c36f2f231d5ce055bf4c3bcd69fd28e76f8d09f",
+  "text": "{\n\"audits\": {\n  \"sourceSegmentIds\": [\n    \"S0025\",\n    \"S0026\"\n  ],\n  \"factIds\": [],\n  \"claimIds\": []\n},\n\"issues\": []\n}",
+  "usage": {
+    "prompt_tokens": 704,
+    "completion_tokens": 59,
+    "total_tokens": 763
+  },
+  "metrics": {
+    "prefill_ms": 5525.5830078125,
+    "prompt_tokens": 704,
+    "generate_ms": 6881.97021484375,
+    "completion_tokens": 59,
+    "memory_mb": 2483.6953125,
+    "first_token_s": 5.546333729000253,
+    "total_s": 12.446884556999066,
+    "tokens_per_second": 8.573126322567141
+  },
+  "finishReason": "stop",
+  "wallSeconds": 12.45299999999952
+}

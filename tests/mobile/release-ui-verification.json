@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "signed_release_installed_and_cold_started": true,
+  "device": "emulator-5556",
+  "release_auto_connection": true,
+  "release_history_ui": true,
+  "relaunch_auto_connection": true,
+  "fresh_install_zero_configuration": true,
+  "start_button_enabled_without_manual_setup": true,
+  "app_authentication_required": false,
+  "transport": "emulator to physical RK3588 via host USB port forward"
+}

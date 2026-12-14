@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "snapshotId": "example-snapshot-1",
+  "sourceHash": "e086050a1a88bc00f69f82cc126b19173146b2a50805bdf7f22b43cbc9d05567",
+  "ledgerHash": "bbafd958602cae0df7697316a093be3c513d3ac9b66b569b2aaa75b501b82021",
+  "summaryHash": "bfec4ab5794960a2c4dac7f073104246074330a7801ecda273f5f3cbcbb1ca60",
+  "audits": {
+    "sourceSegmentIds": [
+      "S0001",
+      "S0002"
+    ],
+    "factIds": [
+      "F0001",
+      "F0002"
+    ],
+    "claimIds": [
+      "C0001",
+      "C0002"
+    ]
+  },
+  "issues": []
+}

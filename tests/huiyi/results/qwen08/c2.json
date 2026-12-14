@@ -1,0 +1,321 @@
+{
+  "model": "qwen08",
+  "case": "c2",
+  "session_id": "huiyi-repro-qwen08-c2",
+  "context": 4096,
+  "client_status": "displayed",
+  "ui_seconds": 58.51600000006147,
+  "session": {
+    "id": "huiyi-repro-qwen08-c2",
+    "title": "qwen08 · 提议与决议区分",
+    "startedAt": "2026-12-02T06:00:00Z",
+    "endedAt": "2026-12-02T06:00:57Z",
+    "lines": [
+      {
+        "id": "L1",
+        "t": 0,
+        "speaker": "them",
+        "src": "我建议下周一上线，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 3.5
+      },
+      {
+        "id": "L2",
+        "t": 4,
+        "speaker": "them",
+        "src": "但还没做稳定性测试。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 7.5
+      },
+      {
+        "id": "L3",
+        "t": 8,
+        "speaker": "them",
+        "src": "下周一太早，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 11.5
+      },
+      {
+        "id": "L4",
+        "t": 12,
+        "speaker": "them",
+        "src": "我提议下周三。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 15.5
+      },
+      {
+        "id": "L5",
+        "t": 16,
+        "speaker": "them",
+        "src": "今天不决定上线日期，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 19.5
+      },
+      {
+        "id": "L6",
+        "t": 20,
+        "speaker": "them",
+        "src": "先完成测试。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 23.5
+      },
+      {
+        "id": "L7",
+        "t": 24,
+        "speaker": "them",
+        "src": "云端备份要不要加？",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 1,
+        "end": 27.5
+      },
+      {
+        "id": "L8",
+        "t": 28,
+        "speaker": "them",
+        "src": "暂不采纳，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 31.5
+      },
+      {
+        "id": "L9",
+        "t": 32,
+        "speaker": "them",
+        "src": "继续完全离线。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 35.5
+      },
+      {
+        "id": "L10",
+        "t": 36,
+        "speaker": "them",
+        "src": "测试负责人还没确定，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 39.5
+      },
+      {
+        "id": "L11",
+        "t": 40,
+        "speaker": "them",
+        "src": "预算也没有批准。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 2,
+        "end": 43.5
+      },
+      {
+        "id": "L12",
+        "t": 44,
+        "speaker": "them",
+        "src": "今天唯一确定的事项是先做测试，",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 47.5
+      },
+      {
+        "id": "L13",
+        "t": 48,
+        "speaker": "them",
+        "src": "负责人和截止时间下次讨论。",
+        "srcLang": "zh-CN",
+        "dstLang": "zh-CN",
+        "voice": 3,
+        "end": 51.5
+      }
+    ],
+    "hasAudio": false,
+    "notes": {
+      "title": "2026年12月2日（周三）14:00 线上会议",
+      "summary": "主持人决定先完成测试，下周一上线日期未定，预算未批准。",
+      "topics": [
+        {
+          "start": 0,
+          "title": "测试与上线时间",
+          "summary": "主持人提议下周三上线，但下周一太早，需先做测试。",
+          "points": [
+            "下周三上线",
+            "先完成测试"
+          ],
+          "pointTimes": [
+            12,
+            20
+          ]
+        },
+        {
+          "start": 1,
+          "title": "预算与负责人",
+          "summary": "预算未批准，测试负责人尚未确定。",
+          "points": [
+            "预算未批准",
+            "测试负责人未确定"
+          ],
+          "pointTimes": [
+            40,
+            36
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "先完成测试，下周三上线。",
+          "support": 1,
+          "t": 20
+        }
+      ],
+      "todos": [
+        {
+          "text": "确定测试负责人",
+          "owner": "乙",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 36
+        },
+        {
+          "text": "批准测试预算",
+          "owner": "乙",
+          "due": "2026年12月2日（周三）",
+          "support": 1,
+          "t": 40
+        }
+      ],
+      "terms": [
+        {
+          "name": "测试负责人",
+          "note": "未识别",
+          "heard": [
+            "乙"
+          ]
+        },
+        {
+          "name": "预算",
+          "note": "未批准",
+          "heard": [
+            "L11"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "key": "conclusions",
+          "title": "决策与结论",
+          "style": "check",
+          "items": [
+            {
+              "text": "先完成测试，下周三上线。",
+              "support": 1,
+              "t": 20
+            }
+          ]
+        },
+        {
+          "key": "todos",
+          "title": "待办事项",
+          "style": "todo",
+          "items": [
+            {
+              "text": "确定测试负责人",
+              "owner": "乙",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 36
+            },
+            {
+              "text": "批准测试预算",
+              "owner": "乙",
+              "due": "2026年12月2日（周三）",
+              "support": 1,
+              "t": 40
+            }
+          ]
+        }
+      ],
+      "templateId": "general",
+      "covered": 13,
+      "updatedAt": "2026-12-05T12:15:07Z",
+      "final": true
+    },
+    "renamed": true,
+    "templateId": "general",
+    "voiceNames": {
+      "1": "甲",
+      "2": "乙",
+      "3": "主持人"
+    }
+  },
+  "ui_text": [
+    "qwen08 · 提议与决议区分",
+    "✎",
+    "2026年12月2日 14:00 · 时长 1 分钟 · 13 句",
+    "AI 追问",
+    "导出 ▾",
+    "发言人 · 3 人",
+    "  甲、乙、主持人",
+    "›",
+    "仅姓名 ▾",
+    "模板",
+    "通用会议（默认）",
+    "▾",
+    "重新整理纪要",
+    "纪要",
+    "逐字稿",
+    "我的笔记",
+    "添加",
+    "记下你的重点或待确认问题，AI 整理纪要时会优先纳入。",
+    "会议截图",
+    "＋ 添加",
+    "截取会议画面（PPT / 流程图），可选 AI 识图融合进纪要",
+    "概要",
+    "主持人决定先完成测试，下周一上线日期未定，预算未批准。",
+    "2 个议题",
+    "1 项结论",
+    "2 项待办",
+    "2 项有截止日期",
+    "议题",
+    "2",
+    "14:00",
+    "测试与上线时间",
+    "主持人提议下周三上线，但下周一太早，需先做测试。",
+    "下周三上线",
+    "14:00",
+    "先完成测试",
+    "14:00",
+    "14:00",
+    "预算与负责人",
+    "预算未批准，测试负责人尚未确定。",
+    "预算未批准",
+    "14:00",
+    "测试负责人未确定",
+    "14:00",
+    "决策与结论",
+    "1",
+    "✓",
+    "先完成测试，下周三上线。",
+    "14:00"
+  ],
+  "client_log": "20:15:07.135 ai: ollama Notes ok 52391 ms\n20:15:07.176 notes: final update 13 new lines → 2 topics in 52 s\n",
+  "request_files": [
+    "1796472907396973200-004.json"
+  ],
+  "app": "HuiYi original v0.6.4 source build",
+  "template": "general",
+  "temperature": 0.2
+}

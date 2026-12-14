@@ -1,0 +1,25 @@
+{"stage": "extract", "unit": "B1", "limit": 1024, "wallSeconds": 25.4}
+{"stage": "extract", "unit": "B1", "limit": 1024, "wallSeconds": 21.25}
+{"stage": "verify-chunk", "unit": "B1", "limit": 1024, "wallSeconds": 73.79}
+{"stage": "extract", "unit": "B2", "limit": 1024, "wallSeconds": 28.52}
+{"stage": "extract", "unit": "B2", "limit": 1024, "wallSeconds": 28.66}
+{"stage": "extract", "unit": "B3", "limit": 1024, "wallSeconds": 22.65}
+{"stage": "verify-chunk", "unit": "B3", "limit": 1024, "errorType": "ModelOutputError", "wallSeconds": 52.49}
+{"stage": "extract", "unit": "B3", "limit": 1024, "wallSeconds": 30.12}
+{"stage": "verify-chunk", "unit": "B3", "limit": 1024, "wallSeconds": 67.03}
+{"stage": "extract", "unit": "B4", "limit": 1024, "wallSeconds": 21.1}
+{"stage": "verify-chunk", "unit": "B4", "limit": 1024, "wallSeconds": 49.03}
+{"stage": "extract", "unit": "B4", "limit": 1024, "wallSeconds": 23.5}
+{"stage": "verify-chunk", "unit": "B4", "limit": 1024, "wallSeconds": 56.38}
+{"stage": "extract", "unit": "B5", "limit": 1024, "wallSeconds": 29.82}
+{"stage": "verify-chunk", "unit": "B5", "limit": 1024, "errorType": "ModelOutputError", "wallSeconds": 56.96}
+{"stage": "extract", "unit": "B5", "limit": 1024, "wallSeconds": 31.24}
+{"stage": "verify-chunk", "unit": "B5", "limit": 1024, "errorType": "ModelOutputError", "wallSeconds": 54.33}
+{"stage": "extract", "unit": "B6", "limit": 1024, "wallSeconds": 49.64}
+{"stage": "verify-chunk", "unit": "B6", "limit": 1024, "wallSeconds": 17.35}
+{"stage": "extract", "unit": "B7", "limit": 1024, "wallSeconds": 7.42}
+{"stage": "verify-chunk", "unit": "B7", "limit": 1024, "wallSeconds": 46.56}
+{"stage": "extract", "unit": "B7", "limit": 1024, "wallSeconds": 26.83}
+{"stage": "verify-chunk", "unit": "B7", "limit": 1024, "wallSeconds": 19.46}
+{"stage": "draft", "unit": "B6F1", "limit": 1024, "errorType": "ModelOutputError", "wallSeconds": 79.35}
+{"stage": "draft", "unit": "B6F1", "limit": 1024, "wallSeconds": 74.73}

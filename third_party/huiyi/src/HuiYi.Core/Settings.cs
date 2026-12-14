@@ -1,0 +1,137 @@
+using System.Text.Json;
+
+namespace HuiYi;
+
+public enum DisplayMode { Notes, Subtitles }
+public enum SpeakKey { RightCtrl, RightAlt }
+/// How named speakers appear in transcripts, notes and exports.
+public enum SpeakerDisplayMode { Name, NameWithNumber, NumberOnly }
+
+/// Every setting, saved as %APPDATA%\HuiYi\settings.json. Never holds an API key.
+public sealed class AppSettings
+{
+    /// The AI services set up (notes, sentence translation, speaker names), and the one in use.
+    public List<AiProvider> Providers { get; set; } = [];
+    public string? ActiveProviderId { get; set; }
+
+    public AiProvider? ActiveProvider() =>
+        Providers.FirstOrDefault(p => p.Id == ActiveProviderId) ?? Providers.FirstOrDefault();
+
+    /// "auto" follows the system languages; otherwise a target code ("zh-CN", "en"…).
+    public string Target { get; set; } = "auto";
+    public DisplayMode Display { get; set; } = DisplayMode.Notes;
+    /// Interface only; subtitle and notes languages keep their own settings.
+    public string UiLanguage { get; set; } = "auto";
+    /// Listen to the microphone too, beside what the PC plays: my own words, or a room round one
+    /// mic. On by default, as a meeting app records both ends.
+    public bool ListenMic { get; set; } = true;
+    /// The microphone listened to (an endpoint id); null: my real one, never the virtual cable.
+    public string? ListenMicId { get; set; }
+    /// Keep the live panel and subtitles out of screenshots, recordings and screen shares (with a
+    /// badge). Off by default: people screenshot the panel. (Replaces NotesCapturable, whose saved
+    /// "false" would otherwise keep hiding it.)
+    public bool HideFromCaptures { get; set; }
+    /// Translate the subtitles. Off by default: many meetings only need the words and the notes,
+    /// and with it off nothing is sent to a translator.
+    public bool TranslationOn { get; set; }
+    /// The free translator for the line being said (and whole lines without an AI service):
+    /// "auto" or an engine id from MachineTranslators.
+    public string MachineTranslator { get; set; } = MachineTranslators.Auto;
+    /// Tell the other side's voices apart (发言人 1、发言人 2…). On by default.
+    public bool SpeakerVoices { get; set; } = true;
+    /// After a meeting, check who said what again over its whole recording (kept until then). On by default.
+    public bool RedoSpeakers { get; set; } = true;
+    /// Default way named speakers appear across transcripts, notes and exports.
+    public SpeakerDisplayMode SpeakerDisplay { get; set; } = SpeakerDisplayMode.Name;
+    /// Custom trigger keywords that prompt earlier AI speaker-name extraction; null uses SpeakerNameGuess.DefaultKeywords.
+    public List<string>? SpeakerNameKeywords { get; set; }
+    /// Notes updated every ~45 s while the meeting runs; off, written once when it ends (issue #3: tokens).
+    public bool LiveNotes { get; set; } = true;
+    /// Correct recognized text against the glossary (its misheard spellings and sound-alikes). On by default.
+    public bool GlossaryOn { get; set; } = true;
+    /// When a line has words that sound close to a glossary term, ask the AI whether they were
+    /// misheard. Off by default: it uses the user's AI quota.
+    public bool GlossaryAiCheck { get; set; }
+    public double SubtitleFontSize { get; set; } = 26;
+    /// Whole-window opacity (0.35–1.0) for the Windows live panel & floating subtitles and Android floating subtitle bar.
+    public double OverlayOpacity { get; set; } = 1.0;
+    public static double ClampOpacity(double value) =>
+        Math.Clamp(double.IsNaN(value) || double.IsInfinity(value) ? 1.0 : value, 0.35, 1.0);
+    /// The notes template new meetings use (built-in id or one of the user's).
+    public string DefaultTemplateId { get; set; } = NoteTemplates.DefaultId;
+    /// "auto": the notes follow the subtitles' target language.
+    public string NotesLanguage { get; set; } = "auto";
+
+    public bool SpeakEnabled { get; set; }
+    public SpeakKey SpeakKey { get; set; } = SpeakKey.RightCtrl;
+    /// What I speak into the room: "auto" is the language the other side last spoke.
+    public string SpeakTarget { get; set; } = "auto";
+    /// The Windows voice for speak-back, per language code; empty picks the first that fits.
+    public Dictionary<string, string> Voices { get; set; } = new();
+    /// Also play what is spoken into the room on my own speakers.
+    public bool SpeakMonitor { get; set; }
+    /// While interpreting is on, make "CABLE Output" the system's default microphone, so meeting apps on
+    /// "default" hear the interpreted voice with no setup; switched back when it goes off or the app quits.
+    public bool SpeakRouteMic { get; set; } = true;
+    /// The microphone I speak into (an endpoint id); null: the system default from before the switch.
+    public string? SpeakMicId { get; set; }
+    /// The default microphone the switch replaced, kept on disk so a crash still gets it back next start.
+    public string? SpeakSavedMicId { get; set; }
+
+    public bool FollowMeetingApps { get; set; } = true;
+    public MeetingEndWatch.Silence SilenceEnd { get; set; } = MeetingEndWatch.Silence.Prompt;
+    public int SilenceMinutes { get; set; } = 10;
+
+    public bool LaunchAtLogin { get; set; }
+    /// Prefer China mirror (hf-mirror) when downloading on-device speech models; falls back to official hosts on failure.
+    public bool ChinaMirror { get; set; } = true;
+    /// On-device speech recognition model id ("sensevoice", "whisper-base", "whisper-small").
+    public string AsrModel { get; set; } = "sensevoice";
+    /// Spoken language hint for multilingual Whisper models ("auto" or ISO code like "ru", "de", "fr").
+    public string AsrLanguage { get; set; } = "auto";
+    /// A click on the tray icon starts recording at once. Off by default: the click opens the live
+    /// panel, and recording starts with its 开始会议 button, so nothing is recorded by accident.
+    public bool TrayClickStarts { get; set; }
+    /// Automatically run AI vision description on captured meeting screenshots when an AI service is configured.
+    public bool SnapshotVisionOn { get; set; } = true;
+    /// Optional local compressed audio retention for click-to-replay transcript verification (off by default, never synced).
+    public bool KeepAudio { get; set; }
+    /// Automatic retention window in days for locally kept meeting audio (0 = keep until deleted).
+    public int AudioRetentionDays { get; set; } = 30;
+    /// Notify when a meeting app activates the microphone while HuiYi is idle (never auto-records without user click).
+    public bool MeetingDetectPrompt { get; set; } = true;
+    /// Android floating bilingual subtitle overlay toggle (requires SYSTEM_ALERT_WINDOW on demand).
+    public bool AndroidFloatingSubtitles { get; set; }
+    public bool OnboardingDone { get; set; }
+    /// Optional WebDAV cloud sync configuration (passwords and E2EE passphrases live only in AIKey).
+    public Sync.SyncSettings Sync { get; set; } = new();
+
+    private static string File => Path.Combine(Paths.Roaming, "settings.json");
+
+    public static AppSettings Load()
+    {
+        try
+        {
+            if (System.IO.File.Exists(File))
+                return JsonSerializer.Deserialize<AppSettings>(System.IO.File.ReadAllText(File), Json.Options) ?? new();
+        }
+        catch (Exception e)
+        {
+            Log.Debug($"settings: unreadable ({e.GetType().Name}), using defaults");
+        }
+        return new();
+    }
+
+    public void Save()
+    {
+        try
+        {
+            Directory.CreateDirectory(Paths.Roaming);
+            System.IO.File.WriteAllText(File, JsonSerializer.Serialize(this, Json.Options));
+        }
+        catch (Exception e)
+        {
+            Log.Debug($"settings: save failed ({e.GetType().Name})");
+        }
+    }
+}

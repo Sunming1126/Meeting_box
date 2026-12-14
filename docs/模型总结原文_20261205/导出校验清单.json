@@ -1,0 +1,234 @@
+[
+  {
+    "model": "qwen08",
+    "name": "Qwen3.5-0.8B",
+    "file": "qwen08.md",
+    "count": 8,
+    "answers": [
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "3ebdfe767ab7108eaa87e9cc97c44da9b35dfa777c773b3e52529fcf11289368"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "60445606ae7a1c01a66e1c6516b2f0d933a5949efe17fad31dccec4fae841679"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-fewshot-t0.2-r0-c0.json",
+        "final_text_sha256": "d0fed4e20d7445c002ec1e24d6698ff705b76a66cd0b51800b1b5128a144673b"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-fewshot-t0.2-r0-c1.json",
+        "final_text_sha256": "caa9c0bcf1ab79812d868d6dda853a835f6e605b0675e491ec1d329ebe2fff79"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-strict-t0.1-r0-c0.json",
+        "final_text_sha256": "5aa756410b61ed17984eef3a37137d9af55e8efaf0628e762fb719a5a5c77541"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-strict-t0.1-r0-c1.json",
+        "final_text_sha256": "656c3bed44c953e8f44c14021e509f97ce2f44c4306ebb35dd25069f961286d2"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-strict-t0.2-r0-c0.json",
+        "final_text_sha256": "caa219e23a856b6fab881e3ee683a734b59f3def8c8d1edd0d3b5745fb05074e"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen08/matrix-strict-t0.2-r0-c1.json",
+        "final_text_sha256": "4900725cae1dee1e91874c55568fef5eaaa4a99246db1abfdc7adf86223b5314"
+      }
+    ]
+  },
+  {
+    "model": "qwen2b",
+    "name": "Qwen3.5-2B",
+    "file": "qwen2b.md",
+    "count": 12,
+    "answers": [
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "a5ffaa7aef61609eb721bf752eb82bd5f0c7af0c5d18d030adc6f0f687c41ccc"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "7cce1eb77e6ce02b0f938de4b51bfd4f771093e0ea4bcd8e25be904dd303a093"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-fewshot-t0.2-r0-c0.json",
+        "final_text_sha256": "2ab971cd647c72fde177d23d66adf87fa5b69abc8c8b9a66d6cbb1d64fceba2d"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-fewshot-t0.2-r0-c1.json",
+        "final_text_sha256": "8209aaf5e266a41bfda9bf93240aa51918e5bd4ff905398056e572f9b1de75d9"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-strict-t0.1-r0-c0.json",
+        "final_text_sha256": "93936ecc862facfbbc447893066437ec92d5a3818f708059c717b4e6ed8d94e9"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-strict-t0.1-r0-c1.json",
+        "final_text_sha256": "4565bc6c590efe553d1c8bb795c759f3a21d5f97fbab758c1b1792502cf89b5b"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-strict-t0.2-r0-c0.json",
+        "final_text_sha256": "5de3407b3d0265c5711106e1da42358f9e39a3ab1dfafe2a261bd853caa50800"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/matrix-strict-t0.2-r0-c1.json",
+        "final_text_sha256": "15d802a7b762fa36f516ba489da42c6f50ad2c7456ffdaa94506784c1062cfef"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/validation-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "291158e2e1cac674d3cf7107e8eea1ec9d20b98b4d3faceb0207ee3f83166daa"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/validation-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "b7243c3cbcacf743097ccaa77f3817fa955f330b38ed6c752e40656c1b09b5ef"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/validation-fewshot-t0.1-r1-c0.json",
+        "final_text_sha256": "95b101d39f80f05b2cf87e0cf0fefb4cf5a56df5e0ba353f57ffca996a81016d"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen2b/validation-fewshot-t0.1-r1-c1.json",
+        "final_text_sha256": "b7243c3cbcacf743097ccaa77f3817fa955f330b38ed6c752e40656c1b09b5ef"
+      }
+    ]
+  },
+  {
+    "model": "qwen317b",
+    "name": "Qwen3-1.7B（关闭思考）",
+    "file": "qwen317b.md",
+    "count": 12,
+    "answers": [
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "2549bafaa4e1d1603bf021ee7d5b88f29a7ea7282ed17351900c06a1f9d485ae"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "f50320b016ebe9417806784f7fb0afe36a922151be070bd231497f8fcefe7f01"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-fewshot-t0.2-r0-c0.json",
+        "final_text_sha256": "4fb0f842cdface72595bc63afda5b89bac79ba4e35cd55831469a1c6116cbd99"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-fewshot-t0.2-r0-c1.json",
+        "final_text_sha256": "f50320b016ebe9417806784f7fb0afe36a922151be070bd231497f8fcefe7f01"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-strict-t0.1-r0-c0.json",
+        "final_text_sha256": "c5f59524fbd9abb553ca91be51e7c3c74cd291599c0f2419157fad7a5e0008c1"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-strict-t0.1-r0-c1.json",
+        "final_text_sha256": "7cd48a0ce0dbbf287032db3ba9aee60b02aae5d33d048e8b019a22538d858189"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-strict-t0.2-r0-c0.json",
+        "final_text_sha256": "6ae7d96c4b2a82a2b5483403926094d85568e70ba3fb842cc14889bc1745c3d8"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/matrix-strict-t0.2-r0-c1.json",
+        "final_text_sha256": "35c26fc5a8c8e1344965703365581a338389bdbddea4d87bb55cee2d9dcda20e"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/validation-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "142e4eb8f1ade12766604a92346817009ad260bf8187477a705ba47e8764c646"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/validation-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "46263dabaaff87a3d6a889447653bff5f2e497c69d1ef543829ff21fbeb424c8"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/validation-fewshot-t0.1-r1-c0.json",
+        "final_text_sha256": "142e4eb8f1ade12766604a92346817009ad260bf8187477a705ba47e8764c646"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen317b/validation-fewshot-t0.1-r1-c1.json",
+        "final_text_sha256": "46263dabaaff87a3d6a889447653bff5f2e497c69d1ef543829ff21fbeb424c8"
+      }
+    ]
+  },
+  {
+    "model": "qwen253b",
+    "name": "Qwen2.5-3B-Instruct",
+    "file": "qwen253b.md",
+    "count": 8,
+    "answers": [
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "1778ed399483fcae2b70e412a4696ee6d252b4508da96057231183ce4375241a"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "b5071b5195df9a9494b186b94955dd249e195d6616ff69592c0702a4c5764589"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-fewshot-t0.2-r0-c0.json",
+        "final_text_sha256": "27c5678b4dd6a13e806569173b3dce846dbf690bec3cda91e3e28a8e6d80d179"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-fewshot-t0.2-r0-c1.json",
+        "final_text_sha256": "e15b97f54791806c453c5b26c12e27731396de972d0f63110d784d4f1166ac18"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-strict-t0.1-r0-c0.json",
+        "final_text_sha256": "ecc5d2f983329eb17592eac0c96027843ecc09730acf7069e12d7939f8815835"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-strict-t0.1-r0-c1.json",
+        "final_text_sha256": "453166339f61debea919b4f0bcbf40e42f1148a79947076cefc840d53aaa1b20"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-strict-t0.2-r0-c0.json",
+        "final_text_sha256": "63b1f3916b291263cf405a9c95140ca3db71fddd0a37398122a3271d57996178"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/qwen253b/matrix-strict-t0.2-r0-c1.json",
+        "final_text_sha256": "272a2ffaa30d216a059836be9bafbb8cc5dad0dbfe04e277e916f51f9bd42c45"
+      }
+    ]
+  },
+  {
+    "model": "deepseek15",
+    "name": "DeepSeek-R1-Distill-Qwen-1.5B",
+    "file": "deepseek15.md",
+    "count": 8,
+    "answers": [
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-fewshot-t0.1-r0-c0.json",
+        "final_text_sha256": "d31e5c7ec921e099b84c70ac6a61ddaddb713cc944c00b14d93a4e6f7fc6cae0"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-fewshot-t0.1-r0-c1.json",
+        "final_text_sha256": "0a127b78a85796f0bc284302789a517969d973ff87f34981b428f0c7437b119d"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-fewshot-t0.2-r0-c0.json",
+        "final_text_sha256": "18cae2f4bf9e0a0a6fc836ffddbc36c703faf42e9c794d73779edaf1e0d043e5"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-fewshot-t0.2-r0-c1.json",
+        "final_text_sha256": "826c2e4412cbf3c68d8202d7ae18968ca78920e145f77c1d20160b50201ebb1a"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-strict-t0.1-r0-c0.json",
+        "final_text_sha256": "800810cd03cf70c093059a169aa9c5ff1c793de49e6d2dbd12f41b975272359d"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-strict-t0.1-r0-c1.json",
+        "final_text_sha256": "111a3315124b8a21bb12aea8e025a2af58c807488e69075b128c356fffa58098"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-strict-t0.2-r0-c0.json",
+        "final_text_sha256": "d0476fd4be2217fd4037c4fc06da85f922ac21421c1fa710423e7a9048cb4b1b"
+      },
+      {
+        "source": "tests/models/prompt-matrix-20261205/deepseek15/matrix-strict-t0.2-r0-c1.json",
+        "final_text_sha256": "f3f86733fd5f91424ec2657c37f079c7d52f37bf94f97addeee70bcbc2902e97"
+      }
+    ]
+  }
+]

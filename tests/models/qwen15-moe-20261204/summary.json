@@ -1,0 +1,31 @@
+{
+  "native_context": 32768,
+  "test_context": 2048,
+  "backend": "CPU, four A76 cores; NPU not used",
+  "peak_rss_gib": 6.3134765625,
+  "asr_concurrent": false,
+  "cases": [
+    {
+      "name": "明确决议",
+      "wall_seconds": 42.42991160301608,
+      "first_text_s": 28.841296563012293,
+      "generation_tps": 6.547720819309685,
+      "prompt_tps": 5.03007342137997,
+      "prompt_tokens": 145,
+      "generated_tokens": 90,
+      "stop_type": "eos",
+      "quality_pass": false
+    },
+    {
+      "name": "提议与决议区分",
+      "wall_seconds": 30.784440675983205,
+      "first_text_s": 17.177546332997736,
+      "generation_tps": 6.761275529327033,
+      "prompt_tps": 8.274848028336809,
+      "prompt_tokens": 142,
+      "generated_tokens": 93,
+      "stop_type": "eos",
+      "quality_pass": false
+    }
+  ]
+}

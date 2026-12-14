@@ -1,0 +1,35 @@
+# 凭据与签名（永不入库）
+.secrets/
+*.jks
+apps/meeting_mobile/android/key.properties
+apps/meeting_mobile/android/local.properties
+
+# 会议数据与用户录音
+apps/meeting/data/
+
+# 模型权重与大型二进制（用 download_model.py / prepare_mobile_asr_assets.py 等脚本重新获取）
+downloads/
+releases/
+*.rkllm
+*.gguf
+*.onnx
+*.so
+*.whl
+*.apk
+*.aab
+*.tar
+*.tar.gz
+*.zip
+*.binlog
+apps/meeting_mobile/android/app/src/main/assets/
+
+# 模拟器镜像
+tests/mobile/emulator/
+tests/huiyi/emulator/
+
+# 构建缓存与 vendored 依赖（pip 可重装）
+**/__pycache__/
+tools/ssh-deps/
+apps/meeting_mobile/android/.gradle/
+apps/meeting_mobile/android/build/
+apps/meeting_mobile/android/app/build/

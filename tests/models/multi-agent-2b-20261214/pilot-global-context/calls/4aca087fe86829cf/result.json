@@ -1,0 +1,22 @@
+{
+  "stage": "extract/01/format-0",
+  "key": "4aca087fe86829cfad736cc1a42fc2114de17345f14040e438071ce48e9e720a",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。\",\"owner\":\"吴桐\",\"proposedBy\":\"吴桐\",\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0001\",\"quote\":\"吴桐：都到齐了吧？今天主要讨论会议助手下一步怎么验证，尽量半小时结束。我十一点还有个客户电话。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 2128,
+    "completion_tokens": 109,
+    "total_tokens": 2237
+  },
+  "metrics": {
+    "prefill_ms": 17607.609375,
+    "prompt_tokens": 2128,
+    "generate_ms": 13021.431640625,
+    "completion_tokens": 109,
+    "memory_mb": 2438.98828125,
+    "first_token_s": 17.658773684999687,
+    "total_s": 30.71561569900041,
+    "tokens_per_second": 8.370815361034161
+  },
+  "finishReason": "stop",
+  "wallSeconds": 30.734999999998763
+}

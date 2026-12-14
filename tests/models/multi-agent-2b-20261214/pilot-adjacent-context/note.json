@@ -1,0 +1,4 @@
+{
+  "status": "stopped",
+  "reason": "2B selected adjacent-context turns instead of requested focus. Final pilot uses only the currently requested turns; full source remains available to verification."
+}

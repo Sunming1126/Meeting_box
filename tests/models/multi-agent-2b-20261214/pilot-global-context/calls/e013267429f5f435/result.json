@@ -1,0 +1,22 @@
+{
+  "stage": "extract/02/format-1",
+  "key": "e013267429f5f435e68468d2f10f400e5304cbc5b920cbf9544aec4e3e7ebd67",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"action\",\"state\":\"proposed\",\"text\":\"内部试点先做12人的内部试点，不对外发布\",\"owner\":\"孟然\",\"proposedBy\":\"吴桐\",\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0013\",\"quote\":\"今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 2163,
+    "completion_tokens": 108,
+    "total_tokens": 2271
+  },
+  "metrics": {
+    "prefill_ms": 17841.12109375,
+    "prompt_tokens": 2163,
+    "generate_ms": 12935.466796875,
+    "completion_tokens": 108,
+    "memory_mb": 2468.28125,
+    "first_token_s": 17.874245915998472,
+    "total_s": 30.843709074999424,
+    "tokens_per_second": 8.349138202425834
+  },
+  "finishReason": "stop",
+  "wallSeconds": 30.85900000000038
+}

@@ -1,0 +1,1670 @@
+16384	/home/sinz/.trae-cn-server/socks/274006
+
+24576	/home/sinz/.trae-cn-server/socks/63779
+
+24576	/home/sinz/.trae-cn-server/socks/2752446
+
+16384	/home/sinz/.trae-cn-server/socks/256806
+
+24576	/home/sinz/.trae-cn-server/socks/63683
+
+16384	/home/sinz/.trae-cn-server/socks/3239538
+
+24576	/home/sinz/.trae-cn-server/socks/475008
+
+16384	/home/sinz/.trae-cn-server/socks/1714885
+
+16384	/home/sinz/.trae-cn-server/socks/110127
+
+16384	/home/sinz/.trae-cn-server/socks/10595
+
+24576	/home/sinz/.trae-cn-server/socks/658258
+
+16384	/home/sinz/.trae-cn-server/socks/7564
+
+16384	/home/sinz/.trae-cn-server/socks/1081692
+
+24576	/home/sinz/.trae-cn-server/socks/5100
+
+16384	/home/sinz/.trae-cn-server/socks/60104
+
+24576	/home/sinz/.trae-cn-server/socks/108443
+
+16384	/home/sinz/.trae-cn-server/socks/421947
+
+16384	/home/sinz/.trae-cn-server/socks/1203526
+
+356352	/home/sinz/.trae-cn-server/socks
+
+482889728	/home/sinz/.trae-cn-server/manager-logs/1785829962470_753851
+
+31133696	/home/sinz/.trae-cn-server/manager-logs/1785918504220_362268
+
+511152128	/home/sinz/.trae-cn-server/manager-logs/1785983032563_723693
+
+382849024	/home/sinz/.trae-cn-server/manager-logs/1785890577268_753499
+
+47345664	/home/sinz/.trae-cn-server/manager-logs/1786505909710_262037
+
+113434624	/home/sinz/.trae-cn-server/manager-logs/1786347153050_447512
+
+107950080	/home/sinz/.trae-cn-server/manager-logs/1786515585858_905029
+
+169746432	/home/sinz/.trae-cn-server/manager-logs/1786287755923_337397
+
+399511552	/home/sinz/.trae-cn-server/manager-logs/1785662657882_668856
+
+78991360	/home/sinz/.trae-cn-server/manager-logs/1786114849263_668957
+
+2325008384	/home/sinz/.trae-cn-server/manager-logs
+
+17088512	/home/sinz/.trae-cn-server/ai-agent/snapshot
+
+86016	/home/sinz/.trae-cn-server/ai-agent/sandbox
+
+4096	/home/sinz/.trae-cn-server/ai-agent/hooks_env
+
+51294208	/home/sinz/.trae-cn-server/ai-agent
+
+40960	/home/sinz/.trae-cn-server/network-service/ttnet
+
+45056	/home/sinz/.trae-cn-server/network-service
+
+4096	/home/sinz/.trae-cn-server/data/Machine
+
+1073152	/home/sinz/.trae-cn-server/data/User
+
+831488	/home/sinz/.trae-cn-server/data/CachedProfilesData
+
+1921024	/home/sinz/.trae-cn-server/data
+
+4096	/home/sinz/.trae-cn-server/Crashpad/attachments
+
+4096	/home/sinz/.trae-cn-server/Crashpad/completed
+
+4096	/home/sinz/.trae-cn-server/Crashpad/new
+
+8192	/home/sinz/.trae-cn-server/Crashpad/sandbox-pending
+
+24576	/home/sinz/.trae-cn-server/Crashpad
+
+1136795648	/home/sinz/.trae-cn-server/bin/stable-428b3440427a64b51632df94fd7d6611443d246b-debian10
+
+1169956864	/home/sinz/.trae-cn-server/bin/stable-1ef3be239faab81e86ee2570efc92be545177d65-debian10
+
+1130008576	/home/sinz/.trae-cn-server/bin/stable-675409061ef2421fb4812e3995a3c1131af3e357-debian10
+
+3436765184	/home/sinz/.trae-cn-server/bin
+
+16384	/home/sinz/.trae-cn-server/.ckg/storage
+
+20480	/home/sinz/.trae-cn-server/.ckg
+
+3940352	/home/sinz/.trae-cn-server/ckg_server
+
+8192	/home/sinz/.trae-cn-server/extensions
+
+5823234048	/home/sinz/.trae-cn-server
+
+3234037760	/home/sinz/.vscode-server/cli/servers
+
+3234177024	/home/sinz/.vscode-server/cli
+
+4096	/home/sinz/.vscode-server/data/Machine
+
+491520	/home/sinz/.vscode-server/data/User
+
+4890624	/home/sinz/.vscode-server/data/logs
+
+1175552	/home/sinz/.vscode-server/data/CachedProfilesData
+
+6569984	/home/sinz/.vscode-server/data
+
+8192	/home/sinz/.vscode-server/extensions
+
+3349762048	/home/sinz/.vscode-server
+
+6971392	/usr/local/bigdata/sqoop/src
+
+110592	/usr/local/bigdata/sqoop/testdata
+
+2052096	/usr/local/bigdata/sqoop/docs
+
+36864	/usr/local/bigdata/sqoop/conf
+
+24576	/usr/local/bigdata/sqoop/ivy
+
+19963904	/usr/local/bigdata/sqoop/lib
+
+94208	/usr/local/bigdata/sqoop/bin
+
+31318016	/usr/local/bigdata/sqoop
+
+108007424	/usr/local/bigdata/hue/desktop
+
+8192	/usr/local/bigdata/hue/.circleci
+
+40960	/usr/local/bigdata/hue/.github
+
+42061824	/usr/local/bigdata/hue/apps
+
+502890496	/usr/local/bigdata/hue/.git
+
+8192	/usr/local/bigdata/hue/dist
+
+54001664	/usr/local/bigdata/hue/docs
+
+1425408	/usr/local/bigdata/hue/ext
+
+4096	/usr/local/bigdata/hue/logs
+
+23379968	/usr/local/bigdata/hue/tools
+
+12288	/usr/local/bigdata/hue/maven
+
+733827072	/usr/local/bigdata/hue
+
+6033408	/usr/local/bigdata/spark/python
+
+231522304	/usr/local/bigdata/spark/jars
+
+77824	/usr/local/bigdata/spark/kubernetes
+
+344064	/usr/local/bigdata/spark/licenses
+
+10964992	/usr/local/bigdata/spark/yarn
+
+4198400	/usr/local/bigdata/spark/examples
+
+7405568	/usr/local/bigdata/spark/logs
+
+61440	/usr/local/bigdata/spark/conf
+
+5701632	/usr/local/bigdata/spark/R
+
+118784	/usr/local/bigdata/spark/sbin
+
+1150976	/usr/local/bigdata/spark/data
+
+122880	/usr/local/bigdata/spark/bin
+
+267808768	/usr/local/bigdata/spark
+
+916303872	/usr/local/bigdata/hadoop/share
+
+990707712	/usr/local/bigdata/hadoop/tmp
+
+13520896	/usr/local/bigdata/hadoop/logs
+
+69632	/usr/local/bigdata/hadoop/include
+
+184320	/usr/local/bigdata/hadoop/sbin
+
+196608	/usr/local/bigdata/hadoop/etc
+
+23142400	/usr/local/bigdata/hadoop/lib
+
+1060864	/usr/local/bigdata/hadoop/bin
+
+258048	/usr/local/bigdata/hadoop/libexec
+
+1945628672	/usr/local/bigdata/hadoop
+
+143360	/usr/local/bigdata/hive/binary-package-licenses
+
+72425472	/usr/local/bigdata/hive/jdbc
+
+4669440	/usr/local/bigdata/hive/scripts
+
+4304896	/usr/local/bigdata/hive/hcatalog
+
+2387968	/usr/local/bigdata/hive/examples
+
+393216	/usr/local/bigdata/hive/conf
+
+243519488	/usr/local/bigdata/hive/lib
+
+147456	/usr/local/bigdata/hive/bin
+
+328028160	/usr/local/bigdata/hive
+
+593367040	/usr/local/bigdata/hue-bak/build
+
+512634880	/usr/local/bigdata/hue-bak/desktop
+
+48738304	/usr/local/bigdata/hue-bak/apps
+
+454447104	/usr/local/bigdata/hue-bak/node_modules
+
+5459968	/usr/local/bigdata/hue-bak/docs
+
+1425408	/usr/local/bigdata/hue-bak/ext
+
+8192	/usr/local/bigdata/hue-bak/logs
+
+2121728	/usr/local/bigdata/hue-bak/tools
+
+12288	/usr/local/bigdata/hue-bak/maven
+
+1620869120	/usr/local/bigdata/hue-bak
+
+77824	/usr/local/bigdata/django-babel/tests
+
+45056	/usr/local/bigdata/django-babel/django_babel
+
+331776	/usr/local/bigdata/django-babel/.git
+
+53248	/usr/local/bigdata/django-babel/docs
+
+561152	/usr/local/bigdata/django-babel
+
+4928045056	/usr/local/bigdata
+
+1515520	/home/sinz/miniconda3/pkgs/zstandard-0.25.0-py314hb079fa5_0/lib
+
+372736	/home/sinz/miniconda3/pkgs/zstandard-0.25.0-py314hb079fa5_0/info
+
+1892352	/home/sinz/miniconda3/pkgs/zstandard-0.25.0-py314hb079fa5_0
+
+53248	/home/sinz/miniconda3/pkgs/_libgcc_mutex-0.1-main/info
+
+57344	/home/sinz/miniconda3/pkgs/_libgcc_mutex-0.1-main
+
+147456	/home/sinz/miniconda3/pkgs/pyproject_hooks-1.2.0-py314hd43f75c_1/lib
+
+323584	/home/sinz/miniconda3/pkgs/pyproject_hooks-1.2.0-py314hd43f75c_1/info
+
+475136	/home/sinz/miniconda3/pkgs/pyproject_hooks-1.2.0-py314hd43f75c_1
+
+1765376	/home/sinz/miniconda3/pkgs/tk-8.6.15-h987d8db_0/include
+
+11534336	/home/sinz/miniconda3/pkgs/tk-8.6.15-h987d8db_0/lib
+
+184320	/home/sinz/miniconda3/pkgs/tk-8.6.15-h987d8db_0/bin
+
+237568	/home/sinz/miniconda3/pkgs/tk-8.6.15-h987d8db_0/info
+
+13725696	/home/sinz/miniconda3/pkgs/tk-8.6.15-h987d8db_0
+
+9015296	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/share
+
+53248	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/include
+
+3969024	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/lib
+
+10526720	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/bin
+
+278528	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/libexec
+
+368640	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0/info
+
+24215552	/home/sinz/miniconda3/pkgs/gettext-tools-0.25.1-h304d29d_0
+
+24576	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/shell
+
+8192	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/condabin
+
+32768	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/etc
+
+6856704	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/lib
+
+16384	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/bin
+
+241664	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0/info
+
+7184384	/home/sinz/miniconda3/pkgs/conda-26.5.3-py314hd43f75c_0
+
+94208	/home/sinz/miniconda3/pkgs/jaraco.context-6.1.0-py314hd43f75c_0/lib
+
+73728	/home/sinz/miniconda3/pkgs/jaraco.context-6.1.0-py314hd43f75c_0/info
+
+172032	/home/sinz/miniconda3/pkgs/jaraco.context-6.1.0-py314hd43f75c_0
+
+16384	/home/sinz/miniconda3/pkgs/libstdcxx-15.2.0-h9538471_8/share
+
+14389248	/home/sinz/miniconda3/pkgs/libstdcxx-15.2.0-h9538471_8/lib
+
+303104	/home/sinz/miniconda3/pkgs/libstdcxx-15.2.0-h9538471_8/info
+
+14712832	/home/sinz/miniconda3/pkgs/libstdcxx-15.2.0-h9538471_8
+
+24576	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5/share
+
+106496	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5/include
+
+225280	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5/lib
+
+311296	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5/bin
+
+118784	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5/info
+
+790528	/home/sinz/miniconda3/pkgs/lz4-c-1.9.4-h5b11e9f_5
+
+1437696	/home/sinz/miniconda3/pkgs/menuinst-2.5.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/menuinst-2.5.1-py314hd43f75c_0/bin
+
+790528	/home/sinz/miniconda3/pkgs/menuinst-2.5.1-py314hd43f75c_0/info
+
+2240512	/home/sinz/miniconda3/pkgs/menuinst-2.5.1-py314hd43f75c_0
+
+102400	/home/sinz/miniconda3/pkgs/jaraco.classes-3.4.0-py314hd43f75c_0/lib
+
+90112	/home/sinz/miniconda3/pkgs/jaraco.classes-3.4.0-py314hd43f75c_0/info
+
+196608	/home/sinz/miniconda3/pkgs/jaraco.classes-3.4.0-py314hd43f75c_0
+
+479232	/home/sinz/miniconda3/pkgs/keyring-25.7.0-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/keyring-25.7.0-py314hd43f75c_0/bin
+
+167936	/home/sinz/miniconda3/pkgs/keyring-25.7.0-py314hd43f75c_0/info
+
+659456	/home/sinz/miniconda3/pkgs/keyring-25.7.0-py314hd43f75c_0
+
+217088	/home/sinz/miniconda3/pkgs/conda-libmamba-solver-26.6.0-pyh3785b3c_0/site-packages
+
+90112	/home/sinz/miniconda3/pkgs/conda-libmamba-solver-26.6.0-pyh3785b3c_0/info
+
+311296	/home/sinz/miniconda3/pkgs/conda-libmamba-solver-26.6.0-pyh3785b3c_0
+
+319488	/home/sinz/miniconda3/pkgs/certifi-2026.6.17-py314hd43f75c_0/lib
+
+98304	/home/sinz/miniconda3/pkgs/certifi-2026.6.17-py314hd43f75c_0/info
+
+421888	/home/sinz/miniconda3/pkgs/certifi-2026.6.17-py314hd43f75c_0
+
+864256	/home/sinz/miniconda3/pkgs/libkrb5-1.22.2-h0472f51_0/include
+
+2682880	/home/sinz/miniconda3/pkgs/libkrb5-1.22.2-h0472f51_0/lib
+
+16384	/home/sinz/miniconda3/pkgs/libkrb5-1.22.2-h0472f51_0/bin
+
+188416	/home/sinz/miniconda3/pkgs/libkrb5-1.22.2-h0472f51_0/info
+
+3756032	/home/sinz/miniconda3/pkgs/libkrb5-1.22.2-h0472f51_0
+
+2732032	/home/sinz/miniconda3/pkgs/tzdata-2026b-he532380_0/share
+
+217088	/home/sinz/miniconda3/pkgs/tzdata-2026b-he532380_0/info
+
+2953216	/home/sinz/miniconda3/pkgs/tzdata-2026b-he532380_0
+
+24576	/home/sinz/miniconda3/pkgs/expat-2.8.2-h5b11e9f_1/share
+
+90112	/home/sinz/miniconda3/pkgs/expat-2.8.2-h5b11e9f_1/bin
+
+81920	/home/sinz/miniconda3/pkgs/expat-2.8.2-h5b11e9f_1/info
+
+200704	/home/sinz/miniconda3/pkgs/expat-2.8.2-h5b11e9f_1
+
+77824	/home/sinz/miniconda3/pkgs/libbrotlicommon-1.2.0-he9a0769_0/share
+
+217088	/home/sinz/miniconda3/pkgs/libbrotlicommon-1.2.0-he9a0769_0/lib
+
+110592	/home/sinz/miniconda3/pkgs/libbrotlicommon-1.2.0-he9a0769_0/info
+
+409600	/home/sinz/miniconda3/pkgs/libbrotlicommon-1.2.0-he9a0769_0
+
+7753728	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0/share
+
+376832	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0/include
+
+2560000	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0/lib
+
+569344	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0/bin
+
+876544	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0/info
+
+12140544	/home/sinz/miniconda3/pkgs/ncurses-6.5-h419075a_0
+
+753664	/home/sinz/miniconda3/pkgs/libbrotlienc-1.2.0-h1377268_0/lib
+
+110592	/home/sinz/miniconda3/pkgs/libbrotlienc-1.2.0-h1377268_0/info
+
+868352	/home/sinz/miniconda3/pkgs/libbrotlienc-1.2.0-h1377268_0
+
+3448832	/home/sinz/miniconda3/pkgs/rich-15.0.0-py314hd43f75c_0/lib
+
+753664	/home/sinz/miniconda3/pkgs/rich-15.0.0-py314hd43f75c_0/info
+
+4206592	/home/sinz/miniconda3/pkgs/rich-15.0.0-py314hd43f75c_0
+
+10293248	/home/sinz/miniconda3/pkgs/pygments-2.20.0-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/pygments-2.20.0-py314hd43f75c_0/bin
+
+49029120	/home/sinz/miniconda3/pkgs/pygments-2.20.0-py314hd43f75c_0/info
+
+59334656	/home/sinz/miniconda3/pkgs/pygments-2.20.0-py314hd43f75c_0
+
+122880	/home/sinz/miniconda3/pkgs/anaconda-anon-usage-0.8.1-pyhb46e38b_100/site-packages
+
+94208	/home/sinz/miniconda3/pkgs/anaconda-anon-usage-0.8.1-pyhb46e38b_100/info
+
+221184	/home/sinz/miniconda3/pkgs/anaconda-anon-usage-0.8.1-pyhb46e38b_100
+
+1527808	/home/sinz/miniconda3/pkgs/anyio-4.12.1-py314hd43f75c_0/lib
+
+552960	/home/sinz/miniconda3/pkgs/anyio-4.12.1-py314hd43f75c_0/info
+
+2084864	/home/sinz/miniconda3/pkgs/anyio-4.12.1-py314hd43f75c_0
+
+356352	/home/sinz/miniconda3/pkgs/wheel-0.47.0-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/wheel-0.47.0-py314hd43f75c_0/bin
+
+94208	/home/sinz/miniconda3/pkgs/wheel-0.47.0-py314hd43f75c_0/info
+
+462848	/home/sinz/miniconda3/pkgs/wheel-0.47.0-py314hd43f75c_0
+
+733184	/home/sinz/miniconda3/pkgs/packaging-26.0-py314hd43f75c_0/lib
+
+503808	/home/sinz/miniconda3/pkgs/packaging-26.0-py314hd43f75c_0/info
+
+1241088	/home/sinz/miniconda3/pkgs/packaging-26.0-py314hd43f75c_0
+
+303104	/home/sinz/miniconda3/pkgs/libstdcxx-ng-15.2.0-h719ae8e_8/info
+
+307200	/home/sinz/miniconda3/pkgs/libstdcxx-ng-15.2.0-h719ae8e_8
+
+1294336	/home/sinz/miniconda3/pkgs/cffi-2.0.0-py314h2d8c4a8_1/lib
+
+98304	/home/sinz/miniconda3/pkgs/cffi-2.0.0-py314h2d8c4a8_1/info
+
+1396736	/home/sinz/miniconda3/pkgs/cffi-2.0.0-py314h2d8c4a8_1
+
+86016	/home/sinz/miniconda3/pkgs/libbrotlidec-1.2.0-h541720b_0/lib
+
+110592	/home/sinz/miniconda3/pkgs/libbrotlidec-1.2.0-h541720b_0/info
+
+200704	/home/sinz/miniconda3/pkgs/libbrotlidec-1.2.0-h541720b_0
+
+258048	/home/sinz/miniconda3/pkgs/libnghttp2-1.69.0-h2dcec1c_0/include
+
+245760	/home/sinz/miniconda3/pkgs/libnghttp2-1.69.0-h2dcec1c_0/lib
+
+2289664	/home/sinz/miniconda3/pkgs/libnghttp2-1.69.0-h2dcec1c_0/bin
+
+102400	/home/sinz/miniconda3/pkgs/libnghttp2-1.69.0-h2dcec1c_0/info
+
+2899968	/home/sinz/miniconda3/pkgs/libnghttp2-1.69.0-h2dcec1c_0
+
+573440	/home/sinz/miniconda3/pkgs/wheel-0.44.0-py38hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/wheel-0.44.0-py38hd43f75c_0/bin
+
+102400	/home/sinz/miniconda3/pkgs/wheel-0.44.0-py38hd43f75c_0/info
+
+688128	/home/sinz/miniconda3/pkgs/wheel-0.44.0-py38hd43f75c_0
+
+5054464	/home/sinz/miniconda3/pkgs/simdjson-3.10.1-hb8fdbf2_0/include
+
+188416	/home/sinz/miniconda3/pkgs/simdjson-3.10.1-hb8fdbf2_0/lib
+
+131072	/home/sinz/miniconda3/pkgs/simdjson-3.10.1-hb8fdbf2_0/info
+
+5378048	/home/sinz/miniconda3/pkgs/simdjson-3.10.1-hb8fdbf2_0
+
+159744	/home/sinz/miniconda3/pkgs/tomli-2.4.0-py314hd43f75c_0/lib
+
+4292608	/home/sinz/miniconda3/pkgs/tomli-2.4.0-py314hd43f75c_0/info
+
+4456448	/home/sinz/miniconda3/pkgs/tomli-2.4.0-py314hd43f75c_0
+
+8192	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/compiler_compat
+
+40960	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/share
+
+2711552	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/include
+
+96546816	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/lib
+
+37101568	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/bin
+
+1085440	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314/info
+
+137498624	/home/sinz/miniconda3/pkgs/python-3.14.6-hb85140a_100_cp314
+
+581632	/home/sinz/miniconda3/pkgs/conda-index-0.12.1-py314hd43f75c_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/conda-index-0.12.1-py314hd43f75c_0/info
+
+671744	/home/sinz/miniconda3/pkgs/conda-index-0.12.1-py314hd43f75c_0
+
+147456	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1/share
+
+5648384	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1/include
+
+89071616	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1/lib
+
+1036288	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1/bin
+
+1622016	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1/info
+
+97529856	/home/sinz/miniconda3/pkgs/icu-78.3-hb260eed_1
+
+2211840	/home/sinz/miniconda3/pkgs/conda-pypi-0.11.0-py314hd43f75c_0/lib
+
+94208	/home/sinz/miniconda3/pkgs/conda-pypi-0.11.0-py314hd43f75c_0/info
+
+2310144	/home/sinz/miniconda3/pkgs/conda-pypi-0.11.0-py314hd43f75c_0
+
+9650176	/home/sinz/miniconda3/pkgs/setuptools-82.0.1-py314hd43f75c_0/lib
+
+339968	/home/sinz/miniconda3/pkgs/setuptools-82.0.1-py314hd43f75c_0/info
+
+9994240	/home/sinz/miniconda3/pkgs/setuptools-82.0.1-py314hd43f75c_0
+
+446464	/home/sinz/miniconda3/pkgs/filelock-3.29.4-py314hd43f75c_0/lib
+
+299008	/home/sinz/miniconda3/pkgs/filelock-3.29.4-py314hd43f75c_0/info
+
+749568	/home/sinz/miniconda3/pkgs/filelock-3.29.4-py314hd43f75c_0
+
+65536	/home/sinz/miniconda3/pkgs/pkce-1.0.3-py314hd43f75c_0/lib
+
+77824	/home/sinz/miniconda3/pkgs/pkce-1.0.3-py314hd43f75c_0/info
+
+147456	/home/sinz/miniconda3/pkgs/pkce-1.0.3-py314hd43f75c_0
+
+90112	/home/sinz/miniconda3/pkgs/typing-extensions-4.15.0-py314hd43f75c_0/info
+
+94208	/home/sinz/miniconda3/pkgs/typing-extensions-4.15.0-py314hd43f75c_0
+
+1974272	/home/sinz/miniconda3/pkgs/xorg-libx11-1.8.12-hf66535e_1/share
+
+294912	/home/sinz/miniconda3/pkgs/xorg-libx11-1.8.12-hf66535e_1/include
+
+1687552	/home/sinz/miniconda3/pkgs/xorg-libx11-1.8.12-hf66535e_1/lib
+
+192512	/home/sinz/miniconda3/pkgs/xorg-libx11-1.8.12-hf66535e_1/info
+
+4153344	/home/sinz/miniconda3/pkgs/xorg-libx11-1.8.12-hf66535e_1
+
+28672	/home/sinz/miniconda3/pkgs/jansson-2.15.0-h588a716_0/include
+
+176128	/home/sinz/miniconda3/pkgs/jansson-2.15.0-h588a716_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/jansson-2.15.0-h588a716_0/info
+
+294912	/home/sinz/miniconda3/pkgs/jansson-2.15.0-h588a716_0
+
+307200	/home/sinz/miniconda3/pkgs/anaconda-cli-base-0.9.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/anaconda-cli-base-0.9.1-py314hd43f75c_0/bin
+
+196608	/home/sinz/miniconda3/pkgs/anaconda-cli-base-0.9.1-py314hd43f75c_0/info
+
+516096	/home/sinz/miniconda3/pkgs/anaconda-cli-base-0.9.1-py314hd43f75c_0
+
+667648	/home/sinz/miniconda3/pkgs/tqdm-4.68.2-py314hd3b7990_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/tqdm-4.68.2-py314hd3b7990_0/bin
+
+286720	/home/sinz/miniconda3/pkgs/tqdm-4.68.2-py314hd3b7990_0/info
+
+966656	/home/sinz/miniconda3/pkgs/tqdm-4.68.2-py314hd3b7990_0
+
+712704	/home/sinz/miniconda3/pkgs/typer-0.25.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/typer-0.25.1-py314hd43f75c_0/bin
+
+2863104	/home/sinz/miniconda3/pkgs/typer-0.25.1-py314hd43f75c_0/info
+
+3588096	/home/sinz/miniconda3/pkgs/typer-0.25.1-py314hd43f75c_0
+
+20480	/home/sinz/miniconda3/pkgs/libidn2-2.3.8-hdd5c969_0/include
+
+290816	/home/sinz/miniconda3/pkgs/libidn2-2.3.8-hdd5c969_0/lib
+
+90112	/home/sinz/miniconda3/pkgs/libidn2-2.3.8-hdd5c969_0/bin
+
+110592	/home/sinz/miniconda3/pkgs/libidn2-2.3.8-hdd5c969_0/info
+
+516096	/home/sinz/miniconda3/pkgs/libidn2-2.3.8-hdd5c969_0
+
+73728	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0/ssl
+
+2342912	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0/include
+
+24797184	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0/lib
+
+1323008	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0/bin
+
+172032	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0/info
+
+28712960	/home/sinz/miniconda3/pkgs/openssl-3.5.7-h39c9139_0
+
+757760	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0/share
+
+135168	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0/include
+
+417792	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0/lib
+
+167936	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0/bin
+
+126976	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0/info
+
+1609728	/home/sinz/miniconda3/pkgs/c-ares-1.34.7-h0985719_0
+
+245760	/home/sinz/miniconda3/pkgs/conda-self-0.2.0-py314hd43f75c_0/lib
+
+81920	/home/sinz/miniconda3/pkgs/conda-self-0.2.0-py314hd43f75c_0/info
+
+331776	/home/sinz/miniconda3/pkgs/conda-self-0.2.0-py314hd43f75c_0
+
+20480	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0/share
+
+737280	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0/include
+
+1585152	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0/lib
+
+2150400	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0/bin
+
+94208	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0/info
+
+4591616	/home/sinz/miniconda3/pkgs/sqlite-3.53.2-h2b0225e_0
+
+16384	/home/sinz/miniconda3/pkgs/xorg-libxau-1.0.12-hf66535e_0/include
+
+86016	/home/sinz/miniconda3/pkgs/xorg-libxau-1.0.12-hf66535e_0/lib
+
+81920	/home/sinz/miniconda3/pkgs/xorg-libxau-1.0.12-hf66535e_0/info
+
+188416	/home/sinz/miniconda3/pkgs/xorg-libxau-1.0.12-hf66535e_0
+
+1015808	/home/sinz/miniconda3/pkgs/brotlicffi-1.2.0.0-py314h5b11e9f_0/lib
+
+94208	/home/sinz/miniconda3/pkgs/brotlicffi-1.2.0.0-py314h5b11e9f_0/info
+
+1114112	/home/sinz/miniconda3/pkgs/brotlicffi-1.2.0.0-py314h5b11e9f_0
+
+126976	/home/sinz/miniconda3/pkgs/libexpat-2.8.2-h5b11e9f_1/share
+
+65536	/home/sinz/miniconda3/pkgs/libexpat-2.8.2-h5b11e9f_1/include
+
+262144	/home/sinz/miniconda3/pkgs/libexpat-2.8.2-h5b11e9f_1/lib
+
+90112	/home/sinz/miniconda3/pkgs/libexpat-2.8.2-h5b11e9f_1/info
+
+548864	/home/sinz/miniconda3/pkgs/libexpat-2.8.2-h5b11e9f_1
+
+196608	/home/sinz/miniconda3/pkgs/markupsafe-3.0.3-py314h27118de_0/lib
+
+106496	/home/sinz/miniconda3/pkgs/markupsafe-3.0.3-py314h27118de_0/info
+
+307200	/home/sinz/miniconda3/pkgs/markupsafe-3.0.3-py314h27118de_0
+
+483328	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0/share
+
+98304	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0/include
+
+3317760	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0/lib
+
+2465792	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0/bin
+
+147456	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0/info
+
+6516736	/home/sinz/miniconda3/pkgs/libarchive-3.8.7-h7866cb9_0
+
+339968	/home/sinz/miniconda3/pkgs/platformdirs-4.9.4-py314hd43f75c_0/lib
+
+163840	/home/sinz/miniconda3/pkgs/platformdirs-4.9.4-py314hd43f75c_0/info
+
+507904	/home/sinz/miniconda3/pkgs/platformdirs-4.9.4-py314hd43f75c_0
+
+126976	/home/sinz/miniconda3/pkgs/jsonpatch-1.33-py314hd43f75c_1/lib
+
+16384	/home/sinz/miniconda3/pkgs/jsonpatch-1.33-py314hd43f75c_1/bin
+
+143360	/home/sinz/miniconda3/pkgs/jsonpatch-1.33-py314hd43f75c_1/info
+
+290816	/home/sinz/miniconda3/pkgs/jsonpatch-1.33-py314hd43f75c_1
+
+196608	/home/sinz/miniconda3/pkgs/conda-package-handling-2.5.0-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/conda-package-handling-2.5.0-py314hd43f75c_0/bin
+
+393216	/home/sinz/miniconda3/pkgs/conda-package-handling-2.5.0-py314hd43f75c_0/info
+
+602112	/home/sinz/miniconda3/pkgs/conda-package-handling-2.5.0-py314hd43f75c_0
+
+107630592	/home/sinz/miniconda3/pkgs/cache
+
+282624	/home/sinz/miniconda3/pkgs/libcurl-8.20.0-h7563a4b_1/include
+
+1327104	/home/sinz/miniconda3/pkgs/libcurl-8.20.0-h7563a4b_1/lib
+
+12288	/home/sinz/miniconda3/pkgs/libcurl-8.20.0-h7563a4b_1/bin
+
+98304	/home/sinz/miniconda3/pkgs/libcurl-8.20.0-h7563a4b_1/info
+
+1724416	/home/sinz/miniconda3/pkgs/libcurl-8.20.0-h7563a4b_1
+
+196608	/home/sinz/miniconda3/pkgs/ca-certificates-2026.5.14-hd43f75c_0/ssl
+
+90112	/home/sinz/miniconda3/pkgs/ca-certificates-2026.5.14-hd43f75c_0/info
+
+290816	/home/sinz/miniconda3/pkgs/ca-certificates-2026.5.14-hd43f75c_0
+
+57344	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6/man
+
+12288	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6/include
+
+557056	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6/lib
+
+937984	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6/bin
+
+98304	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6/info
+
+1667072	/home/sinz/miniconda3/pkgs/bzip2-1.0.8-h998d150_6
+
+282624	/home/sinz/miniconda3/pkgs/libasprintf-0.25.1-h8121631_0/lib
+
+274432	/home/sinz/miniconda3/pkgs/libasprintf-0.25.1-h8121631_0/info
+
+561152	/home/sinz/miniconda3/pkgs/libasprintf-0.25.1-h8121631_0
+
+131072	/home/sinz/miniconda3/pkgs/zlib-1.3.2-h27118de_0/include
+
+151552	/home/sinz/miniconda3/pkgs/zlib-1.3.2-h27118de_0/lib
+
+114688	/home/sinz/miniconda3/pkgs/zlib-1.3.2-h27118de_0/info
+
+401408	/home/sinz/miniconda3/pkgs/zlib-1.3.2-h27118de_0
+
+2199552	/home/sinz/miniconda3/pkgs/libxcb-1.17.0-hf66535e_0/include
+
+2707456	/home/sinz/miniconda3/pkgs/libxcb-1.17.0-hf66535e_0/lib
+
+139264	/home/sinz/miniconda3/pkgs/libxcb-1.17.0-hf66535e_0/info
+
+5050368	/home/sinz/miniconda3/pkgs/libxcb-1.17.0-hf66535e_0
+
+8192	/home/sinz/miniconda3/pkgs/anaconda-auth-0.15.1-py314hd43f75c_0/condarc.d
+
+696320	/home/sinz/miniconda3/pkgs/anaconda-auth-0.15.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/anaconda-auth-0.15.1-py314hd43f75c_0/bin
+
+106496	/home/sinz/miniconda3/pkgs/anaconda-auth-0.15.1-py314hd43f75c_0/info
+
+823296	/home/sinz/miniconda3/pkgs/anaconda-auth-0.15.1-py314hd43f75c_0
+
+86016	/home/sinz/miniconda3/pkgs/jsonpointer-3.1.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/jsonpointer-3.1.1-py314hd43f75c_0/bin
+
+94208	/home/sinz/miniconda3/pkgs/jsonpointer-3.1.1-py314hd43f75c_0/info
+
+192512	/home/sinz/miniconda3/pkgs/jsonpointer-3.1.1-py314hd43f75c_0
+
+565248	/home/sinz/miniconda3/pkgs/pycparser-3.0-py314hd43f75c_0/lib
+
+1048576	/home/sinz/miniconda3/pkgs/pycparser-3.0-py314hd43f75c_0/info
+
+1617920	/home/sinz/miniconda3/pkgs/pycparser-3.0-py314hd43f75c_0
+
+602112	/home/sinz/miniconda3/pkgs/idna-3.18-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/idna-3.18-py314hd43f75c_0/bin
+
+1597440	/home/sinz/miniconda3/pkgs/idna-3.18-py314hd43f75c_0/info
+
+2211840	/home/sinz/miniconda3/pkgs/idna-3.18-py314hd43f75c_0
+
+212992	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/share
+
+163840	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/include
+
+16384	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/etc
+
+1523712	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/lib
+
+1818624	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/bin
+
+245760	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/libexec
+
+139264	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0/info
+
+4124672	/home/sinz/miniconda3/pkgs/dbus-1.16.2-h6a16351_0
+
+524288	/home/sinz/miniconda3/pkgs/charset-normalizer-3.4.7-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/charset-normalizer-3.4.7-py314hd43f75c_0/bin
+
+241664	/home/sinz/miniconda3/pkgs/charset-normalizer-3.4.7-py314hd43f75c_0/info
+
+778240	/home/sinz/miniconda3/pkgs/charset-normalizer-3.4.7-py314hd43f75c_0
+
+1089536	/home/sinz/miniconda3/pkgs/click-8.4.1-py314hd43f75c_0/lib
+
+901120	/home/sinz/miniconda3/pkgs/click-8.4.1-py314hd43f75c_0/info
+
+1994752	/home/sinz/miniconda3/pkgs/click-8.4.1-py314hd43f75c_0
+
+114688	/home/sinz/miniconda3/pkgs/jaraco.functools-4.4.0-py314hd43f75c_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/jaraco.functools-4.4.0-py314hd43f75c_0/info
+
+204800	/home/sinz/miniconda3/pkgs/jaraco.functools-4.4.0-py314hd43f75c_0
+
+11255808	/home/sinz/miniconda3/pkgs/gettext-0.25.1-h0561090_0/share
+
+884736	/home/sinz/miniconda3/pkgs/gettext-0.25.1-h0561090_0/info
+
+12144640	/home/sinz/miniconda3/pkgs/gettext-0.25.1-h0561090_0
+
+65536	/home/sinz/miniconda3/pkgs/conda-anaconda-telemetry-0.3.0-pyhd3eb1b0_1/site-packages
+
+90112	/home/sinz/miniconda3/pkgs/conda-anaconda-telemetry-0.3.0-pyhd3eb1b0_1/info
+
+159744	/home/sinz/miniconda3/pkgs/conda-anaconda-telemetry-0.3.0-pyhd3eb1b0_1
+
+299008	/home/sinz/miniconda3/pkgs/libgcc-ng-15.2.0-h51576c1_8/info
+
+303104	/home/sinz/miniconda3/pkgs/libgcc-ng-15.2.0-h51576c1_8
+
+864256	/home/sinz/miniconda3/pkgs/httpx-0.28.1-py314hd43f75c_1/lib
+
+8192	/home/sinz/miniconda3/pkgs/httpx-0.28.1-py314hd43f75c_1/bin
+
+692224	/home/sinz/miniconda3/pkgs/httpx-0.28.1-py314hd43f75c_1/info
+
+1568768	/home/sinz/miniconda3/pkgs/httpx-0.28.1-py314hd43f75c_1
+
+3502080	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0/share
+
+65536	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0/include
+
+4292608	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0/lib
+
+2756608	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0/bin
+
+147456	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0/info
+
+10768384	/home/sinz/miniconda3/pkgs/pcre2-10.46-h1746348_0
+
+897024	/home/sinz/miniconda3/pkgs/httpcore-1.0.9-py314hd43f75c_0/lib
+
+98304	/home/sinz/miniconda3/pkgs/httpcore-1.0.9-py314hd43f75c_0/info
+
+999424	/home/sinz/miniconda3/pkgs/httpcore-1.0.9-py314hd43f75c_0
+
+270336	/home/sinz/miniconda3/pkgs/python-build-1.3.0-py314hd43f75c_1/lib
+
+12288	/home/sinz/miniconda3/pkgs/python-build-1.3.0-py314hd43f75c_1/bin
+
+495616	/home/sinz/miniconda3/pkgs/python-build-1.3.0-py314hd43f75c_1/info
+
+782336	/home/sinz/miniconda3/pkgs/python-build-1.3.0-py314hd43f75c_1
+
+73728	/home/sinz/miniconda3/pkgs/libffi-3.4.8-ha74a3d0_3/share
+
+24576	/home/sinz/miniconda3/pkgs/libffi-3.4.8-ha74a3d0_3/include
+
+258048	/home/sinz/miniconda3/pkgs/libffi-3.4.8-ha74a3d0_3/lib
+
+1433600	/home/sinz/miniconda3/pkgs/libffi-3.4.8-ha74a3d0_3/info
+
+1794048	/home/sinz/miniconda3/pkgs/libffi-3.4.8-ha74a3d0_3
+
+122880	/home/sinz/miniconda3/pkgs/anaconda-channel-guide-0.1.1-py314hd43f75c_0/lib
+
+118784	/home/sinz/miniconda3/pkgs/anaconda-channel-guide-0.1.1-py314hd43f75c_0/info
+
+245760	/home/sinz/miniconda3/pkgs/anaconda-channel-guide-0.1.1-py314hd43f75c_0
+
+12288	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-hfd63f10_1/lib
+
+86016	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-hfd63f10_1/info
+
+102400	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-hfd63f10_1
+
+40960	/home/sinz/miniconda3/pkgs/reproc-14.2.7-h301ae1c_0/include
+
+118784	/home/sinz/miniconda3/pkgs/reproc-14.2.7-h301ae1c_0/lib
+
+135168	/home/sinz/miniconda3/pkgs/reproc-14.2.7-h301ae1c_0/info
+
+299008	/home/sinz/miniconda3/pkgs/reproc-14.2.7-h301ae1c_0
+
+8192	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/compiler_compat
+
+32768	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/share
+
+1044480	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/include
+
+41033728	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/lib
+
+3686400	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/bin
+
+1466368	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0/info
+
+47276032	/home/sinz/miniconda3/pkgs/python-3.8.20-h4bb2201_0
+
+217088	/home/sinz/miniconda3/pkgs/conda-lockfiles-0.2.0-py314hd43f75c_0/lib
+
+77824	/home/sinz/miniconda3/pkgs/conda-lockfiles-0.2.0-py314hd43f75c_0/info
+
+299008	/home/sinz/miniconda3/pkgs/conda-lockfiles-0.2.0-py314hd43f75c_0
+
+622592	/home/sinz/miniconda3/pkgs/more-itertools-11.0.2-py314hd43f75c_0/lib
+
+376832	/home/sinz/miniconda3/pkgs/more-itertools-11.0.2-py314hd43f75c_0/info
+
+1003520	/home/sinz/miniconda3/pkgs/more-itertools-11.0.2-py314hd43f75c_0
+
+12288	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-h27118de_2/lib
+
+77824	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-h27118de_2/info
+
+94208	/home/sinz/miniconda3/pkgs/pthread-stubs-0.3-h27118de_2
+
+192512	/home/sinz/miniconda3/pkgs/ca-certificates-2026.7.16-hd43f75c_0/ssl
+
+90112	/home/sinz/miniconda3/pkgs/ca-certificates-2026.7.16-hd43f75c_0/info
+
+286720	/home/sinz/miniconda3/pkgs/ca-certificates-2026.7.16-hd43f75c_0
+
+2527232	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0/share
+
+270336	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0/include
+
+266240	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0/lib
+
+442368	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0/bin
+
+147456	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0/info
+
+3657728	/home/sinz/miniconda3/pkgs/xz-5.8.2-hed4fdd2_0
+
+28672	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0/share
+
+81920	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0/include
+
+823296	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0/lib
+
+1470464	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0/bin
+
+180224	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0/info
+
+2588672	/home/sinz/miniconda3/pkgs/lmdb-0.9.31-h998d150_0
+
+73728	/home/sinz/miniconda3/pkgs/_openmp_mutex-5.1-52_gnu/info
+
+77824	/home/sinz/miniconda3/pkgs/_openmp_mutex-5.1-52_gnu
+
+335872	/home/sinz/miniconda3/pkgs/conda-rattler-solver-0.1.1-py314hd43f75c_0/lib
+
+552960	/home/sinz/miniconda3/pkgs/conda-rattler-solver-0.1.1-py314hd43f75c_0/info
+
+892928	/home/sinz/miniconda3/pkgs/conda-rattler-solver-0.1.1-py314hd43f75c_0
+
+663552	/home/sinz/miniconda3/pkgs/libiconv-1.18-h5773563_0/share
+
+28672	/home/sinz/miniconda3/pkgs/libiconv-1.18-h5773563_0/include
+
+2494464	/home/sinz/miniconda3/pkgs/libiconv-1.18-h5773563_0/lib
+
+290816	/home/sinz/miniconda3/pkgs/libiconv-1.18-h5773563_0/info
+
+3481600	/home/sinz/miniconda3/pkgs/libiconv-1.18-h5773563_0
+
+8192	/home/sinz/miniconda3/pkgs/libasprintf-devel-0.25.1-h8121631_0/include
+
+4096	/home/sinz/miniconda3/pkgs/libasprintf-devel-0.25.1-h8121631_0/lib
+
+274432	/home/sinz/miniconda3/pkgs/libasprintf-devel-0.25.1-h8121631_0/info
+
+290816	/home/sinz/miniconda3/pkgs/libasprintf-devel-0.25.1-h8121631_0
+
+1224704	/home/sinz/miniconda3/pkgs/libgettextpo-0.25.1-h8121631_0/lib
+
+274432	/home/sinz/miniconda3/pkgs/libgettextpo-0.25.1-h8121631_0/info
+
+1503232	/home/sinz/miniconda3/pkgs/libgettextpo-0.25.1-h8121631_0
+
+151552	/home/sinz/miniconda3/pkgs/libzlib-1.3.2-h27118de_0/lib
+
+98304	/home/sinz/miniconda3/pkgs/libzlib-1.3.2-h27118de_0/info
+
+253952	/home/sinz/miniconda3/pkgs/libzlib-1.3.2-h27118de_0
+
+57344	/home/sinz/miniconda3/pkgs/tomli-w-1.2.0-pyhd3eb1b0_0/site-packages
+
+81920	/home/sinz/miniconda3/pkgs/tomli-w-1.2.0-pyhd3eb1b0_0/info
+
+143360	/home/sinz/miniconda3/pkgs/tomli-w-1.2.0-pyhd3eb1b0_0
+
+12288	/home/sinz/miniconda3/pkgs/libuuid-1.41.5-h998d150_0/include
+
+110592	/home/sinz/miniconda3/pkgs/libuuid-1.41.5-h998d150_0/lib
+
+81920	/home/sinz/miniconda3/pkgs/libuuid-1.41.5-h998d150_0/info
+
+208896	/home/sinz/miniconda3/pkgs/libuuid-1.41.5-h998d150_0
+
+360448	/home/sinz/miniconda3/pkgs/conda-content-trust-0.3.2-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/conda-content-trust-0.3.2-py314hd43f75c_0/bin
+
+86016	/home/sinz/miniconda3/pkgs/conda-content-trust-0.3.2-py314hd43f75c_0/info
+
+458752	/home/sinz/miniconda3/pkgs/conda-content-trust-0.3.2-py314hd43f75c_0
+
+1191936	/home/sinz/miniconda3/pkgs/libssh2-1.11.1-hfa2bbb0_0/share
+
+94208	/home/sinz/miniconda3/pkgs/libssh2-1.11.1-hfa2bbb0_0/include
+
+417792	/home/sinz/miniconda3/pkgs/libssh2-1.11.1-hfa2bbb0_0/lib
+
+131072	/home/sinz/miniconda3/pkgs/libssh2-1.11.1-hfa2bbb0_0/info
+
+1839104	/home/sinz/miniconda3/pkgs/libssh2-1.11.1-hfa2bbb0_0
+
+249856	/home/sinz/miniconda3/pkgs/libunistring-1.4.2-h8a6ccf4_0/include
+
+2236416	/home/sinz/miniconda3/pkgs/libunistring-1.4.2-h8a6ccf4_0/lib
+
+110592	/home/sinz/miniconda3/pkgs/libunistring-1.4.2-h8a6ccf4_0/info
+
+2600960	/home/sinz/miniconda3/pkgs/libunistring-1.4.2-h8a6ccf4_0
+
+307200	/home/sinz/miniconda3/pkgs/libmpdec-4.0.1-h27118de_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/libmpdec-4.0.1-h27118de_0/info
+
+397312	/home/sinz/miniconda3/pkgs/libmpdec-4.0.1-h27118de_0
+
+126976	/home/sinz/miniconda3/pkgs/annotated-types-0.6.0-py314hd43f75c_1/lib
+
+90112	/home/sinz/miniconda3/pkgs/annotated-types-0.6.0-py314hd43f75c_1/info
+
+221184	/home/sinz/miniconda3/pkgs/annotated-types-0.6.0-py314hd43f75c_1
+
+155648	/home/sinz/miniconda3/pkgs/typing-inspection-0.4.2-py314hd43f75c_0/lib
+
+118784	/home/sinz/miniconda3/pkgs/typing-inspection-0.4.2-py314hd43f75c_0/info
+
+278528	/home/sinz/miniconda3/pkgs/typing-inspection-0.4.2-py314hd43f75c_0
+
+278528	/home/sinz/miniconda3/pkgs/conda-anaconda-tos-0.2.2-py314hd43f75c_1/lib
+
+8192	/home/sinz/miniconda3/pkgs/conda-anaconda-tos-0.2.2-py314hd43f75c_1/bin
+
+69632	/home/sinz/miniconda3/pkgs/conda-anaconda-tos-0.2.2-py314hd43f75c_1/info
+
+360448	/home/sinz/miniconda3/pkgs/conda-anaconda-tos-0.2.2-py314hd43f75c_1
+
+679936	/home/sinz/miniconda3/pkgs/pydantic-settings-2.14.2-py314hd43f75c_0/lib
+
+483328	/home/sinz/miniconda3/pkgs/pydantic-settings-2.14.2-py314hd43f75c_0/info
+
+1167360	/home/sinz/miniconda3/pkgs/pydantic-settings-2.14.2-py314hd43f75c_0
+
+147456	/home/sinz/miniconda3/pkgs/pysocks-1.7.1-py314hd43f75c_1/lib
+
+65536	/home/sinz/miniconda3/pkgs/pysocks-1.7.1-py314hd43f75c_1/info
+
+217088	/home/sinz/miniconda3/pkgs/pysocks-1.7.1-py314hd43f75c_1
+
+540672	/home/sinz/miniconda3/pkgs/tomlkit-0.13.3-py314hd43f75c_0/lib
+
+4997120	/home/sinz/miniconda3/pkgs/tomlkit-0.13.3-py314hd43f75c_0/info
+
+5541888	/home/sinz/miniconda3/pkgs/tomlkit-0.13.3-py314hd43f75c_0
+
+1495040	/home/sinz/miniconda3/pkgs/ruamel.yaml-0.18.16-py314hd7af942_0/lib
+
+94208	/home/sinz/miniconda3/pkgs/ruamel.yaml-0.18.16-py314hd7af942_0/info
+
+1593344	/home/sinz/miniconda3/pkgs/ruamel.yaml-0.18.16-py314hd7af942_0
+
+417792	/home/sinz/miniconda3/pkgs/libgcc-15.2.0-hc18542e_8/share
+
+1622016	/home/sinz/miniconda3/pkgs/libgcc-15.2.0-hc18542e_8/lib
+
+307200	/home/sinz/miniconda3/pkgs/libgcc-15.2.0-hc18542e_8/info
+
+2351104	/home/sinz/miniconda3/pkgs/libgcc-15.2.0-hc18542e_8
+
+126976	/home/sinz/miniconda3/pkgs/readchar-4.2.2-py314hd43f75c_0/lib
+
+139264	/home/sinz/miniconda3/pkgs/readchar-4.2.2-py314hd43f75c_0/info
+
+270336	/home/sinz/miniconda3/pkgs/readchar-4.2.2-py314hd43f75c_0
+
+20480	/home/sinz/miniconda3/pkgs/libgettextpo-devel-0.25.1-h8121631_0/include
+
+4096	/home/sinz/miniconda3/pkgs/libgettextpo-devel-0.25.1-h8121631_0/lib
+
+274432	/home/sinz/miniconda3/pkgs/libgettextpo-devel-0.25.1-h8121631_0/info
+
+303104	/home/sinz/miniconda3/pkgs/libgettextpo-devel-0.25.1-h8121631_0
+
+204800	/home/sinz/miniconda3/pkgs/conda-package-streaming-0.13.0-py314hd43f75c_0/lib
+
+77824	/home/sinz/miniconda3/pkgs/conda-package-streaming-0.13.0-py314hd43f75c_0/info
+
+286720	/home/sinz/miniconda3/pkgs/conda-package-streaming-0.13.0-py314hd43f75c_0
+
+229376	/home/sinz/miniconda3/pkgs/yaml-cpp-0.9.0-hcd08bf0_1/include
+
+708608	/home/sinz/miniconda3/pkgs/yaml-cpp-0.9.0-hcd08bf0_1/lib
+
+106496	/home/sinz/miniconda3/pkgs/yaml-cpp-0.9.0-hcd08bf0_1/info
+
+1048576	/home/sinz/miniconda3/pkgs/yaml-cpp-0.9.0-hcd08bf0_1
+
+32768	/home/sinz/miniconda3/pkgs/nlohmann_json-3.11.2-h419075a_0/share
+
+1052672	/home/sinz/miniconda3/pkgs/nlohmann_json-3.11.2-h419075a_0/include
+
+81920	/home/sinz/miniconda3/pkgs/nlohmann_json-3.11.2-h419075a_0/info
+
+1171456	/home/sinz/miniconda3/pkgs/nlohmann_json-3.11.2-h419075a_0
+
+544768	/home/sinz/miniconda3/pkgs/unearth-0.18.2-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/unearth-0.18.2-py314hd43f75c_0/bin
+
+450560	/home/sinz/miniconda3/pkgs/unearth-0.18.2-py314hd43f75c_0/info
+
+1007616	/home/sinz/miniconda3/pkgs/unearth-0.18.2-py314hd43f75c_0
+
+10022912	/home/sinz/miniconda3/pkgs/setuptools-75.1.0-py38hd43f75c_0/lib
+
+405504	/home/sinz/miniconda3/pkgs/setuptools-75.1.0-py38hd43f75c_0/info
+
+10432512	/home/sinz/miniconda3/pkgs/setuptools-75.1.0-py38hd43f75c_0
+
+172032	/home/sinz/miniconda3/pkgs/frozendict-2.4.7-py314h27118de_0/lib
+
+172032	/home/sinz/miniconda3/pkgs/frozendict-2.4.7-py314h27118de_0/info
+
+348160	/home/sinz/miniconda3/pkgs/frozendict-2.4.7-py314h27118de_0
+
+204800	/home/sinz/miniconda3/pkgs/distro-1.9.0-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/distro-1.9.0-py314hd43f75c_0/bin
+
+94208	/home/sinz/miniconda3/pkgs/distro-1.9.0-py314hd43f75c_0/info
+
+311296	/home/sinz/miniconda3/pkgs/distro-1.9.0-py314hd43f75c_0
+
+987136	/home/sinz/miniconda3/pkgs/libmamba-2.3.2-h5c8e501_3/include
+
+6844416	/home/sinz/miniconda3/pkgs/libmamba-2.3.2-h5c8e501_3/lib
+
+712704	/home/sinz/miniconda3/pkgs/libmamba-2.3.2-h5c8e501_3/bin
+
+172032	/home/sinz/miniconda3/pkgs/libmamba-2.3.2-h5c8e501_3/info
+
+8720384	/home/sinz/miniconda3/pkgs/libmamba-2.3.2-h5c8e501_3
+
+495616	/home/sinz/miniconda3/pkgs/ruamel.yaml.clib-0.2.14-py314hd7af942_0/lib
+
+65536	/home/sinz/miniconda3/pkgs/ruamel.yaml.clib-0.2.14-py314hd7af942_0/info
+
+565248	/home/sinz/miniconda3/pkgs/ruamel.yaml.clib-0.2.14-py314hd7af942_0
+
+667648	/home/sinz/miniconda3/pkgs/requests-2.34.2-py314hd43f75c_0/lib
+
+499712	/home/sinz/miniconda3/pkgs/requests-2.34.2-py314hd43f75c_0/info
+
+1171456	/home/sinz/miniconda3/pkgs/requests-2.34.2-py314hd43f75c_0
+
+286720	/home/sinz/miniconda3/pkgs/libev-4.33-hfd63f10_1/share
+
+61440	/home/sinz/miniconda3/pkgs/libev-4.33-hfd63f10_1/include
+
+77824	/home/sinz/miniconda3/pkgs/libev-4.33-hfd63f10_1/lib
+
+65536	/home/sinz/miniconda3/pkgs/libev-4.33-hfd63f10_1/info
+
+495616	/home/sinz/miniconda3/pkgs/libev-4.33-hfd63f10_1
+
+1495040	/home/sinz/miniconda3/pkgs/boltons-25.0.0-py314hd43f75c_0/lib
+
+1011712	/home/sinz/miniconda3/pkgs/boltons-25.0.0-py314hd43f75c_0/info
+
+2510848	/home/sinz/miniconda3/pkgs/boltons-25.0.0-py314hd43f75c_0
+
+1474560	/home/sinz/miniconda3/pkgs/jinja2-3.1.6-py314hd43f75c_0/lib
+
+462848	/home/sinz/miniconda3/pkgs/jinja2-3.1.6-py314hd43f75c_0/info
+
+1941504	/home/sinz/miniconda3/pkgs/jinja2-3.1.6-py314hd43f75c_0
+
+278528	/home/sinz/miniconda3/pkgs/jeepney-0.7.1-pyhd3eb1b0_0/site-packages
+
+86016	/home/sinz/miniconda3/pkgs/jeepney-0.7.1-pyhd3eb1b0_0/info
+
+368640	/home/sinz/miniconda3/pkgs/jeepney-0.7.1-pyhd3eb1b0_0
+
+1052672	/home/sinz/miniconda3/pkgs/python-installer-1.0.0-pyhd3eb1b0_0/site-packages
+
+86016	/home/sinz/miniconda3/pkgs/python-installer-1.0.0-pyhd3eb1b0_0/info
+
+1142784	/home/sinz/miniconda3/pkgs/python-installer-1.0.0-pyhd3eb1b0_0
+
+2670592	/home/sinz/miniconda3/pkgs/libmambapy-2.3.2-py314h8125cf1_3/lib
+
+155648	/home/sinz/miniconda3/pkgs/libmambapy-2.3.2-py314h8125cf1_3/info
+
+2830336	/home/sinz/miniconda3/pkgs/libmambapy-2.3.2-py314h8125cf1_3
+
+139264	/home/sinz/miniconda3/pkgs/pybind11-abi-5-hd3eb1b0_0/info
+
+143360	/home/sinz/miniconda3/pkgs/pybind11-abi-5-hd3eb1b0_0
+
+413696	/home/sinz/miniconda3/pkgs/msgpack-python-1.2.1-py314h5b11e9f_0/lib
+
+172032	/home/sinz/miniconda3/pkgs/msgpack-python-1.2.1-py314h5b11e9f_0/info
+
+589824	/home/sinz/miniconda3/pkgs/msgpack-python-1.2.1-py314h5b11e9f_0
+
+319488	/home/sinz/miniconda3/pkgs/h11-0.16.0-py314hd43f75c_1/lib
+
+77824	/home/sinz/miniconda3/pkgs/h11-0.16.0-py314hd43f75c_1/info
+
+401408	/home/sinz/miniconda3/pkgs/h11-0.16.0-py314hd43f75c_1
+
+614400	/home/sinz/miniconda3/pkgs/fmt-12.1.0-h8e5a627_0/include
+
+266240	/home/sinz/miniconda3/pkgs/fmt-12.1.0-h8e5a627_0/lib
+
+90112	/home/sinz/miniconda3/pkgs/fmt-12.1.0-h8e5a627_0/info
+
+974848	/home/sinz/miniconda3/pkgs/fmt-12.1.0-h8e5a627_0
+
+7020544	/home/sinz/miniconda3/pkgs/pip-26.1.2-pyh0d26453_0/site-packages
+
+212992	/home/sinz/miniconda3/pkgs/pip-26.1.2-pyh0d26453_0/info
+
+7237632	/home/sinz/miniconda3/pkgs/pip-26.1.2-pyh0d26453_0
+
+335872	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0/share
+
+208896	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0/include
+
+933888	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0/lib
+
+495616	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0/bin
+
+143360	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0/info
+
+2121728	/home/sinz/miniconda3/pkgs/libsolv-0.7.39-h92a9403_0
+
+159744	/home/sinz/miniconda3/pkgs/secretstorage-3.5.0-py314hafdef7f_0/lib
+
+77824	/home/sinz/miniconda3/pkgs/secretstorage-3.5.0-py314hafdef7f_0/info
+
+241664	/home/sinz/miniconda3/pkgs/secretstorage-3.5.0-py314hafdef7f_0
+
+20480	/home/sinz/miniconda3/pkgs/xorg-libxdmcp-1.1.5-hf66535e_0/include
+
+86016	/home/sinz/miniconda3/pkgs/xorg-libxdmcp-1.1.5-hf66535e_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/xorg-libxdmcp-1.1.5-hf66535e_0/info
+
+196608	/home/sinz/miniconda3/pkgs/xorg-libxdmcp-1.1.5-hf66535e_0
+
+360448	/home/sinz/miniconda3/pkgs/pyjwt-2.13.0-py314hd43f75c_0/lib
+
+430080	/home/sinz/miniconda3/pkgs/pyjwt-2.13.0-py314hd43f75c_0/info
+
+794624	/home/sinz/miniconda3/pkgs/pyjwt-2.13.0-py314hd43f75c_0
+
+57344	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0/share
+
+225280	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0/include
+
+2297856	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0/lib
+
+249856	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0/bin
+
+90112	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0/info
+
+2924544	/home/sinz/miniconda3/pkgs/zstd-1.5.7-hc8aa508_0
+
+24576	/home/sinz/miniconda3/pkgs/cpp-expected-1.1.0-hb8fdbf2_0/share
+
+102400	/home/sinz/miniconda3/pkgs/cpp-expected-1.1.0-hb8fdbf2_0/include
+
+745472	/home/sinz/miniconda3/pkgs/cpp-expected-1.1.0-hb8fdbf2_0/info
+
+876544	/home/sinz/miniconda3/pkgs/cpp-expected-1.1.0-hb8fdbf2_0
+
+241664	/home/sinz/miniconda3/pkgs/pycosat-0.6.6-py314h998d150_2/lib
+
+397312	/home/sinz/miniconda3/pkgs/pycosat-0.6.6-py314h998d150_2/info
+
+643072	/home/sinz/miniconda3/pkgs/pycosat-0.6.6-py314h998d150_2
+
+1421312	/home/sinz/miniconda3/pkgs/readline-8.3-h886d1d0_0/share
+
+90112	/home/sinz/miniconda3/pkgs/readline-8.3-h886d1d0_0/include
+
+1523712	/home/sinz/miniconda3/pkgs/readline-8.3-h886d1d0_0/lib
+
+131072	/home/sinz/miniconda3/pkgs/readline-8.3-h886d1d0_0/info
+
+3170304	/home/sinz/miniconda3/pkgs/readline-8.3-h886d1d0_0
+
+3158016	/home/sinz/miniconda3/pkgs/xorg-xorgproto-2024.1-h27118de_2/share
+
+1462272	/home/sinz/miniconda3/pkgs/xorg-xorgproto-2024.1-h27118de_2/include
+
+483328	/home/sinz/miniconda3/pkgs/xorg-xorgproto-2024.1-h27118de_2/info
+
+5107712	/home/sinz/miniconda3/pkgs/xorg-xorgproto-2024.1-h27118de_2
+
+4702208	/home/sinz/miniconda3/pkgs/pydantic-2.13.4-py314hd43f75c_0/lib
+
+2797568	/home/sinz/miniconda3/pkgs/pydantic-2.13.4-py314hd43f75c_0/info
+
+7503872	/home/sinz/miniconda3/pkgs/pydantic-2.13.4-py314hd43f75c_0
+
+65536	/home/sinz/miniconda3/pkgs/python_abi-3.14-4_cp314/info
+
+69632	/home/sinz/miniconda3/pkgs/python_abi-3.14-4_cp314
+
+8298496	/home/sinz/miniconda3/pkgs/cryptography-49.0.0-py314h29eaca7_0/lib
+
+2764800	/home/sinz/miniconda3/pkgs/cryptography-49.0.0-py314h29eaca7_0/info
+
+11067392	/home/sinz/miniconda3/pkgs/cryptography-49.0.0-py314h29eaca7_0
+
+5062656	/home/sinz/miniconda3/pkgs/pydantic-core-2.46.4-py314hef68074_0/lib
+
+2777088	/home/sinz/miniconda3/pkgs/pydantic-core-2.46.4-py314hef68074_0/info
+
+7843840	/home/sinz/miniconda3/pkgs/pydantic-core-2.46.4-py314hef68074_0
+
+126976	/home/sinz/miniconda3/pkgs/mdurl-0.1.2-py314hd43f75c_0/lib
+
+139264	/home/sinz/miniconda3/pkgs/mdurl-0.1.2-py314hd43f75c_0/info
+
+270336	/home/sinz/miniconda3/pkgs/mdurl-0.1.2-py314hd43f75c_0
+
+241664	/home/sinz/miniconda3/pkgs/pluggy-1.6.0-py314hd43f75c_0/lib
+
+77824	/home/sinz/miniconda3/pkgs/pluggy-1.6.0-py314hd43f75c_0/info
+
+323584	/home/sinz/miniconda3/pkgs/pluggy-1.6.0-py314hd43f75c_0
+
+204800	/home/sinz/miniconda3/pkgs/semver-3.0.4-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/semver-3.0.4-py314hd43f75c_0/bin
+
+172032	/home/sinz/miniconda3/pkgs/semver-3.0.4-py314hd43f75c_0/info
+
+389120	/home/sinz/miniconda3/pkgs/semver-3.0.4-py314hd43f75c_0
+
+10907648	/home/sinz/miniconda3/pkgs/pip-24.2-py38hd43f75c_0/lib
+
+12288	/home/sinz/miniconda3/pkgs/pip-24.2-py38hd43f75c_0/bin
+
+352256	/home/sinz/miniconda3/pkgs/pip-24.2-py38hd43f75c_0/info
+
+11276288	/home/sinz/miniconda3/pkgs/pip-24.2-py38hd43f75c_0
+
+1216512	/home/sinz/miniconda3/pkgs/urllib3-2.7.0-py314hd43f75c_0/lib
+
+995328	/home/sinz/miniconda3/pkgs/urllib3-2.7.0-py314hd43f75c_0/info
+
+2215936	/home/sinz/miniconda3/pkgs/urllib3-2.7.0-py314hd43f75c_0
+
+946176	/home/sinz/miniconda3/pkgs/markdown-it-py-4.0.0-py314hd43f75c_2/lib
+
+8192	/home/sinz/miniconda3/pkgs/markdown-it-py-4.0.0-py314hd43f75c_2/bin
+
+1003520	/home/sinz/miniconda3/pkgs/markdown-it-py-4.0.0-py314hd43f75c_2/info
+
+1961984	/home/sinz/miniconda3/pkgs/markdown-it-py-4.0.0-py314hd43f75c_2
+
+139264	/home/sinz/miniconda3/pkgs/shellingham-1.5.4-py314hd43f75c_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/shellingham-1.5.4-py314hd43f75c_0/info
+
+229376	/home/sinz/miniconda3/pkgs/shellingham-1.5.4-py314hd43f75c_0
+
+401408	/home/sinz/miniconda3/pkgs/typing_extensions-4.15.0-py314hd43f75c_0/lib
+
+73728	/home/sinz/miniconda3/pkgs/typing_extensions-4.15.0-py314hd43f75c_0/info
+
+479232	/home/sinz/miniconda3/pkgs/typing_extensions-4.15.0-py314hd43f75c_0
+
+77824	/home/sinz/miniconda3/pkgs/annotated-doc-0.0.4-py314hd43f75c_0/lib
+
+86016	/home/sinz/miniconda3/pkgs/annotated-doc-0.0.4-py314hd43f75c_0/info
+
+167936	/home/sinz/miniconda3/pkgs/annotated-doc-0.0.4-py314hd43f75c_0
+
+8192	/home/sinz/miniconda3/pkgs/ld_impl_linux-aarch64-2.44-h97084ae_3/aarch64-conda-linux-gnu
+
+4145152	/home/sinz/miniconda3/pkgs/ld_impl_linux-aarch64-2.44-h97084ae_3/bin
+
+278528	/home/sinz/miniconda3/pkgs/ld_impl_linux-aarch64-2.44-h97084ae_3/info
+
+4435968	/home/sinz/miniconda3/pkgs/ld_impl_linux-aarch64-2.44-h97084ae_3
+
+53248	/home/sinz/miniconda3/pkgs/reproc-cpp-14.2.7-h301ae1c_0/include
+
+114688	/home/sinz/miniconda3/pkgs/reproc-cpp-14.2.7-h301ae1c_0/lib
+
+172032	/home/sinz/miniconda3/pkgs/reproc-cpp-14.2.7-h301ae1c_0/info
+
+344064	/home/sinz/miniconda3/pkgs/reproc-cpp-14.2.7-h301ae1c_0
+
+221184	/home/sinz/miniconda3/pkgs/python-dotenv-1.2.1-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/python-dotenv-1.2.1-py314hd43f75c_0/bin
+
+172032	/home/sinz/miniconda3/pkgs/python-dotenv-1.2.1-py314hd43f75c_0/info
+
+405504	/home/sinz/miniconda3/pkgs/python-dotenv-1.2.1-py314hd43f75c_0
+
+503808	/home/sinz/miniconda3/pkgs/libxml2-2.14.6-hfdc530d_1/include
+
+1544192	/home/sinz/miniconda3/pkgs/libxml2-2.14.6-hfdc530d_1/lib
+
+245760	/home/sinz/miniconda3/pkgs/libxml2-2.14.6-hfdc530d_1/bin
+
+106496	/home/sinz/miniconda3/pkgs/libxml2-2.14.6-hfdc530d_1/info
+
+2404352	/home/sinz/miniconda3/pkgs/libxml2-2.14.6-hfdc530d_1
+
+684032	/home/sinz/miniconda3/pkgs/archspec-0.2.6-py314hd43f75c_0/lib
+
+8192	/home/sinz/miniconda3/pkgs/archspec-0.2.6-py314hd43f75c_0/bin
+
+114688	/home/sinz/miniconda3/pkgs/archspec-0.2.6-py314hd43f75c_0/info
+
+811008	/home/sinz/miniconda3/pkgs/archspec-0.2.6-py314hd43f75c_0
+
+208896	/home/sinz/miniconda3/pkgs/truststore-0.10.4-py314hd43f75c_0/lib
+
+135168	/home/sinz/miniconda3/pkgs/truststore-0.10.4-py314hd43f75c_0/info
+
+348160	/home/sinz/miniconda3/pkgs/truststore-0.10.4-py314hd43f75c_0
+
+32399360	/home/sinz/miniconda3/pkgs/py-rattler-0.25.0-py314h29eaca7_0/lib
+
+6213632	/home/sinz/miniconda3/pkgs/py-rattler-0.25.0-py314h29eaca7_0/info
+
+38617088	/home/sinz/miniconda3/pkgs/py-rattler-0.25.0-py314h29eaca7_0
+
+1018138624	/home/sinz/miniconda3/pkgs
+
+69632	/var/cache/ldconfig
+
+4096	/var/cache/cups/rss
+
+20480	/var/cache/cups
+
+77824	/var/cache/kylin-daq
+
+73359360	/var/cache/apt/archives
+
+147968000	/var/cache/apt
+
+4096	/var/cache/adduser
+
+8192	/var/cache/lightdm/dmrc
+
+12288	/var/cache/lightdm
+
+4096	/var/cache/private
+
+1462272	/var/cache/fontconfig
+
+4096	/var/cache/debconf/tmp.ci
+
+4165632	/var/cache/debconf
+
+36864	/var/cache/dictionaries-common
+
+153825280	/var/cache
+
+24576	/var/lib/docker/overlay2/metacopy-check1606868791
+
+24576	/var/lib/docker/overlay2/metacopy-check2117106570
+
+24576	/var/lib/docker/overlay2/metacopy-check2068225301
+
+110329856	/var/lib/docker/overlay2/1af186d3307fbcfffeb6838f7835bb823b9b789eee57c34b284600744bfbb7b1
+
+24576	/var/lib/docker/overlay2/metacopy-check1155118855
+
+24576	/var/lib/docker/overlay2/metacopy-check1642516274
+
+24576	/var/lib/docker/overlay2/metacopy-check1530372016
+
+24576	/var/lib/docker/overlay2/metacopy-check1906921855
+
+24576	/var/lib/docker/overlay2/metacopy-check2119189953
+
+24576	/var/lib/docker/overlay2/metacopy-check4105320413
+
+24576	/var/lib/docker/overlay2/metacopy-check3617646176
+
+40960	/var/lib/docker/overlay2/abe8334d782fef84ab7ed71265593a815bd92fbb98f79f194b65884027e06952-init
+
+24576	/var/lib/docker/overlay2/metacopy-check1756817353
+
+7860224	/var/lib/docker/overlay2/fcabc5faf3c272d0675e6288d7be629aae72a5da8d9a35d87c95b3b4f1968774
+
+24576	/var/lib/docker/overlay2/metacopy-check649079804
+
+24576	/var/lib/docker/overlay2/bdc890ba1aa6c5af38fe2c1e262de11194574cb251050bf4de8c3ac11b94fc7d
+
+24576	/var/lib/docker/overlay2/metacopy-check1131625272
+
+24576	/var/lib/docker/overlay2/metacopy-check4137484509
+
+783450112	/var/lib/docker/overlay2/e39c72a51653db6347532fa2f11c20136d3a6c3ecd1c85545ae021dbeb0780f3
+
+24576	/var/lib/docker/overlay2/metacopy-check3175377289
+
+28672	/var/lib/docker/overlay2/79975d9934008c40b63850647919ca3183ae1cb741cbb7bcc8c58689c346d02c
+
+24576	/var/lib/docker/overlay2/metacopy-check1647804759
+
+24576	/var/lib/docker/overlay2/metacopy-check2728876411
+
+28672	/var/lib/docker/overlay2/990ba78616ddbdca1373b6c434b651561d66473f41e7e25de813b368bce6d609
+
+24576	/var/lib/docker/overlay2/metacopy-check3259085154
+
+102400	/var/lib/docker/overlay2/abe8334d782fef84ab7ed71265593a815bd92fbb98f79f194b65884027e06952
+
+31346688	/var/lib/docker/overlay2/7c7f55703e47cf98090e3578fda4d401e8b0b2924d739efeaab51077fe08872d
+
+131059712	/var/lib/docker/overlay2/b7c53c3751cd503042ae8fa14d2608739d428460f58491fec6db3eb2aba37af1
+
+45056	/var/lib/docker/overlay2/1da8aa5229c687fdd19fc2d04fc7e8240381115fb3e643c8b4ca6517aba70257
+
+57344	/var/lib/docker/overlay2/6280dc5dfc77bc9b47020649751419a5a6c71a7dd6122fb7124d1a083da8e197
+
+24576	/var/lib/docker/overlay2/metacopy-check1958051404
+
+24576	/var/lib/docker/overlay2/metacopy-check2230650117
+
+53248	/var/lib/docker/overlay2/l
+
+24576	/var/lib/docker/overlay2/metacopy-check452833572
+
+24576	/var/lib/docker/overlay2/metacopy-check3385537283
+
+24576	/var/lib/docker/overlay2/metacopy-check4271499342
+
+24576	/var/lib/docker/overlay2/metacopy-check2724404793
+
+24576	/var/lib/docker/overlay2/metacopy-check4182170605
+
+1065046016	/var/lib/docker/overlay2
+
+147456	/var/lib/docker/containerd/daemon
+
+151552	/var/lib/docker/containerd
+
+4096	/var/lib/docker/runtimes
+
+4096	/var/lib/docker/plugins/tmp
+
+8192	/var/lib/docker/plugins/storage
+
+16384	/var/lib/docker/plugins
+
+4096	/var/lib/docker/swarm
+
+4096	/var/lib/docker/tmp/moby-detect-rro762195089
+
+8192	/var/lib/docker/tmp
+
+28672	/var/lib/docker/volumes
+
+4096	/var/lib/docker/buildkit/executor
+
+8192	/var/lib/docker/buildkit/content
+
+114688	/var/lib/docker/buildkit
+
+94208	/var/lib/docker/containers/72c6031b5d112211b83e1430890718bb897eb77b0c00c6718c452a3da4c647c4
+
+98304	/var/lib/docker/containers
+
+1458176	/var/lib/docker/image/overlay2
+
+1462272	/var/lib/docker/image
+
+53248	/var/lib/docker/network/files
+
+57344	/var/lib/docker/network
+
+1066999808	/var/lib/docker
+
+999424	/home/sinz/meeting-app/data/mobile/1f8dee09ccc94ad28d13ca982b676ad9
+
+52977664	/home/sinz/meeting-app/data/mobile/groups
+
+63733760	/home/sinz/meeting-app/data/mobile/51aff4cacddd4062bbbf5d0ac2185a65
+
+118132736	/home/sinz/meeting-app/data/mobile
+
+118296576	/home/sinz/meeting-app/data
+
+299008	/var/backups/rk3588-meeting/before-1.3.1
+
+147456	/var/backups/rk3588-meeting/before-1.3.0
+
+45056	/var/backups/rk3588-meeting/before-1.2.0
+
+20480	/var/backups/rk3588-meeting/before-1.3.2
+
+520192	/var/backups/rk3588-meeting
+

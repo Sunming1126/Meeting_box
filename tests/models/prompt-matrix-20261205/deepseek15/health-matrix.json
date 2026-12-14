@@ -1,0 +1,8 @@
+{
+  "status": "ready",
+  "model": "deepseek-r1-distill-qwen-1.5b",
+  "backend": "RKLLM NPU",
+  "context": 4096,
+  "busy": false,
+  "last_metrics": {}
+}

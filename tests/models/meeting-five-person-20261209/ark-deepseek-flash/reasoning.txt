@@ -1,0 +1,305 @@
+We need answer only meeting minutes markdown. Need carefully parse Chinese transcript. Meeting date 2026-12-09 Wednesday. Need title, summary, main discussion, confirmed decisions, todos table, proposals/open issues. Must only facts. Need exact relative dates converted? "明天下午五点前": meeting date Dec 9 -> Dec 10 17:00. But instructions: only if meeting date given can convert relative dates; conversion preserve original expression. Chinese output perhaps "2026-12-10 17:00前（原文：明天下午五点前）" or "12月10日下午五点前（明天下午五点前）". "本周五中午十二点前": Week meeting Wed Dec 9 2026. 2026-12-11 is Friday. So Dec 11 12:00. "12月11日下班前" exact. "12月10日下班前". Could use dates explicit, maybe with original? The guideline says "换算后保留原表述". So in table: "2026-12-10 17:00前（明天下午五点前）" maybe concise. Need ensure if meeting date in Asia/Shanghai, exact weekday 2026-12-09 Wednesday? Let's verify. 2026 Dec 9 is Wednesday likely. The prompt says. We can trust. "本周五" = Dec 11. We can write 2026-12-11 12:00前（本周五中午十二点前）. "12月11日下班前" leave because explicit no time exact; 截止 date? 12月11日下班前. "12月10日下班前". Assignment: 吴桐? decisions. Let's parse.
+
+Attendees: 吴桐, 宋启, 何静, 郑远, 孟然. No need attendees section. Title specific: "离线会议助手内部试点验证会议". Summary: purpose discuss next validation, internal 12-person pilot only no external release, public launch date undecided; tasks.
+
+Main discussion:
+- Product context: offline meeting assistant: phone records/local transcription, connects LAN box for summary; without box at least preserve recording and text.
+- target users R&D teams/project managers care about owner/deadline accuracy; summary aesthetics less.
+- UI flow homepage, list, detail complete; editable recognized text, star, personal notes separate from shared transcript, joining room doesn't auto share.
+- Transcription segmented; continuous speech waits pause, real-time streaming evaluation; not claimed real-time.
+- Testing: short recordings okay; >40 min untested; lock screen reopening subtitle list occasionally not scroll latest, recording file remains. Stability risk; summarization mistakes examples (recommendation as decision, fabricated owner). Internal pilot 12, no external. Proposed dates 12/14 external trial, 12/16 launch not adopted / not in release plan. Public launch date undecided. Customer communication no concrete date.
+- 12-person pilot; Song coordinates test but not recruit; list unclear, Meng to collect list by tomorrow 5; Song test plan by Fri noon includes long recordings, disconnect/reconnect, lock screen recovery.
+- Zheng fix duplicate subtitles after reconnect by Dec 11 end of day; model optimization ongoing no commitment completion time. He Jing pilot instructions/feedback entry by Dec 10 EOD, not include model optimization.
+- Device: proposal buy 3 phones, 6000 yuan, budget not approved, not decide quantity, clarify available borrowed devices. Not assigned who coordinates borrowing.
+- Cloud recognition as evaluation option only, no authorization upload recordings, not product switch; Meng can find anonymized material if later comparison, not ready. No upload.
+- Next review date not set; wait Friday materials complete then schedule.
+
+Confirmed decisions:
+1. Next phase internal pilot 12 people, no external release. Public launch date not set; wait stability and summary fact-checking results.
+2. Proposed dates 12/14 external trial and 12/16 public launch not included in release plan (is this "已确认决议" or just not adopted). Can list under decisions: "当前不将12月14日外部试用、12月16日公开上线写入发布计划；公开上线日期待后续评估". Important.
+3. Pilot testing scope? 宋启负责测试方案 focus long, offline reconnect, lockscreen. This is task, and assignment accepted. "宋启：内部试点我可以协调测试，但我不负责招募..." Then 吴桐 assigns. It's accepted? For tasks: "孟然负责收集名单... 孟然：名单这项我接。" "宋启负责测试方案..." Song earlier said can coordinate testing, not recruitment; no explicit "接" after assigned? likely accepted via "好的"? Need include task. It's explicitly assigned by Wu; yes.
+4. Tasks:
+- 孟然 collect 12-person internal pilot list, by tomorrow 5pm (Dec 10 17:00), if insufficient report early, no random filling.
+- 宋启 submit test plan by this Friday noon (Dec 11 12:00), covering long recordings, disconnected reconnect, lockscreen recovery.
+- 郑远 fix reconnect duplicate subtitle issue, submit patch by Dec 11 EOD.
+- 郑远 continue investigating summary model optimization, no committed completion date.
+- 何静 create pilot instructions and issue feedback entry, by Dec 10 EOD; not include model optimization.
+- 吴桐? clarify available borrowed devices? Who? "先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。" No assigned person. Could be overall unassigned task, or list under todo with 未明确. But task is "弄清可借设备情况", no explicit responsible. It is an agreed next step? Wu says "今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。" Yes task but owner uncertain. In table, owner "未明确". Deadline none.
+- 孟然? "我会告诉客户目前还在内部验证，不给具体上线承诺." This is a task/commitment. Need include? It is explicitly accepted. Yes, task: 向客户说明仍处内部验证、不承诺具体上线时间; owner 孟然; deadline 未明确. It may be important. Need include.
+- Next review scheduling? "先看周五材料是否齐全，再约时间" Could be task maybe 吴桐? It isn't explicit responsible. He said; no owner. Is it a to-do? Maybe "待周五材料齐全后再约下次评审，负责人未明确." Could include in 待办? Or open issue because no date. Important. "下次评审时间确定了吗？吴桐：还没有，先看周五材料是否齐全，再约时间。" This is not a concrete task? It's a plan to schedule after Friday. Could list in proposals/unresolved: next review timing pending Friday materials, date not set. Maybe not todo.
+- Test equipment borrowing: clarify availability no owner; budget decision pending. Put unresolved.
+- Cloud recognition evaluation: pending, no upload; Meng may find deidentified material if later comparison, but not currently. Could list as proposal/open.
+- Purchase 3 phones 6000 proposal; budget not approved, quantity undecided.
+- Who coordinates borrowing not set.
+- Summary model optimization ongoing no completion time.
+- Long 40+ min recordings not tested, subtitle scroll bug? Zheng fixes duplicate reconnect, not lock-screen scroll position? Important: lock screen list not scroll to latest position. Who fixes? No assignment. Could be unresolved. Wait Song mentions issue. 郑远 mentions different fix: reconnect duplicate display. No one assigned lockscreen scroll issue. Need include as risk/open issue. In main discussion.
+- Streaming transcription evaluation pending, not real-time claim.
+- UI pages done; personal notes separate.
+- Product requirement without box saves recordings/text, need mention in main background.
+- Customer pressure: no commitments. Good.
+
+Need distinguish completion:
+- "现在首页、会议列表和详情页已经打通。用户可以修改..." completed, ongoing? "已经打通" means UI completed, features deployed? "能修改", yes completed.
+- Short recording test normal (completed). 40 min+ not tested complete.
+- Lock screen subtitle list scroll issue remains; recording persists.
+- Reconnect duplicate issue being fixed by Zheng.
+- Summary model optimization under investigation.
+- 12-person internal pilot planned not executed; list not collected.
+- Test plan not submitted.
+
+Need title maybe "# 离线会议助手内部试点验证会议纪要". Summary short 1 paragraph.
+
+Need format exactly:
+## 会议摘要
+...
+## 主要讨论内容
+Could use bullets with categories. Need distinguish completed, ongoing, unverified. Maybe subheadings "项目背景与范围", "当前进展", "风险与未验证项", but instructions say by topic. We can structure bullets with markers.
+
+Important avoid adding external knowledge. No recommendations. Need mention "会议最多半小时"? Not relevant. Meeting purpose and outcomes. Ignore AC/coffee.
+
+Let's deeply parse exact transcript for all assigned tasks and decisions.
+
+Transcript sequence:
+吴桐: all here? Today main discuss how to validate meeting assistant next, half hour. 11 customer call.
+宋: AC.
+何: coffee.
+郑: not mine, hot water. Yesterday troubleshooting recording interruption.
+吴: project. Offline meeting assistant: phone recording/local transcription, connect LAN box generate summary. Without box, at least complete save recording and text.
+孟: target users first batch R&D and PM; care owners deadlines accurate, summary beauty not essential.
+何: homepage/list/detail connected. Users can edit recognized text, star, personal notes. Notes and shared transcript separate; joining room not automatically public.
+郑: transcription segmented. Continuous speech wait pause confirm captions, true real-time version evaluating. Don't claim real-time.
+宋: yesterday short recording test normal, >40 min not fully tested. Lock screen reopen, subtitle list occasionally not scroll latest, recording file present.
+孟: if only list position, can next Monday Dec 14 external trial? Customer pushed twice.
+郑: not recommend direct customer. Short transcripts summary doesn't mean long meetings reliable. Past suggestion as decision, adding names to tasks w/o owner.
+何: originally 12/16 external launch, leave two days for interface. But interface not biggest risk.
+吴: these dates don't write release plan. Today decide one thing: next phase internal pilot 12, not external. Public launch date not set today, wait stability and summary fact-checking results. 
+孟: understood; 14th just suggestion, not promised customer. Will tell customer internal validation, no specific launch commitment.
+宋: internal pilot can coordinate testing, but not responsible recruiting all 12. List absent, who collect need clarify.
+吴: Meng collect list, tomorrow 5pm send everyone. Song test plan, Fri noon submit, focus long recording, disconnect/reconnect, lock screen recovery.
+孟: accept list. If not enough mention early; won't randomly pull people.
+郑: responsible fix reconnect occasionally duplicate subtitle, submit fix package Dec 11 EOD. Summary model optimization continue investigation, no completion time.
+何: add pilot instructions and feedback entry by Dec 10 EOD. Don't include model optimization completion in scope.
+宋: test devices. Someone suggested 3 phones, 6000. Checked: borrowing existing devices can test part, but available quantity unknown.
+吴: 6000 procurement suggestion only, budget not approved. Today no purchase quantity, first clarify borrowed devices. Who coordinates borrowing not set.
+郑: cloud recognition as backup? Accuracy comparison. Just eval idea, not product switch.
+孟: if later comparison can find deidentified material, not ready.
+吴: record as pending eval, no launch, no authorization upload any meeting recordings. Today internal pilot. Other questions after test results.
+宋: next review time? 
+吴: not set, wait Friday materials complete then schedule.
+End.
+
+Important "会议助手" maybe same product.
+
+Potential issue: "明天下午五点前" meeting date Dec 9, so tomorrow Dec 10. "本周五中午十二点前" Friday Dec 11. "12月10日下班前" exact. "12月11日下班前". Good.
+
+Need table for 待办事项. Could include 6-7 rows. Ensure each row only one concrete task. Separate tasks for 郑远 perhaps two rows:
+- 修复重连后字幕偶发重复显示问题，提交修复包，12/11 EOD.
+- 继续调查总结模型优化，不承诺完成时间, deadline "未明确". Is this a "task"? It's explicitly "我负责...继续调查" yes.
+- 孟然 collect list. Does "发给大家" included same task.
+- 宋启 submit testing plan. Include test coverage as part of task maybe concise.
+- 何静 produce pilot instructions and feedback entrance; same task.
+- 孟然 inform client. Add.
+- Clarify available borrowed devices? Owner not clear, deadline unclear. Is it a "待办事项" from meeting? Yes "先把可借设备情况弄清楚" but no owner. The rule allows owner未明确. It is an agreed next action? It says today not decide purchase, clarify availability. Could include.
+- Schedule next review after Friday materials? Could include? Not directly assigned, but "先看周五材料是否齐全，再约时间." Might be a task for meeting organizer, not named. Could put under 未决问题 instead to avoid adding task. But "待办事项" includes "明确需要后续执行的具体工作." This is scheduling, but responsible unspecified. Could be "视周五材料是否齐全，再约下次评审时间" as unresolved rather than todo. Maybe both? Need avoid duplication. The instructionssay separate sections; open issue not arranged. The next review is unresolved. Put under 提议与未决问题.
+
+Potential task "不得上传会议录音 to cloud" is a restriction, not a todo. Mention in decisions/open. "云识别待评估，未授权上传任何会议录音." Include as confirmed limitation. It wasn't necessarily a formal decision? Wu says "这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进..." That's a confirmed decision/limitation. Yes.
+
+"无盒时至少要能把录音和文字完整保存下来" Is this a requirement, likely existing product scope. No decision explicitly but background. Put main discussion.
+
+"外部客户催" no release. "12/14, 12/16 dates not write into release plan" confirmed. Good.
+
+"只内部试点，不对外发布" confirmed. "公开上线日期待稳定性和总结事实核对结果出来以后再讨论." As decision.
+
+"内部试点12人" but if名单不足? Meng says if not enough early. Still target 12.
+
+"宋启负责测试方案...重点覆盖长录音、断网重连和锁屏恢复." Good.
+
+"宋启内部试点我可以协调测试，但不负责招募全部12个人" maybe a limit in tasks. In table on 宋启 test plan, don't imply recruiting; maybe under confirmed decisions "试点测试由宋启协调，但不负责招募；名单由孟然收集." That's useful. But table tasks enough. Could mention under decisions to preserve scope. Hmm.
+
+"何静: pilot instructions and feedback entry. Don't write model optimization completion in my delivery." Important limitation. Put scope note either in row or decisions. Row task "试点说明和问题反馈入口，不含总结模型优化完成" maybe concise.
+
+"summary model optimization" is ongoing. "not commit completion time." Need preserve in main and task.
+
+"long recordings >40 minutes not tested" is current risk. Keep.
+
+"锁屏后字幕列表偶滚不到最新，录音文件还在." Could be bug not being fixed? Zheng's assigned fix is reconnect duplicate display, not this. Need note as unresolved. Maybe no owner. Put in unresolved: 锁屏恢复后字幕列表偶尔未滚到最新位置，录音文件仍在；尚未指定修复负责人/时间. This is important.
+
+"断网重连和锁屏恢复" are test plan coverage, not necessarily fixes. Good.
+
+"真·实时 streaming transcription evaluating; not claim in product intro." Could be "ongoing evaluation, no confirmed release." Put main discussion and unresolved. The decision to not claim real-time maybe implicit. Is it confirmed? Zheng says "不能在产品介绍里直接写成..." likely agreed. Could list as restriction under decisions "产品介绍不得表述为实时逐字识别，当前仍是分段输出，流式版本在评估." Was anyone object? No. It is a constraint. But "已确认决议" should only explicit decisions. It is a warning/agreed factual constraint. We can include maybe under main discussion not decision. Need avoid overstate.
+
+"UI not biggest risk" subjective. Main discussion.
+
+"if only list position issue could we launch Monday?" not accepted. Note rejected.
+
+"customer told internal validation no specific commitment" accepted. Add task, maybe decision? It is a commitment by Meng. In todo.
+
+"6000 budget not approved. no decision quantity. clarify availability. who coordinate not set." Good.
+
+"Cloud as evaluation idea only. no product switch. no upload. Meng can find deidentified material if later comparison, not ready." Put proposals/open: "云端识别对照评测：仅作为备选评测思路，未安排上线，未授权上传任何会议录音；是否开展、时间和材料未定，脱敏材料尚未准备." Mention Meng offered if later, but no assigned? "If later, I can find..." A conditional willingness; don't make task. Keep proposal.
+
+"next review time not set; wait Friday materials complete." Put open.
+
+"purchase 3 phones 6000" proposal not adopted, budget not approved. In proposals. "先用可借设备可测一部分但数量未确认; 借设备由谁对接未定." This overlaps open. Could list open issue "可借设备数量与对接人" and proposal "采购三台约六千元". Need maybe separate.
+
+"会议日期" not in body? Fine. We can include maybe under title no date. User gave date; meeting minutes often include date. Format didn't request date header, but could put under title? They said use order: title, summary, etc. Maybe can include date in title? Could be "# 离线会议助手内部试点验证会议纪要" and under summary start "2026年12月9日..." That's okay. They didn't prohibit. But only according to transcript; meeting date provided. Good.
+
+Need maybe mention attendees? Not required. Could include? Format only asks sections. Avoid extra sections? Could add date in summary. Do not add attendee list maybe. But helpful? Not specified. Better stay format.
+
+Need ensure no unsupported "会议明确决定" on ambiguous. Let's determine final statuses:
+
+Confirmed decisions:
+- Next stage internal pilot with 12 participants, not external release.
+- Public launch date not set; discussed dates Dec 14 trial and Dec 16 launch not written into release plan; public launch to be discussed after stability and summary fact-checking results.
+- 12-person list by Meng; Song test plan; Zheng fix; He Jing materials. Are assignments "决议" or "待办"? Better put in todo only, not duplicate in decisions. The instructions "已确认决议" can include decisions; assignments in todos. Don't duplicate all. But could mention ownership constraints as decisions? No need.
+- Internal test test plan covers long recordings, offline reconnection, lockscreen recovery? That's task detail in table.
+- Existing device borrowing first, no purchase quantity; 6000 proposal not approved. Is that decision? "today also do not decide purchase quantity, first clarify available borrowed devices" yes, a decision to not decide procurement now. Include in confirmed decisions: "本次不决定设备采购数量；约6000元采购建议未获预算批准，先核实可借设备情况." This is a confirmed decision/constraint.
+- Cloud recognition only recorded pending evaluation, no launch, no upload authorization. It is confirmed restriction.
+- No real-time claim? Maybe not a formal decision but consensus. Could put under main discussion risk. 
+- Product requirement without box preserves recordings/text. Background, not decision.
+- Personal notes privacy separation. Existing feature, not decision. Background.
+
+Could include "对外沟通：孟然向客户仅说明内部验证中，不承诺具体上线日期". That's a confirmed response and task. In todo. Maybe no decision.
+- Test pilot cut-off "no external release" strong.
+- "next review wait Friday materials complete" open.
+
+Potential subtle: "今天确定一件事" says one thing, but additional tasks and constraints decided. The "one thing" refers internal pilot. Fine.
+
+Potential "12月14日 external trial" not a confirmed resolution. We should state "孟然提出...郑远反对；未采纳。孟然澄清只是建议，不会承诺客户." And "12月16日上线 was何静 originally proposed, but she said UI not risk; not written release plan." Good. In proposals/unresolved or main. Need not list as decision? It's a rejected proposal. Put "提议与未决问题" per definition: proposals not confirmed. But instructions also "同一事项在后文被更正、否定或暂缓时，以后文明确结论为准。必要时说明原提议未被采纳". So list under "提议与未决问题": 12/14客户试用、12/16上线均未纳入发布计划; external launch date pending. But the "not included" is a confirmed decision. Maybe duplicate? Could list in decisions "不将两个日期写入发布计划..." and in proposals note original suggestions. To avoid duplicate, decisions includes the operative decision, proposals mentions the proposals not adopted? Could be okay but avoid redundancy. We can say under decisions: "已明确：12月14日外部试用和12月16日公开上线仅曾作为建议，均未纳入发布计划，未向客户承诺；公开上线日期未定。" That covers origins. In proposals open, could not repeat. But requirement "list proposals not confirmed" would be missing? It's covered in decisions. Fine.
+
+Potential "采购3台手机6000元" was suggested by unnamed "之前有人建议" not necessarily meeting. Still a proposal discussed. Put proposals/open.
+
+"可借现有设备也能测一部分，但数量未确认." Risk. Could put unresolved.
+
+"历史问题: 把建议写成决议，给没有负责人任务补名" important risk with summary reliability. Main.
+
+Need mention summary fact-checking result? They say wait "稳定性和总结事实核对结果". Is there a planned "fact-checking" task? Not specifically assigned. Could be part of testing. Do not add task.
+
+Need avoid "会议助手" vs "离线会议助手". Good.
+
+Need no external suggestions. No "建议..." unless original proposal. We must not make recommendations.
+
+Let's design final answer with sections.
+
+Possible output:
+
+# 离线会议助手内部试点验证会议纪要
+
+2026年12月9日
+
+## 会议摘要
+本次会议讨论离线会议助手下一步验证安排。产品已打通首页、会议列表和详情页，支持本地转写文字编辑、标星和个人笔记；当前转写为分段输出，长录音稳定性、断网重连、锁屏恢复及总结事实准确性仍需验证。会议决定下一阶段仅开展12人内部试点，不对外发布，公开上线日期暂不确定；会上提出的12月14日客户试用、12月16日上线及采购手机等均未纳入执行安排。会议同时明确了试点名单、测试方案、缺陷修复及试点说明等交付分工，部分设备与云端评测事项仍待明确。
+
+Would "及采购手机等均未纳入执行安排" - purchase not exactly "执行安排" but okay. Summary maybe too detailed. Need concise.
+
+"产品已打通..." It says homepage/list/detail connected; "产品已打通" maybe UI only. Say "界面首页...已打通". "支持..." yes.
+"仍需验证" includes fact accuracy.
+"会议决定..." correct.
+"采购手机等均未纳入执行安排" Is procurement discussion not decision; perhaps "设备采购未获预算批准". Better mention in summary? Not necessary. Keep concise.
+
+## 主要讨论内容
+
+### 项目背景与产品范围
+- 产品定位为离线会议助手：手机端负责录音和本地转写，连接局域网盒子后生成总结；没有盒子时，至少要完整保存录音和文字。
+- 首批目标用户为研发小组和项目经理；他们更关注负责人、截止时间是否准确，而非总结文采。
+- 界面首页、会议列表、详情页已打通，支持修改识别文字、标星和个人笔记；个人笔记与共享逐字稿分开，加入会议室不会自动公开笔记。
+
+### 当前进展与风险
+- 转写目前分段输出，连续讲话需等停顿后确认字幕；真正边说边出的版本仍在评估，产品介绍不能写成实时逐字识别。
+- 短录音测试正常；40分钟以上长录音尚未测试完成。
+- 手机锁屏后重新打开，字幕列表偶尔未滚到最新位置，录音文件仍在。
+- 已发现重连后字幕偶发重复显示，郑远将负责修复。
+- 总结模型优化仍在调查，不能承诺完成时间。此前出现过把建议写成决议、给无负责人任务补人名的错误，因此长会议总结的事实准确性尚未验证。
+- 因稳定性与事实核对风险，郑远不建议直接给外部客户试用。孟然提到客户催促，但12月14日只是其建议、未向客户承诺；何静提出的12月16日上线也未纳入发布计划。
+
+### 验证安排与设备/云端事项
+- 下一阶段先做12人的内部试点，不对外发布；公开上线日期待稳定性和总结事实核对结果出来后再讨论。
+- 内部试点测试由宋启协调，但他不负责招募全部12人；名单尚未收集。
+- 设备方面，有人曾提出购买3台手机、估算6000元；预算尚未批准，本次不决定采购数量，先核实可借设备情况。现有设备可借数量、借设备对接人均未确定。
+- 云端识别仅作为未来可能的对照评测思路，未安排上线，也未授权上传任何会议录音；如需对照，孟然可寻找脱敏材料，但目前尚未准备。
+- 下次评审时间未确定，需先看周五材料是否齐全再约。
+
+This "郑远将负责" from assignment; okay in main. "何静提出的12月16日上线也未纳入发布计划" yes. "宋启协调 but not recruit" clear. "名单尚未收集" yes.
+
+Need "断网重连和锁屏恢复" in testing plan; to-do. Could mention to-do elsewhere. Main can be okay.
+
+## 已确认决议
+- 下一阶段仅进行12人内部试点，不对外发布。公开上线日期本次不定，待稳定性和总结事实核对结果后再讨论。
+- 12月14日外部客户试用、12月16日公开上线均不写入发布计划，也不向客户承诺具体上线时间。
+- 内部试点不采用采购先行：约6000元的三台手机采购方案仅属建议，预算未批准；本次不决定采购数量，先核实可借设备情况。
+- 云端识别仅记录为待评估的对照思路，不安排上线；不授权上传任何会议录音。
+- 个人笔记与共享逐字稿保持分开，加入会议室不自动公开个人笔记。 Hmm was this an explicit decision? It is stated existing behavior and requirement. Not "decided" in meeting. Better not list as decision, just main discussion. 
+- 产品介绍不写成实时逐字识别? Was that a decision? Zheng said "不能..." and no objection. Could list under confirmed decisions as constraint. But maybe is an explicit agreement. We can include: "当前转写仍为分段输出，真正实时版本尚未评估完成，产品介绍不得写成实时逐字识别。" Is this a resolution? It's a warning, likely agreed. To be safe, include under main discussion, not confirmed. "已确认决议" only clear decisions: internal pilot/no external; dates; no purchase; cloud no launch/no upload. Maybe include next? Yes.
+
+"下一阶段仅内部试点不对外发布" is confirmed.
+"公开上线日期待 result". yes.
+"不公开?" The customer communication maybe accepted: "不向客户承诺具体上线时间" yes.
+"设备 no decide." yes.
+"cloud no upload". yes.
+
+Could decisions include "内部试点测试由宋启协调，不负责招募；名单收集由孟然负责" as scope division. It's explicit assignments. But tasks table has. No need.
+Could decisions include "12人名单不足提前说明；不凑人数." This was Meng commitment. Important constraint. Put table task or decisions? Maybe in todo task, with scope note "人员不足将提前说明，不凑人数". Table row can include but "每行只写一项具体任务"; task is collect list; add constraint in same row maybe not another task. Could be too much. Put under main discussion or decisions? It affects execution. "不得为凑人数随意拉人" is commitment. Could put under decisions? It's not decision by group? Meng said. I can include as "孟然接受名单收集，并明确人员不足时提前说明，不凑人数". This is a task detail; maybe a row with task "收集12人内部试点名单并发给大家；人员不足时提前说明，不随意凑人数". That's one task albeit with condition. Accept.
+
+"何静 not include model optimization completion" include in row.
+
+"宋启 test plan focus". include.
+
+"Zheng model optimization continue investigation no commitment." include row with deadline "未明确（不承诺完成时间）". In tasks table, "截止时间" should fill original. Could say "未明确（不承诺完成时间）". The instructions: "没有期限时写未明确". But because explicit no commitment, good to write "未明确（不承诺完成时间）". Is that allowed? Yes. Could be "未明确". But preserving limit is required; include in task text or time. Better in task text: "继续调查总结模型优化；当前不承诺完成时间". Deadline "未明确". Good.
+
+"Zheng fix by Dec 11 end of work" "下班前" ambiguous? Use exact "2026年12月11日下班前" no exact time. Good.
+
+"Tomorrow afternoon 5" convert. Use "2026年12月10日17:00前（原文：明天下午五点前）". Does "保留原表述" mean include both. Good.
+"Fri noon" "2026年12月11日12:00前（原文：本周五中午十二点前）". Good.
+"Dec 10 EOD": "2026年12月10日下班前". "Dec 11 EOD": "2026年12月11日下班前".
+
+Question: "明天下午五点" = 5pm; meeting date. Use 17:00.
+"本周五" = December 11. Given meeting date Wed. Good.
+
+"pilot list send to everyone by tomorrow 5", so deadline. If no list enough, early note before? no explicit date. Could mention in task text but not separate deadline.
+
+"pilot instructions and issue feedback entrance" exact. "由我来做" She accepted. Deadline Dec 10 end. Good.
+
+"next review scheduling" maybe todo? "周五材料是否齐全后再约." No owner. Could put in unresolved "下次评审时间未定；需待周五材料齐全后再约，负责人未明确." Avoid adding task with unassigned? It's a pending action. "待办事项" could include: "视周五材料是否齐全，再约下次评审时间" with 未明确. But that's more an open issue. Instructions say "未决问题：尚未确定、仍需确认或等待评估". I'd put under proposals/unresolved, not table. However "明确需要后续执行的具体工作" might include. But no owner and date. I think open issue is appropriate: next review time not set. In table, could be omitted; no clear person.
+
+"可借设备情况" is a task? Who? no owner. Could be in open issue: "可借设备数量与借设备对接人未明确" rather than task, because no action owner. But Wu said "先...弄清楚." Is it a to-do? It has no owner, but rule allows owner未明确. If we omit from todo, could be missing explicit task. Better include row: "核实可借设备数量及借设备对接安排" 负责人 未明确 截止 未明确. It is an explicit next step. But because "借设备由谁对接，暂时还没定" the task itself owner unspecified. Include. Also note procurement quantity not decided in decisions.
+Could separate "明确借设备由谁对接" and "核实可借设备情况" two tasks? Table rows one each. But both unassigned, no date. The original says one goal: "先把可借设备情况弄清楚。借设备由谁对接，暂时还没定." We can combine "核实可借设备情况并明确借设备对接人" as one item? It's arguably two related concrete tasks. Instructions each row one concrete task. Better use one row: "核实可借设备数量及可借设备对接安排" as one broad task, or two rows. Hmm. Could list open issue instead to avoid multiple unassigned. But it's not a proposal; it's a task. Use row: "核实可借设备情况（含明确借设备对接人）" owner未明确, deadline未明确. That's one task but includes subaspect. Accept.
+
+"孟然向客户告知" task. Owner孟然, deadline未明确. Do we include? Yes explicit. Could be "告知客户仍在内部验证，不承诺具体上线时间". Great.
+
+"next review" maybe in open, not task. "下次评审时间还没有，先看周五材料是否齐全，再约时间" could be an open issue, not a task. It is a future action but time/owner unset. Put unresolved. Good.
+
+"cloud comparison" open. "Meng may find deidentified material if later, not ready" under open.
+
+"purchase 3 phones 6000" open/proposal. "Budget not approved, no decision on quantity." Could be both decision and proposal. To avoid duplication, put specific proposal in "提议与未决问题" and confirm "not approved and no quantity decision" in decisions. That's okay. Or only proposals. But decisions need record "budget not approved", "no decision". Important. The proposal is not confirmed. Fine.
+
+Potential "UI launch 12/16" proposal. Decisions cover not included. Open maybe mention "何静原提议 12/16, noted interface not biggest risk; not adopted." The "public launch date pending." Could include in proposals as "12/14 external trial (孟然) and 12/16 launch (何静) 均未确认，未纳入发布计划；当前先内部试点". But decisions already. The instructions want proposals in last. Could list there and use decisions for "仅internal pilot/date not set." Hmm. Let's think about structure best:
+- 已确认决议: internal pilot/no external; public date not set; no procurement quantity; cloud no upload.
+- 提议与未决: 
+   1. 12月14日外部客户试用（孟然提出，因稳定性/事实准确风险未采纳；孟然澄清只是建议，未向客户承诺）。12月16日对外上线（何静原提议，后续表示界面非最大风险，未纳入发布计划）。Current status: not adopted.
+   2. 采购3台手机约6000元: suggestion; budget not approved; quantity not decided.
+   3. 云端识别作为对照评测: pending; no launch/no upload; deidentified material not ready.
+   4. 可借设备数量及对接人: unresolved.
+   5. 40分钟以上长录音: unverified.
+   6. 锁屏字幕滚动问题: unassigned.
+   7. Streaming real-time transcription: evaluating; no release/claim.
+   8. Next review timing: not set, wait Friday materials.
+Could be many, but comprehensive.
+
+However no need duplicate decision of public date? It's okay.
+
+Need decide whether to list "产品介绍不能 claim real-time" as decision. Could put main discussion risk; last open: "实时逐字识别版本仍在评估，当前不能作为正式能力对外表述." This is a constraint; maybe decisions? Maybe in main. "不能" from Zheng, likely binding. But not explicit group decision. Yet not contradictory. User says only confirmed decisions. I might include under "已确认决议" "当前转写仍为分段输出，实时逐字版本尚在评估，产品介绍不得表述为实时识别。" Is this "meeting明确决定、同意或确认执行"? It is a warning, but no one explicitly agreed. Could be considered consensus. Better to include in main discussion and maybe open? "产品介绍口径限制" is an important execution constraint. The output instructions say preserve important limitations. Could include in "已确认决议" only if clear. Hmm. It's factual: "不能在产品介绍里直接写成..." If we list under main, it's enough. But "决议" maybe not necessary. Since no objections, but to be strict avoid. Put under main "对外表述限制：..." or "当前能力边界". Good.
+
+Same personal notes privacy not decision but existing. Put main.
+
+Need no extra info about "offline". Good.
+
+Let's draft precise Chinese.
+
+Title: "# 离线会议助手内部试点验证会议纪要" (specific, includes product and meeting aim). User asked meeting title based actual topics. Fine.
+
+Maybe add date line after title: "会议日期：2026年12月9日". Is this allowed? It doesn't violate format much. They gave date. Use.
+
+Meeting summary paragraph:
+"本次会议围绕离线会议助手下一阶段验证展开。产品界面主要流程已打通，手机端可录音和本地转写，连接局域网盒子后可生成总结；转写仍为分段输出，长录音、锁屏恢复、重连显示及总结事实准确性尚待验证。会议明确下一阶段只进行12人内部试点、不对外发布，公开上线日期不定；同时对试点名单、测试方案、缺陷修复和试点材料等后续工作作了分工。"
+
+Wait "锁屏恢复" is test coverage; actual issue lock screen list. "重连显示" yes. "公开上线日期不定" better "本次不定". "对外发布" not. Good. But "手机端可录音和本地转写" product architecture, not a "result". Summary is okay. Could mention not external and dates rejected. Add "上会提出的12月14日客户试用、12月16日上线均

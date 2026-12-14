@@ -1,0 +1,16 @@
+{"stage":"extract","unit":"B1","limit":1024,"wallSeconds":19.95}
+{"stage":"verify-chunk","unit":"B1","limit":1024,"wallSeconds":52.5}
+{"stage":"extract","unit":"B1","limit":1024,"wallSeconds":21.96}
+{"stage":"verify-chunk","unit":"B1","limit":1024,"wallSeconds":17.83}
+{"stage":"extract","unit":"B2","limit":1024,"wallSeconds":20.02}
+{"stage":"verify-chunk","unit":"B2","limit":1024,"wallSeconds":13.97}
+{"stage":"extract","unit":"B2","limit":1024,"wallSeconds":20.98}
+{"stage":"verify-chunk","unit":"B2","limit":1024,"wallSeconds":39.03}
+{"stage":"extract","unit":"B3","limit":1024,"wallSeconds":23.47}
+{"stage":"verify-chunk","unit":"B3","limit":1024,"wallSeconds":69.82}
+{"stage":"extract","unit":"B3","limit":1024,"wallSeconds":24.53}
+{"stage":"verify-chunk","unit":"B3","limit":1024,"wallSeconds":52.64}
+{"stage":"extract","unit":"B4","limit":1024,"wallSeconds":17.03}
+{"stage":"verify-chunk","unit":"B4","limit":1024,"wallSeconds":43.88}
+{"stage":"extract","unit":"B4","limit":1024,"wallSeconds":18.49}
+{"stage":"verify-chunk","unit":"B4","limit":1024,"wallSeconds":39.97}

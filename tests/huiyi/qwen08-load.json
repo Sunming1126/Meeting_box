@@ -1,0 +1,14 @@
+{
+  "model": "qwen08",
+  "context": 4096,
+  "production_started": false,
+  "health": {
+    "status": "ready",
+    "model": "qwen3.5-0.8b",
+    "backend": "RKLLM NPU",
+    "context": 4096,
+    "busy": false,
+    "last_metrics": {}
+  },
+  "loaded_monotonic": 286063.774263755
+}

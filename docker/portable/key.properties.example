@@ -1,0 +1,6 @@
+# Copy to source/apps/meeting_mobile/android/key.properties for your own release signing.
+# Do not distribute your keystore or real passwords.
+storeFile=/absolute/path/to/your-own-release.jks
+storePassword=REPLACE_WITH_YOUR_STORE_PASSWORD
+keyAlias=meeting
+keyPassword=REPLACE_WITH_YOUR_KEY_PASSWORD

@@ -1,0 +1,9 @@
+{
+  "extraction": [],
+  "verification": [
+    {
+      "mode": "source_coverage",
+      "error": "verify/03-source_coverage: Output near 1024-token limit; must split or shorten, not silently truncate | Expecting ',' delimiter: line 49 column 1 (char 794)"
+    }
+  ]
+}

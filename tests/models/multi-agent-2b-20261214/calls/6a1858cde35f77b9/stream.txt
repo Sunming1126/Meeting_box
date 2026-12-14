@@ -1,0 +1,70 @@
+{
+  "audits": {
+    "sourceSegmentIds": [
+      "S0001",
+      "S0002",
+      "S0003",
+      "S0004",
+      "S0005",
+      "S0006"
+    ],
+    "factIds": [],
+    "claimIds": []
+  },
+  "issues": [
+    {
+      "issueId": "I0001",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "会议助手验证流程中未明确提及具体的验证步骤、所需数据或预期交付物。原文仅提到‘讨论会议助手下一步怎么验证’，属于对后续工作内容的模糊承诺，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "今天主要讨论会议助手下一步怎么验证"
+        }
+      ]
+    },
+    {
+      "issueId": "I0002",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "尽量半小时结束"
+        }
+      ]
+    },
+    {
+      "issueId": "I0003",
+      "code": "missing_fact",
+      "target": "extractor",
+      "severity": "blocking",
+      "factIds": [],
+      "claimIds": [],
+      "sourceSegmentIds": [
+        "S0001"
+      ],
+      "explanation": "原文中‘尽量半小时结束’属于对会议时长或交付时长的模糊承诺，未明确具体的验证时间窗口或截止期限，缺乏具体事实支撑。",
+      "evidence": [
+        {
+          "segmentId": "S0001",
+          "quote": "尽量半小时结束"
+        }
+      ]
+    }
+  ]
+}

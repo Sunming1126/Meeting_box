@@ -1,0 +1,22 @@
+{
+  "stage": "extract/04/format-0",
+  "key": "4ce93e0113cabb9727c16d344d308d4726f5b956d9b057a6da1c46ae9831dd0f",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0013\",\"quote\":\"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做12人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 856,
+    "completion_tokens": 149,
+    "total_tokens": 1005
+  },
+  "metrics": {
+    "prefill_ms": 6906.68408203125,
+    "prompt_tokens": 856,
+    "generate_ms": 17152.234375,
+    "completion_tokens": 149,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 6.938778383999306,
+    "total_s": 24.140460504999282,
+    "tokens_per_second": 8.686914878983515
+  },
+  "finishReason": "stop",
+  "wallSeconds": 24.140000000001237
+}

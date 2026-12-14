@@ -1,0 +1,68 @@
+{
+  "input": {
+    "segments": [
+      {
+        "id": "bd1a1e0fedff4ec9870c1b8a327956df",
+        "startSample": 0,
+        "endSample": 16000,
+        "rawText": "会议决定本周先完成录音功能测试，上线日期暂不决定。",
+        "text": "会议决定本周先完成录音功能测试，上线日期暂不决定。"
+      },
+      {
+        "id": "44a98f957db64a1aaec744494d0a5afe",
+        "startSample": 16000,
+        "endSample": 32000,
+        "rawText": "由张伟负责测试，周五之前完成。",
+        "text": "由张伟负责测试，周五之前完成。"
+      }
+    ]
+  },
+  "result": {
+    "id": "4b1fabb5ee934afdb7ec9e11cb55849f",
+    "sourceSnapshotId": "9fbceb984a9e4af786b72f16f10eb3bb",
+    "state": "done",
+    "content": {
+      "summary": "会议决定本周优先完成录音功能测试，未定上线日期；指定张伟负责测试并在周五前完成。",
+      "items": [
+        {
+          "kind": "decision",
+          "text": "本周先完成录音功能测试，上线日期暂不决定。",
+          "owner": null,
+          "dueRaw": null,
+          "due": null,
+          "needsReview": false,
+          "evidence": [
+            {
+              "segmentId": "bd1a1e0fedff4ec9870c1b8a327956df",
+              "sourceSnapshotId": "9fbceb984a9e4af786b72f16f10eb3bb"
+            }
+          ]
+        },
+        {
+          "kind": "task",
+          "text": "由张伟负责测试，周五之前完成。",
+          "owner": "张伟",
+          "dueRaw": "周五之前",
+          "due": "2026-12-04",
+          "needsReview": false,
+          "evidence": [
+            {
+              "segmentId": "44a98f957db64a1aaec744494d0a5afe",
+              "sourceSnapshotId": "9fbceb984a9e4af786b72f16f10eb3bb"
+            }
+          ]
+        }
+      ],
+      "formatVersion": 1,
+      "notice": "AI草稿，请结合原文核对；引用存在不等于事实已核实"
+    },
+    "error": ""
+  },
+  "elapsedSeconds": 30.46799999999348,
+  "model": "Qwen3.5-2B W8A8 RKLLM NPU",
+  "nominalContext": 262144,
+  "convertedLimit": 16384,
+  "runtimeContext": 4096,
+  "fullWindowTested": false,
+  "productionChanged": false
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "app_auth_required": false,
+  "checks": {
+    "no_credentials_health": 200,
+    "legacy_auth_header_not_required": 200,
+    "history_readable": 200,
+    "internal_asr_not_exposed": 404,
+    "web_origin_rejected": 403
+  }
+}

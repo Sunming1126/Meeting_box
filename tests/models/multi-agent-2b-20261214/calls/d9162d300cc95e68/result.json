@@ -1,0 +1,22 @@
+{
+  "stage": "verify/02-source_coverage/format-0",
+  "key": "d9162d300cc95e68197c7161ec3bfac697c9b29fb87d559903d354e18fad2e14",
+  "text": "{\n  \"audits\": {\n    \"sourceSegmentIds\": [\n      \"S0007\",\n      \"S0008\",\n      \"S0009\",\n      \"S0010\",\n      \"S0011\",\n      \"S0012\"\n    ],\n    \"factIds\": [\n      \"F0001\"\n    ],\n    \"claimIds\": []\n  },\n  \"issues\": [\n    {\n      \"issueId\": \"I0001\",\n      \"code\": \"missing_fact\",\n      \"target\": \"summarizer\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0009\"\n      ],\n      \"explanation\": \"摘要草稿中遗漏了关键事实：'昨天短录音测试正常，但四十分钟以上的录音还没测完'。该信息在原文 S0009 中被宋启明确陈述，且属于当前待办事项（未完成状态），不应被概括为已完成或忽略。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0009\",\n          \"quote\": \"昨天短录音测试正常，但四十分钟以上的录音还没测完。\"\n        }\n      ]\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 312,
+    "total_tokens": 1590
+  },
+  "metrics": {
+    "prefill_ms": 10076.5771484375,
+    "prompt_tokens": 1278,
+    "generate_ms": 36429.25390625,
+    "completion_tokens": 312,
+    "memory_mb": 2469.19921875,
+    "first_token_s": 10.101864430000205,
+    "total_s": 46.63249230399924,
+    "tokens_per_second": 8.56454542832324
+  },
+  "finishReason": "stop",
+  "wallSeconds": 46.65600000000086
+}

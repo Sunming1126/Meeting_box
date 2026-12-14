@@ -1,0 +1,18 @@
+[Unit]
+Description=RK3588 meeting-only reverse SSH tunnel
+After=network-online.target docker.service rk3588-public-sshd.service
+Wants=network-online.target docker.service rk3588-public-sshd.service
+StartLimitIntervalSec=0
+
+[Service]
+User=sinz
+Group=sinz
+ExecStart=/usr/bin/ssh -NT -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/home/sinz/.ssh/meeting_server_known_hosts -o IdentitiesOnly=yes -o ExitOnForwardFailure=yes -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ConnectTimeout=15 -i /home/sinz/.ssh/meeting_tunnel -R 127.0.0.1:18090:127.0.0.1:8090 -R 127.0.0.1:18091:127.0.0.1:8100 -R 127.0.0.1:22222:127.0.0.1:2223 meeting-tunnel@47.104.9.105
+Restart=always
+RestartSec=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

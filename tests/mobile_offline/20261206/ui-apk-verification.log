@@ -1,0 +1,47 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/sun/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/sun/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/sun/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[
+  {
+    "abi": "arm64-v8a",
+    "file": "���ӻ���-v1.5.0-arm64.apk",
+    "bytes": 218473054,
+    "sha256": "ff7452cf778d47d4543f06fd890501d6fac548958cfeae90f8a5550f0f0e75bc",
+    "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='2009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+    "signatureV2": true,
+    "onlyDeclaredAsrWeights": true
+  },
+  {
+    "abi": "armeabi-v7a",
+    "file": "���ӻ���-v1.5.0-arm32.apk",
+    "bytes": 205855958,
+    "sha256": "f70cc8f24f6bc5eff2d217c4717430432246d7aa0c1fe3cab91d809b55cbeaa0",
+    "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='1009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+    "signatureV2": true,
+    "onlyDeclaredAsrWeights": true
+  },
+  {
+    "abi": "x86_64",
+    "file": "���ӻ���-v1.5.0-x86_64ģ����.apk",
+    "bytes": 224879184,
+    "sha256": "5ae8099657e953d355ad31592c6465d36fd0b1cee350e7f6594abdc44c1993d3",
+    "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='4009' versionName='1.5.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+    "signatureV2": true,
+    "onlyDeclaredAsrWeights": true
+  }
+]

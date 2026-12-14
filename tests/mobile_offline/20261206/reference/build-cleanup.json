@@ -1,0 +1,20 @@
+{
+  "removed": [
+    {
+      "path": "apps/meeting_mobile/build",
+      "bytes": 4992142087
+    },
+    {
+      "path": "apps/meeting_mobile/.dart_tool/flutter_build",
+      "bytes": 383240797
+    },
+    {
+      "path": "releases/mobile/v1.4.0/盒子会议-v1.4.0-arm64.apk",
+      "bytes": 56520811
+    }
+  ],
+  "removedGiB": 5.059,
+  "retainedRelease": "1.6 ARM64",
+  "rollback": "1.5 ARM64",
+  "activeEmulatorPreserved": true
+}

@@ -1,0 +1,57 @@
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+00:00 +0: loading C:/Users/sun/Desktop/myprojects/RK3588/apps/meeting_mobile/integration_test/phone_asr_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/sun/.gradle/wrapper/dists/gradle-9.1.0-all/7wzd0jkjit61aq2p43wpjgij9/gradle-9.1.0/lib/native-platform-0.22-milestone-28.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-wasm-web.wasm" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-asr.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-tts.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-vad.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-kws.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-punctuation.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speaker-diarization.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-speech-enhancement.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Skipping assets entry "packages/sherpa_onnx_web/assets/sherpa-onnx-forced-aligner.js" since its configured platform(s) did not match the target platform.
+Configured platforms: web
+Target platform: android
+
+Running Gradle task 'assembleDebug'...                             21.5s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           6.5s
+00:00 +0: real SenseVoice/VAD on Android persists fixture transcript, flushes final speech and resumes without duplicates
+MOBILE_QA_STAGE_REQUEST
+MOBILE_QA_ASR_REPORT {"model":"sensevoice-20240717-int8","engine":"sherpa_onnx 2.0.3 Android x86_64 CPU","elapsedMs":3019,"segments":[{"id":"dd70e45a87db61a2ff33ac36c8812093","startSample":2656,"endSample":45248,"rawText":"今天讨论本地会议纪要项目。","text":"今天讨论本地会议纪要项目。"},{"id":"ad4a100471648fd543e5b3d3d0011d8f","startSample":58976,"endSample":165568,"rawText":"第一阶段先做电脑网页版，暂时不做手机软件，也不做声纹识别。","text":"第一阶段先做电脑网页版，暂时不做手机软件，也不做声纹识别。"},{"id":"e272e2e72941366f932076aca7e16cab","startSample":178784,"endSample":240320,"rawText":"由张伟负责录音页面，周五之前完成。","text":"由张伟负责录音页面，周五之前完成。"},{"id":"b15fbf0657eed9c748f41d1c38c75a63","startSample":254560,"endSample":320704,"rawText":"李明负责语音转文字，下周一进行测试。","text":"李明负责语音转文字，下周一进行测试。"},{"id":"f304d540a22fd007aa1b3ddb84d4b630","startSample":335456,"endSample":424128,"rawText":"会议决定所有录音和文字都在本地处理，不上传云端。","text":"会议决定所有录音和文字都在本地处理，不上传云端。"},{"id":"467f5684d9dba24ebe06c4f54927395a","startSample":437856,"endSample":495296,"rawText":"下一次会议再决定手机端的开发时间。","text":"下一次会议再决定手机端的开发时间。"}],"tailFlushed":true,"resumeDeduplicated":true}
+00:12 +1: (tearDownAll)
+00:12 +1: All tests passed!

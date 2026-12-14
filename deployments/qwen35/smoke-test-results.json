@@ -1,0 +1,104 @@
+{
+  "health": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 2048,
+    "busy": false,
+    "last_metrics": {}
+  },
+  "basic": {
+    "id": "chatcmpl-a3aabf3ac42a46f8abbd7254",
+    "object": "chat.completion",
+    "created": 1795075558,
+    "model": "qwen3.5-2b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. 本地运行语言模型无需依赖外部服务器，能够确保数据隐私安全且完全自主可控。\n2. 在本地部署可大幅降低网络延迟，使响应速度更快并减少对外部服务的依赖。\n3. 本地化部署有助于企业或机构更好地满足合规性要求，避免数据跨境传输带来的法律风险。"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 71,
+      "total_tokens": 98
+    },
+    "metrics": {
+      "prefill_ms": 1807.85595703125,
+      "prompt_tokens": 27,
+      "generate_ms": 8015.26904296875,
+      "completion_tokens": 71,
+      "memory_mb": 2251.33984375,
+      "first_token_s": 1.819333029000063,
+      "total_s": 9.839659727999788,
+      "tokens_per_second": 8.858093174337482
+    }
+  },
+  "memory": {
+    "id": "chatcmpl-232b71e3430147adbd718006",
+    "object": "chat.completion",
+    "created": 1795075570,
+    "model": "qwen3.5-2b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "青竹"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 2,
+      "total_tokens": 51
+    },
+    "metrics": {
+      "prefill_ms": 2385.219970703125,
+      "prompt_tokens": 49,
+      "generate_ms": 248.0800018310547,
+      "completion_tokens": 2,
+      "memory_mb": 2266.33203125,
+      "first_token_s": 2.3894628990001365,
+      "total_s": 2.637190758000088,
+      "tokens_per_second": 8.06191545162122
+    }
+  },
+  "stream": {
+    "text": "你好，模型已准备就绪。",
+    "final": {
+      "id": "chatcmpl-8134d06df1be4dc6b645c77c",
+      "object": "chat.completion.chunk",
+      "created": 1795075572,
+      "model": "qwen3.5-2b",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {},
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 23,
+        "completion_tokens": 7,
+        "total_tokens": 30
+      },
+      "metrics": {
+        "prefill_ms": 1770.5389404296875,
+        "prompt_tokens": 23,
+        "generate_ms": 961.8610229492188,
+        "completion_tokens": 7,
+        "memory_mb": 2266.58984375,
+        "first_token_s": 1.7742610290001721,
+        "total_s": 2.736194462000185,
+        "tokens_per_second": 7.2775586420342595
+      }
+    }
+  },
+  "invalid_request_status": 400
+}

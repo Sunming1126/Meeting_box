@@ -1,0 +1,57 @@
+{
+  "version": "1.4.0+8",
+  "apkReports": [
+    {
+      "abi": "arm64-v8a",
+      "file": "盒子会议-v1.4.0-arm64.apk",
+      "bytes": 56520811,
+      "sha256": "eea5540ab9357d72c2596a6f7b83432349522c0eeef065300c0141e9167af45c",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='2008' versionName='1.4.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "noModelOrSigningFiles": true
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "盒子会议-v1.4.0-arm32.apk",
+      "bytes": 43870951,
+      "sha256": "87d09a7b2728156273244d76ce63bcccaa22f5696a31d1b41dcc574b3fbd18b8",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='1008' versionName='1.4.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "noModelOrSigningFiles": true
+    },
+    {
+      "abi": "x86_64",
+      "file": "盒子会议-v1.4.0-x86_64模拟器.apk",
+      "bytes": 62861409,
+      "sha256": "25f9360b95e269f88f3236b2a4d140557e0951d316e3e17825fa296ccb3c710a",
+      "package": "package: name='cn.localmeeting.meeting_mobile' versionCode='4008' versionName='1.4.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "signerSha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+      "signatureV2": true,
+      "noModelOrSigningFiles": true
+    }
+  ],
+  "flutterAnalyze": "passed",
+  "clientTests": 14,
+  "backendTests": 16,
+  "emulator": "RK3588_HuiYi_QA Android16 x86_64 / emulator-5556",
+  "realBox": "RK3588 8GB / isolated Qwen3.5-2B NPU, context4096",
+  "releaseInstalled": "x86_64 variant installed and cold launched; screenshot release-home.png",
+  "physicalArmPhoneTested": false,
+  "productionContainer": "rk3588-meeting:1.4-16k healthy, RKLLM_CONTEXT=16384",
+  "buildRetry": "First --no-pub release had stale integration-test registrant; normal build regenerated release plugin list and passed. No SDK or generated registrant manually modified.",
+  "productionDeployment": {
+    "image": "sha256:03f7b58cb74333083020c92900ebc7d0f536e6ec3430bb63aa062066671ad1f7",
+    "tag": "rk3588-meeting:1.4-16k",
+    "context": 16384,
+    "model": "qwen3.5-2b",
+    "boxId": "5fe162dc8a974544bffe73678cb312aa",
+    "health": "ready",
+    "backupContainer": "rk3588-meeting-pre16k-20261206",
+    "dataAndIdentityPreserved": true
+  },
+  "productionSmokePassed": true,
+  "production16kSmokePassed": true,
+  "production16kEvidence": "tests/models/context16k-deployment-20261206"
+}

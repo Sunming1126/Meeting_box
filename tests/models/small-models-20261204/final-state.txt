@@ -1,0 +1,18 @@
+exited
+
+               total        used        free      shared  buff/cache   available
+
+内存：          7916        1306        2267         271        4695        6610
+
+交换：          8191           1        8190
+
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   52G  3.0G   95% /
+
+总计 3.2G
+
+-rw-rw-rw- 1 root root 2.0G  3月20日 17:03 DeepSeek-R1-Distill-Qwen-1.5B_RK3588_w8a8.rkllm
+
+-rw-rw-rw- 1 root root 1.3G  3月20日 17:01 qwen3.5-0.8b_w8a8_rk3588.rkllm
+

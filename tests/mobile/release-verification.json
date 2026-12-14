@@ -1,0 +1,19 @@
+{
+  "version": "1.0.1+2",
+  "application_id": "cn.localmeeting.meeting_mobile",
+  "app_authentication_required": false,
+  "apk": "盒子会议-v1.0.1.apk",
+  "bytes": 51153692,
+  "sha256": "c0cc544ab4957988dc42f447d7e38991db8716fd1c766d7a69616baf72dcff26",
+  "minimum_android_api": 24,
+  "target_android_api": 36,
+  "architectures": [
+    "armeabi-v7a",
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "signature_v2_verified": true,
+  "certificate_sha256": "b8885b3e6639a252c5245b992ba2314af78efe4703abc4e9b4e67ae0486f3aa6",
+  "private_material_not_embedded": true,
+  "release_target": "lib/main.dart (no test Dart defines)"
+}

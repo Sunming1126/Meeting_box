@@ -1,0 +1,10 @@
+{
+  "image": "sha256:03f7b58cb74333083020c92900ebc7d0f536e6ec3430bb63aa062066671ad1f7",
+  "tag": "rk3588-meeting:1.4-16k",
+  "context": 16384,
+  "model": "qwen3.5-2b",
+  "boxId": "5fe162dc8a974544bffe73678cb312aa",
+  "health": "ready",
+  "backupContainer": "rk3588-meeting-pre16k-20261206",
+  "dataAndIdentityPreserved": true
+}

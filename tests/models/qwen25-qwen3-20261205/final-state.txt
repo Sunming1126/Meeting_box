@@ -1,0 +1,16 @@
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   53G  2.2G   97% /
+
+               total        used        free      shared  buff/cache   available
+
+内存：          7916        1303        2600         270        4364        6612
+
+交换：          8191           2        8189
+
+rk3588-meeting Exited (0) 19 hours ago
+
+129559 /bin/bash -l -c df -h /; free -m; docker ps -a --format '{{.Names}} {{.Status}}'; pgrep -af 'llama-server|receiver.py|test_models.py' || true; test ! -e /home/sinz/qwen15-moe-test-20261204/models/Qwen1.5-MoE-A2.7B-Chat-IQ3_XXS.gguf && echo OLD_MOE_ABSENT
+
+OLD_MOE_ABSENT
+

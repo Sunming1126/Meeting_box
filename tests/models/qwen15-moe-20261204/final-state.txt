@@ -1,0 +1,12 @@
+exited
+
+               total        used        free      shared  buff/cache   available
+
+内存：          7916        1293        2759         270        4215        6622
+
+交换：          8191           2        8189
+
+文件系统        大小  已用  可用 已用% 挂载点
+
+/dev/root        58G   53G  1.9G   97% /
+

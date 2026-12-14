@@ -1,0 +1,73 @@
+{
+  "label": "round-3-input-2048",
+  "repeats": 97,
+  "expectedPromptTokens": 2047,
+  "initialMemory": {
+    "MemAvailable": 4088464,
+    "SwapTotal": 8388604,
+    "SwapFree": 8200956,
+    "swapUsedKiB": 187648,
+    "temperatureMilliC": 57307,
+    "cpu4KHz": 408000
+  },
+  "response": {
+    "id": "chatcmpl-9cdeee99ab8e42368c230c82",
+    "object": "chat.completion",
+    "created": 1742615748,
+    "model": "qwen3.5-2b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"code\": \"MANGO72\",\n  \"budget\": \"7319\",\n  \"owner\": \"沈岚\",\n  \"due\": \"12 月 18 日\"\n}"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2047,
+      "completion_tokens": 50,
+      "total_tokens": 2097
+    },
+    "metrics": {
+      "prefill_ms": 16942.240234375,
+      "prompt_tokens": 2047,
+      "generate_ms": 8069.2080078125,
+      "completion_tokens": 50,
+      "memory_mb": 2422.2109375,
+      "first_token_s": 16.9799958980293,
+      "total_s": 25.090576672984753,
+      "tokens_per_second": 6.196394980968475
+    }
+  },
+  "http": 200,
+  "actualPromptTokens": 2047,
+  "inputCountMatches": true,
+  "parsed": {
+    "code": "MANGO72",
+    "budget": "7319",
+    "owner": "沈岚",
+    "due": "12 月 18 日"
+  },
+  "retrievalMatches": {
+    "code": true,
+    "budget": true,
+    "owner": true,
+    "due": false
+  },
+  "retrievalScore": 3,
+  "elapsedSeconds": 25.09899566002423,
+  "finalMemory": {
+    "MemAvailable": 4085244,
+    "SwapTotal": 8388604,
+    "SwapFree": 8200956,
+    "swapUsedKiB": 187648,
+    "temperatureMilliC": 57307,
+    "cpu4KHz": 408000
+  },
+  "safetyStop": [],
+  "minimumAvailableMiB": 3983.7578125,
+  "maximumSwapUsedMiB": 183.25,
+  "maximumObservedRssMiB": 2422.1796875
+}

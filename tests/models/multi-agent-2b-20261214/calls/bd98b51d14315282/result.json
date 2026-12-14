@@ -1,0 +1,23 @@
+{
+  "stage": "verify/03-source_coverage/format-0",
+  "key": "bd98b51d1431528277d4e43abedb23f96881769109ce078394c7fc44f0bdadde",
+  "text": "{\n  \"audits\": {\n    \"sourceSegmentIds\": [\n      \"S0013\",\n      \"S0014\",\n      \"S0015\",\n      \"S0016\",\n      \"S0017\",\n      \"S0018\"\n    ],\n    \"factIds\": [\n      \"F0002\",\n      \"F0003\"\n    ],\n    \"claimIds\": []\n  },\n  \"issues\": [\n    {\n      \"issueId\": \"I0001\",\n      \"code\": \"missing_fact\",\n      \"target\": \"extractor\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0013\"\n      ],\n      \"explanation\": \"在 S0013 中，吴桐明确承诺了‘下一阶段先做 12 人的内部试点’，但摘要草稿（C0003）仅提取了‘不对外发布’这一背景信息，遗漏了核心的‘内部试点’决议内容。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0013\",\n          \"quote\": \"吴桐：这两个日期先都不要写进发布计划。今天确定一件事：下一阶段先做 12 人的内部试点，不对外发布。公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0002\",\n      \"code\": \"missing_fact\",\n      \"target\": \"extractor\",\n      \"severity\": \"blocking\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0018\"\n      ],\n      \"explanation\": \"在 S0018 中，郑远明确承诺了‘12 月 11 日下班前提交修复包’，但摘要草稿（C0008）仅提取了‘人员不足将提前说明’这一背景信息，遗漏了具体的交付期限承诺。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0018\",\n          \"quote\": \"郑远：我负责修复重连后偶尔重复显示字幕的问题，12 月 11 日下班前提交修复包。总结模型的优化我继续调查，但现在不能承诺完成时间。\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0003\",\n      \"code\": \"wrong_ownership\",\n      \"target\": \"summarizer\",\n      \"severity\": \"minor\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0014\"\n      ],\n      \"explanation\": \"摘要草稿（C0003）将‘公开上线日期今天不定’的责任归属错误地归结为‘总结事实核对结果’，原文中吴桐明确表述为‘等稳定性和总结事实核对结果出来以后再讨论’，责任主体应为会议方或相关方，而非总结者。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0013\",\n          \"quote\": \"公开上线日期今天不定，等稳定性和总结事实核对结果出来以后再讨论。\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0004\",\n      \"code\": \"wrong_ownership\",\n      \"target\": \"summarizer\",\n      \"severity\": \"minor\",\n      \"factIds\": [],\n      \"claimIds\": [],\n      \"sourceSegmentIds\": [\n        \"S0016\"\n      ],\n      \"explanation\": \"摘要草稿（C0008）将‘名单工作’的责任归属错误地归结为‘相关人员负责’，原文中吴桐明确指定‘孟然负责收集名单’，责任主体应为孟然。\",\n      \"evidence\": [\n        {\n          \"segmentId\": \"S0016\",\n          \"quote\": \"吴桐：孟然负责收集名单，明天下午五点前发给大家。\"\n        }\n      ]\n    },\n    {\n      \"issueId\": \"I0005\",\n      \"code\": \"uncertain\",\n      \"target\": \"summarizer\",\n      \"severity\": \"minor\",\n      \"factIds\": [],\n      \"claimIds\": [],\n     ",
+  "usage": {
+    "prompt_tokens": 1588,
+    "completion_tokens": 1023,
+    "total_tokens": 2611
+  },
+  "metrics": {
+    "prefill_ms": 12852.87109375,
+    "prompt_tokens": 1588,
+    "generate_ms": 122343.6640625,
+    "completion_tokens": 1023,
+    "memory_mb": 2483.609375,
+    "first_token_s": 12.880363524000131,
+    "total_s": 135.5587766919998,
+    "tokens_per_second": 8.361691697229162
+  },
+  "finishReason": "stop",
+  "error": "Output near 1024-token limit; must split or shorten, not silently truncate",
+  "wallSeconds": 135.5630000000001
+}

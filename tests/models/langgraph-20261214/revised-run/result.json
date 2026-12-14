@@ -1,0 +1,290 @@
+{
+  "formatVersion": 2,
+  "pipeline": "langgraph",
+  "status": "needs_review",
+  "summary": "# 会议纪要\n\n> 有待核对的事实或原文范围。\n\n## 会议背景\n- 宋启提到测试设备需借现有设备，但数量未确认；吴桐指出六千元采购预算尚未批准，暂不决定采购数量；郑远提议云端识别作为备选方案以提高准确率；孟然表示若后续做对照可找脱敏材料，但目前未准备好。\n- 吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。\n\n## 会议决策\n\n## 会议结论",
+  "title": "会议纪要",
+  "background": [
+    "宋启提到测试设备需借现有设备，但数量未确认；吴桐指出六千元采购预算尚未批准，暂不决定采购数量；郑远提议云端识别作为备选方案以提高准确率；孟然表示若后续做对照可找脱敏材料，但目前未准备好。",
+    "吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。"
+  ],
+  "decisions": [],
+  "conclusion": {
+    "overview": [],
+    "openIssues": [],
+    "constraints": [],
+    "actions": []
+  },
+  "items": [
+    {
+      "kind": "info",
+      "text": "宋启提到测试设备需借现有设备，但数量未确认；吴桐指出六千元采购预算尚未批准，暂不决定采购数量；郑远提议云端识别作为备选方案以提高准确率；孟然表示若后续做对照可找脱敏材料，但目前未准备好。",
+      "owner": null,
+      "dueRaw": null,
+      "due": null,
+      "needsReview": false,
+      "evidence": [
+        {
+          "segmentId": "S0020",
+          "quote": "宋启：还有测试设备。之前有人建议买三台手机，估算六千元。我查了一下，先借现有设备也能测一部分，但可借数量还没确认。",
+          "charStart": 0,
+          "charEnd": 57
+        },
+        {
+          "segmentId": "S0021",
+          "quote": "吴桐：六千元只是采购建议，预算还没有批准。今天也不决定采购数量，先把可借设备情况弄清楚。借设备由谁对接，暂时还没定。",
+          "charStart": 0,
+          "charEnd": 58
+        },
+        {
+          "segmentId": "S0022",
+          "quote": "郑远：云端识别要不要顺便作为备选？这样准确率可能好比较一些。我只是提个评测思路，不是说正式产品改用云服务。",
+          "charStart": 0,
+          "charEnd": 53
+        },
+        {
+          "segmentId": "S0023",
+          "quote": "孟然：如果后面做对照，我可以找一段脱敏材料，但现在还没有准备好。",
+          "charStart": 0,
+          "charEnd": 32
+        }
+      ],
+      "factId": "B6F1",
+      "qualifiers": [],
+      "state": "confirmed",
+      "dueAt": null
+    },
+    {
+      "kind": "info",
+      "text": "吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。",
+      "owner": null,
+      "dueRaw": null,
+      "due": null,
+      "needsReview": false,
+      "evidence": [
+        {
+          "segmentId": "S0024",
+          "quote": "吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。",
+          "charStart": 0,
+          "charEnd": 56
+        }
+      ],
+      "factId": "B7F1",
+      "qualifiers": [],
+      "state": "confirmed",
+      "dueAt": null
+    }
+  ],
+  "formatVersionNote": "items字段保持v1结构；四部分结构与行动表为v2新增",
+  "issues": [
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B1",
+      "segmentIds": [
+        "S0001",
+        "S0002",
+        "S0003",
+        "S0004",
+        "S0005"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0001",
+          "charStart": 0,
+          "charEnd": 47
+        },
+        {
+          "segmentId": "S0002",
+          "charStart": 0,
+          "charEnd": 30
+        },
+        {
+          "segmentId": "S0003",
+          "charStart": 0,
+          "charEnd": 39
+        },
+        {
+          "segmentId": "S0004",
+          "charStart": 0,
+          "charEnd": 36
+        },
+        {
+          "segmentId": "S0005",
+          "charStart": 0,
+          "charEnd": 71
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "issues.1.severity does not match VerificationProposal (enum)"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B2",
+      "segmentIds": [
+        "S0006",
+        "S0007",
+        "S0008"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0006",
+          "charStart": 0,
+          "charEnd": 59
+        },
+        {
+          "segmentId": "S0007",
+          "charStart": 0,
+          "charEnd": 74
+        },
+        {
+          "segmentId": "S0008",
+          "charStart": 0,
+          "charEnd": 64
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "Fact needs core evidence"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B3",
+      "segmentIds": [
+        "S0009",
+        "S0010",
+        "S0011",
+        "S0012"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0009",
+          "charStart": 0,
+          "charEnd": 69
+        },
+        {
+          "segmentId": "S0010",
+          "charStart": 0,
+          "charEnd": 50
+        },
+        {
+          "segmentId": "S0011",
+          "charStart": 0,
+          "charEnd": 60
+        },
+        {
+          "segmentId": "S0012",
+          "charStart": 0,
+          "charEnd": 45
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "Invalid issue target for this node"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B4",
+      "segmentIds": [
+        "S0013",
+        "S0014",
+        "S0015"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0013",
+          "charStart": 0,
+          "charEnd": 80
+        },
+        {
+          "segmentId": "S0014",
+          "charStart": 0,
+          "charEnd": 52
+        },
+        {
+          "segmentId": "S0015",
+          "charStart": 0,
+          "charEnd": 46
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "Incomplete audit coverage or unknown IDs"
+        }
+      ]
+    },
+    {
+      "code": "chunk_needs_review",
+      "chunkId": "B5",
+      "segmentIds": [
+        "S0016",
+        "S0017",
+        "S0018",
+        "S0019"
+      ],
+      "ranges": [
+        {
+          "segmentId": "S0016",
+          "charStart": 0,
+          "charEnd": 63
+        },
+        {
+          "segmentId": "S0017",
+          "charStart": 0,
+          "charEnd": 35
+        },
+        {
+          "segmentId": "S0018",
+          "charStart": 0,
+          "charEnd": 63
+        },
+        {
+          "segmentId": "S0019",
+          "charStart": 0,
+          "charEnd": 57
+        }
+      ],
+      "issues": [
+        {
+          "code": "invalid_candidate",
+          "explanation": "模型返回的纪要 JSON 无效"
+        }
+      ]
+    },
+    {
+      "code": "invalid_draft",
+      "explanation": "Duplicate claim ID"
+    }
+  ],
+  "notice": "AI草稿，核验发现问题，请结合原文核对；引用存在不等于事实已核实",
+  "stats": {
+    "wallSeconds": 993.92,
+    "calls": 25
+  },
+  "claims": [
+    {
+      "section": "background",
+      "text": "宋启提到测试设备需借现有设备，但数量未确认；吴桐指出六千元采购预算尚未批准，暂不决定采购数量；郑远提议云端识别作为备选方案以提高准确率；孟然表示若后续做对照可找脱敏材料，但目前未准备好。",
+      "factIds": [
+        "B6F1"
+      ]
+    },
+    {
+      "section": "background",
+      "text": "吴桐：这个先记作待评估，不安排上线，也没有授权上传任何会议录音。今天先按内部试点推进，其他问题等有测试结果再说。",
+      "factIds": [
+        "B7F1"
+      ]
+    }
+  ]
+}

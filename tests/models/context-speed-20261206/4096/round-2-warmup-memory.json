@@ -1,0 +1,31 @@
+[
+  {
+    "elapsed": 1.0007415580330417,
+    "MemAvailable": 4238656,
+    "SwapTotal": 8388604,
+    "SwapFree": 8200956,
+    "swapUsedKiB": 187648,
+    "temperatureMilliC": 58230,
+    "cpu4KHz": 2208000,
+    "VmHWMKiB": 2324548,
+    "VmRSSKiB": 2324548
+  },
+  {
+    "elapsed": 2.0742687530000694,
+    "MemAvailable": 4237944,
+    "SwapTotal": 8388604,
+    "SwapFree": 8200956,
+    "swapUsedKiB": 187648,
+    "temperatureMilliC": 58230,
+    "cpu4KHz": 2208000
+  },
+  {
+    "elapsed": 3.0754897139850073,
+    "MemAvailable": 4233912,
+    "SwapTotal": 8388604,
+    "SwapFree": 8200956,
+    "swapUsedKiB": 187648,
+    "temperatureMilliC": 55461,
+    "cpu4KHz": 408000
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "retainedApks": [
+    "releases\\mobile\\v1.4.0\\盒子会议-v1.4.0-arm64.apk",
+    "releases\\mobile\\v1.5.0\\盒子会议-v1.5.0-arm64.apk"
+  ],
+  "currentArm64Sha256": "ff7452cf778d47d4543f06fd890501d6fac548958cfeae90f8a5550f0f0e75bc",
+  "arm64Only": true,
+  "sourceAndModelsRetained": true,
+  "signingRetained": true,
+  "emulatorUserdataRetained": true
+}

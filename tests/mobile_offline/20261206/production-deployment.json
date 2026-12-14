@@ -1,0 +1,10 @@
+{
+  "image": "sha256:49db90a156c117b1db2a9935f82bf155dc15c47bf3c71d69dcc37ab3fbb48463",
+  "model": "qwen3.5-2b",
+  "runtimeContext": 2048,
+  "health": "ready",
+  "boxId": "5fe162dc8a974544bffe73678cb312aa",
+  "backupContainer": "rk3588-meeting-pre14-20261206",
+  "legacyHostGatewayDisabled": true,
+  "previousContainerWasStopped": true
+}

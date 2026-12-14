@@ -1,0 +1,12 @@
+[
+  {
+    "model": "qwen2b",
+    "variant": "fewshot",
+    "temperature": 0.1
+  },
+  {
+    "model": "qwen317b",
+    "variant": "fewshot",
+    "temperature": 0.1
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "stage": "summarize/01/format-1",
+  "key": "d8a2b123093fa9755a0f9ef2f8777ff7fde8b2867f162cdc49796674005d95cd",
+  "text": "{\"title\":{\"claimId\":\"C0001\",\"text\":\"短录音测试进展与发布计划调整\",\"factIds\":[\"F0001\"]},\"background\":[],\"decisions\":[],\"conclusion\":{\"overview\":[],\"actions\":[{\"factId\":\"F0002\"}],\"openIssues\":[],\"constraints\":[]}}",
+  "usage": {
+    "prompt_tokens": 1027,
+    "completion_tokens": 66,
+    "total_tokens": 1093
+  },
+  "metrics": {
+    "prefill_ms": 8401.7548828125,
+    "prompt_tokens": 1027,
+    "generate_ms": 7632.7421875,
+    "completion_tokens": 66,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 8.425582427000336,
+    "total_s": 16.079214370000045,
+    "tokens_per_second": 8.646957853245322
+  },
+  "finishReason": "stop",
+  "wallSeconds": 16.10900000000038
+}

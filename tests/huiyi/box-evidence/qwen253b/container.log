@@ -1,0 +1,55 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/Qwen2.5-3B-Instruct_RK3588_w8a8.rkllm
+I rkllm: rkllm-toolkit version: 1.2.3, max_context_limit: 4096, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: qwen2.5-3b-instruct / RK3588 NPU / context=4096
+127.0.0.1 - - [21/Mar/2025 09:15:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:15:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:15:07] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 275.5459899902344, "prompt_tokens": 9, "generate_ms": 2087.1630859375, "completion_tokens": 9, "memory_mb": 3323.25390625, "first_token_s": 0.3053443069802597, "total_s": 2.3919569659628905, "tokens_per_second": 4.31207319669389}
+127.0.0.1 - - [21/Mar/2025 09:15:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:15:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:18:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:19:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:19:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:19:05] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 13913.21875, "prompt_tokens": 1369, "generate_ms": 218948.53125, "completion_tokens": 723, "memory_mb": 3331.5859375, "first_token_s": 13.954055588983465, "total_s": 233.15838171495125, "tokens_per_second": 3.3021459238493978}
+127.0.0.1 - - [21/Mar/2025 09:19:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:19:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:22:04] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 13862.8154296875, "prompt_tokens": 1375, "generate_ms": 156289.078125, "completion_tokens": 521, "memory_mb": 3332.33203125, "first_token_s": 13.903090644977055, "total_s": 170.37717114400584, "tokens_per_second": 3.333566275074604}
+127.0.0.1 - - [21/Mar/2025 09:22:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:22:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Mar/2025 09:24:09] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 12571.3857421875, "prompt_tokens": 1259, "generate_ms": 100537.3359375, "completion_tokens": 343, "memory_mb": 3332.56640625, "first_token_s": 12.620902362978086, "total_s": 113.27916507498594, "tokens_per_second": 3.411667882399721}
+127.0.0.1 - - [21/Mar/2025 09:24:10] "GET /health HTTP/1.1" 200 -

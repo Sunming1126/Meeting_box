@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "meetingDate": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "promptSource": "用户确认的第二版会议纪要格式+事实约束，原样保留；日期和全文在user消息",
+  "inputSha256": "8c0bac34758f72ce2005fa11c119a5e13e939ab37c0e53d6b1e13ef804acc13a",
+  "promptSha256": "47ff16b58c2080d41ecce58f7eae31147b2c645d9fdacba9ab8e3e68a32f87db",
+  "testContext": 4096,
+  "temperature": 0.1,
+  "maxOutputTokens": 1536,
+  "repetitionsPerModel": 1,
+  "asrResident": true,
+  "modelExecution": "RKLLM NPU，模型顺序执行，隔离容器，独立空会议数据目录",
+  "productionRestore": "启动原容器，不修改环境、模型或16K配置",
+  "cloudComparison": "同一messages、温度0.1：默认思考8192额度用尽且无正文；补测thinking.type=disabled、1536额度正常完成。",
+  "limitations": [
+    "单份合成文本单次生成，不是总体准确率",
+    "没有执行实际ASR精度测试",
+    "本地DeepSeek思考与正文共享1536额度",
+    "运行时memory_mb是RKLLM报告内存，不是独立显存，也不是整容器RSS"
+  ],
+  "productionHealthRestored": {
+    "status": "ready",
+    "model": "qwen3.5-2b",
+    "backend": "RKLLM NPU",
+    "context": 16384,
+    "busy": false,
+    "last_metrics": {}
+  }
+}

@@ -1,0 +1,14 @@
+I rkllm: rkllm-runtime version: 1.3.1, rknpu driver version: 0.9.8, platform: RK3588
+I rkllm: loading rkllm model from /app/llm/models/DeepSeek-R1-Distill-Qwen-1.5B_RK3588_w8a8.rkllm
+I rkllm: rkllm-toolkit version: 1.3.0, max_context_limit: 4096, npu_core_num: 3, target_platform: RK3588, model_dtype: W8A8
+I rkllm: Enabled cpus: [4, 5, 6, 7]
+I rkllm: Enabled cpus num: 4
+I rkllm: Reset chat template:
+I rkllm: System_prompt: 
+I rkllm: Prompt_prefix: 
+I rkllm: Prompt_postfix: 
+W rkllm: Calling rkllm_set_chat_template will disable the internal automatic chat template parsing, including enable_thinking. Make sure your custom prompt is complete and valid.
+READY: deepseek-r1-distill-qwen-1.5b / RK3588 NPU / context=4096
+127.0.0.1 - - [25/Mar/2025 06:47:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [25/Mar/2025 06:47:11] "POST /v1/chat/completions HTTP/1.1" 200 -
+INFERENCE {"prefill_ms": 9969.2080078125, "prompt_tokens": 1641, "generate_ms": 276274.59375, "completion_tokens": 1535, "memory_mb": 1812.1953125, "first_token_s": 10.007382964948192, "total_s": 286.801750200917, "tokens_per_second": 5.5560664452157935}

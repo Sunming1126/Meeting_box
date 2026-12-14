@@ -1,0 +1,101 @@
+{
+  "runs": 15,
+  "expected": 15,
+  "complete": true,
+  "same_prompt_per_case": true,
+  "temperature": 0.2,
+  "client_max_tokens_absent": true,
+  "recorded_total_tokens_max": 2787,
+  "checks": [
+    {
+      "model": "qwen08",
+      "case": "c1",
+      "prompt_sha256": "f8f547aaf7b0f53d86794608876e2935afd5e302dfe636c65d015673d9798409",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen08",
+      "case": "c2",
+      "prompt_sha256": "18704ba90f05b4a8892b1099994b7700317e419ce1ecb424a984ee9f2c2f4d43",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen08",
+      "case": "asr",
+      "prompt_sha256": "6d214b82c19d3ec77fe240f85126775952b5f26a7ccb29dac7f363a35f647df4",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen2b",
+      "case": "c1",
+      "prompt_sha256": "f8f547aaf7b0f53d86794608876e2935afd5e302dfe636c65d015673d9798409",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen2b",
+      "case": "c2",
+      "prompt_sha256": "18704ba90f05b4a8892b1099994b7700317e419ce1ecb424a984ee9f2c2f4d43",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen2b",
+      "case": "asr",
+      "prompt_sha256": "6d214b82c19d3ec77fe240f85126775952b5f26a7ccb29dac7f363a35f647df4",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen317b",
+      "case": "c1",
+      "prompt_sha256": "f8f547aaf7b0f53d86794608876e2935afd5e302dfe636c65d015673d9798409",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen317b",
+      "case": "c2",
+      "prompt_sha256": "18704ba90f05b4a8892b1099994b7700317e419ce1ecb424a984ee9f2c2f4d43",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen317b",
+      "case": "asr",
+      "prompt_sha256": "6d214b82c19d3ec77fe240f85126775952b5f26a7ccb29dac7f363a35f647df4",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen253b",
+      "case": "c1",
+      "prompt_sha256": "f8f547aaf7b0f53d86794608876e2935afd5e302dfe636c65d015673d9798409",
+      "client_status": "client_failed"
+    },
+    {
+      "model": "qwen253b",
+      "case": "c2",
+      "prompt_sha256": "18704ba90f05b4a8892b1099994b7700317e419ce1ecb424a984ee9f2c2f4d43",
+      "client_status": "displayed"
+    },
+    {
+      "model": "qwen253b",
+      "case": "asr",
+      "prompt_sha256": "6d214b82c19d3ec77fe240f85126775952b5f26a7ccb29dac7f363a35f647df4",
+      "client_status": "client_failed"
+    },
+    {
+      "model": "deepseek15",
+      "case": "c1",
+      "prompt_sha256": "f8f547aaf7b0f53d86794608876e2935afd5e302dfe636c65d015673d9798409",
+      "client_status": "client_failed"
+    },
+    {
+      "model": "deepseek15",
+      "case": "c2",
+      "prompt_sha256": "18704ba90f05b4a8892b1099994b7700317e419ce1ecb424a984ee9f2c2f4d43",
+      "client_status": "displayed"
+    },
+    {
+      "model": "deepseek15",
+      "case": "asr",
+      "prompt_sha256": "6d214b82c19d3ec77fe240f85126775952b5f26a7ccb29dac7f363a35f647df4",
+      "client_status": "client_failed"
+    }
+  ]
+}

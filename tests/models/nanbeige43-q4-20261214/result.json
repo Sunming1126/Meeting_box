@@ -1,0 +1,73 @@
+{
+  "context": 4096,
+  "max_context_model": 524288,
+  "kv_type": "q8_0",
+  "command": [
+    "nice",
+    "-n",
+    "5",
+    "taskset",
+    "-c",
+    "4-7",
+    "/home/sinz/qwen15-moe-test-20261204/build/bin/llama-server",
+    "-m",
+    "/home/sinz/nanbeige43-q4-test-20261214/Nanbeige4.3-3B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18944",
+    "--alias",
+    "nanbeige4.3-3b-q4_k_m",
+    "-ngl",
+    "0",
+    "-c",
+    "4096",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-b",
+    "192",
+    "-ub",
+    "96",
+    "-np",
+    "1",
+    "-fa",
+    "on",
+    "-ctk",
+    "q8_0",
+    "-ctv",
+    "q8_0",
+    "--jinja"
+  ],
+  "first_content_seconds": 229.55364426400047,
+  "elapsed_seconds": 668.4118252219996,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1027,
+    "prompt_tokens": 1600,
+    "total_tokens": 2627,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1600,
+    "prompt_ms": 229540.604,
+    "prompt_per_token_ms": 143.4628775,
+    "prompt_per_second": 6.970444322783084,
+    "predicted_n": 1027,
+    "predicted_ms": 438858.971,
+    "predicted_per_token_ms": 427.7377884990254,
+    "predicted_per_second": 2.337880886112728
+  },
+  "reasoning_chars": 0,
+  "output_chars": 1743,
+  "brief_health": {
+    "memory_before_kib": {
+      "MemAvailable": 3743184,
+      "SwapFree": 8387580
+    }
+  }
+}

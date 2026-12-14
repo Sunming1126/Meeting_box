@@ -1,0 +1,54 @@
+{
+  "model": "qwen08",
+  "variant": "strict",
+  "temperature": 0.2,
+  "phase": "matrix",
+  "repeat": 0,
+  "case": "明确决议",
+  "transcript": "张伟：本次确定先交付安卓版本，iOS后续安排。李明：我负责语音转写，本周五提交测试结果。王芳：我负责安卓界面，下周二交付安装包。张伟：预算上限是3000元，不是5000元。所有录音与文字只在盒子本地处理，不上传云端。声纹识别暂不开发。下次会议时间尚未确定。",
+  "context": 4096,
+  "budget": 600,
+  "reasoning": false,
+  "memory_before": {
+    "MemTotal": 8106672,
+    "MemAvailable": 5103096,
+    "SwapTotal": 8388604,
+    "SwapFree": 8385788
+  },
+  "raw_text": "{\"摘要\":\"明确安卓版本交付、语音转写任务负责人及截止时间、界面交付时间、预算上限、本地处理策略及暂不开发的声纹识别计划\",\"已确认决议\":[{\"事项\":\"张伟：本次确定先交付安卓版本，iOS后续安排\",\"依据\":\"张伟：本次确定先交付安卓版本，iOS后续安排。\"}]}",
+  "final_text": "{\"摘要\":\"明确安卓版本交付、语音转写任务负责人及截止时间、界面交付时间、预算上限、本地处理策略及暂不开发的声纹识别计划\",\"已确认决议\":[{\"事项\":\"张伟：本次确定先交付安卓版本，iOS后续安排\",\"依据\":\"张伟：本次确定先交付安卓版本，iOS后续安排。\"}]}",
+  "first_final_s": 3.038271714001894,
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 71,
+    "total_tokens": 636
+  },
+  "metrics": {
+    "prefill_ms": 3012.049072265625,
+    "prompt_tokens": 565,
+    "generate_ms": 5968.43017578125,
+    "completion_tokens": 71,
+    "memory_mb": 1221.7734375,
+    "first_token_s": 3.0344515839824453,
+    "total_s": 9.02494137402391,
+    "tokens_per_second": 11.89592537885497
+  },
+  "finish_reason": "stop",
+  "near_limit": false,
+  "within_context_budget": true,
+  "automatic_checks": {
+    "json_valid": true,
+    "schema_valid": false,
+    "quote_errors": [],
+    "parse_error": ""
+  },
+  "wall_seconds": 9.029665935027879,
+  "memory_after": {
+    "MemTotal": 8106672,
+    "MemAvailable": 5102620,
+    "SwapTotal": 8388604,
+    "SwapFree": 8385788
+  },
+  "minimum_available_kib": 5102236,
+  "minimum_swap_free_kib": 8385788
+}

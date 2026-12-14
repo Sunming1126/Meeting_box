@@ -1,0 +1,95 @@
+{
+  "active": {
+    "stage": "extract/02aa/format-0",
+    "key": "b8b67b8ddda98519",
+    "started": 1797226567.533893
+  },
+  "completedCalls": 5,
+  "calls": [
+    {
+      "stage": "extract/01/format-0",
+      "key": "4aca087fe86829cf",
+      "cached": false,
+      "wallSeconds": 30.734999999998763,
+      "metrics": {
+        "prefill_ms": 17607.609375,
+        "prompt_tokens": 2128,
+        "generate_ms": 13021.431640625,
+        "completion_tokens": 109,
+        "memory_mb": 2438.98828125,
+        "first_token_s": 17.658773684999687,
+        "total_s": 30.71561569900041,
+        "tokens_per_second": 8.370815361034161
+      },
+      "error": null
+    },
+    {
+      "stage": "extract/02/format-0",
+      "key": "b474a43a2bac0097",
+      "cached": false,
+      "wallSeconds": 32.28100000000086,
+      "metrics": {
+        "prefill_ms": 17428.666015625,
+        "prompt_tokens": 2128,
+        "generate_ms": 14746.6826171875,
+        "completion_tokens": 123,
+        "memory_mb": 2453.71875,
+        "first_token_s": 17.48021159199925,
+        "total_s": 32.26668911100023,
+        "tokens_per_second": 8.34085897099606
+      },
+      "error": null
+    },
+    {
+      "stage": "extract/02/format-1",
+      "key": "e013267429f5f435",
+      "cached": false,
+      "wallSeconds": 30.85900000000038,
+      "metrics": {
+        "prefill_ms": 17841.12109375,
+        "prompt_tokens": 2163,
+        "generate_ms": 12935.466796875,
+        "completion_tokens": 108,
+        "memory_mb": 2468.28125,
+        "first_token_s": 17.874245915998472,
+        "total_s": 30.843709074999424,
+        "tokens_per_second": 8.349138202425834
+      },
+      "error": null
+    },
+    {
+      "stage": "extract/02a/format-0",
+      "key": "c4fb717e341d8b2a",
+      "cached": false,
+      "wallSeconds": 34.46800000000076,
+      "metrics": {
+        "prefill_ms": 17546.923828125,
+        "prompt_tokens": 2116,
+        "generate_ms": 16808.802734375,
+        "completion_tokens": 140,
+        "memory_mb": 2468.43359375,
+        "first_token_s": 17.578086328998324,
+        "total_s": 34.43200822199833,
+        "tokens_per_second": 8.328969184324574
+      },
+      "error": null
+    },
+    {
+      "stage": "extract/02a/format-1",
+      "key": "6c3c1d4e5fe0e1dc",
+      "cached": false,
+      "wallSeconds": 31.390000000001237,
+      "metrics": {
+        "prefill_ms": 17495.939453125,
+        "prompt_tokens": 2151,
+        "generate_ms": 13815.544921875,
+        "completion_tokens": 115,
+        "memory_mb": 2468.43359375,
+        "first_token_s": 17.52789906200087,
+        "total_s": 31.380128287000844,
+        "tokens_per_second": 8.323956865278143
+      },
+      "error": null
+    }
+  ]
+}

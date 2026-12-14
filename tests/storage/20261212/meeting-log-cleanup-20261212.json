@@ -1,0 +1,13 @@
+{
+  "before_free_bytes": 2189111296,
+  "journal_before": "Archived and active journals take up 4.0G in the file system.\n",
+  "rotate": "",
+  "vacuum": "",
+  "syslog_before_bytes": 2050561276,
+  "journal_after": "Archived and active journals take up 239.3M in the file system.\n",
+  "syslog_after_bytes": 20972552,
+  "after_free_bytes": 8268902400,
+  "rsyslog": "active\n",
+  "journald": "active\n",
+  "freed_bytes": 6079791104
+}

@@ -1,0 +1,22 @@
+{
+  "stage": "extract/02a/format-0",
+  "key": "869814cc88086a49b761d6c9320aac68719f147470f040f37021c17ba0e6c497",
+  "text": "{\"facts\":[{\"localId\":\"f1\",\"kind\":\"background\",\"state\":\"confirmed\",\"text\":\"郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。\",\"owner\":null,\"proposedBy\":null,\"dueRaw\":null,\"qualifiers\":[],\"evidence\":[{\"segmentId\":\"S0004\",\"quote\":\"郑远：不是我的，我那杯是热水。昨天排查录音中断的问题，已经喝太多咖啡了。\"}]}],\"relations\":[]}",
+  "usage": {
+    "prompt_tokens": 833,
+    "completion_tokens": 105,
+    "total_tokens": 938
+  },
+  "metrics": {
+    "prefill_ms": 6706.09912109375,
+    "prompt_tokens": 833,
+    "generate_ms": 11992.4873046875,
+    "completion_tokens": 105,
+    "memory_mb": 2469.1484375,
+    "first_token_s": 6.739639560000796,
+    "total_s": 18.766202113001782,
+    "tokens_per_second": 8.75548143869693
+  },
+  "finishReason": "stop",
+  "wallSeconds": 18.78100000000086
+}

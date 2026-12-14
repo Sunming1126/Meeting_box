@@ -1,0 +1,34 @@
+{
+  "input": {
+    "segments": [
+      {
+        "id": "c111c4b4e121417e83416e9e0bcc0c85",
+        "startSample": 0,
+        "endSample": 16000,
+        "rawText": "会议决定本周先完成录音功能测试，上线日期暂不决定。",
+        "text": "会议决定本周先完成录音功能测试，上线日期暂不决定。"
+      },
+      {
+        "id": "f186ec63deda42de9c42fd4edae7eb15",
+        "startSample": 16000,
+        "endSample": 32000,
+        "rawText": "由张伟负责测试，周五之前完成。",
+        "text": "由张伟负责测试，周五之前完成。"
+      }
+    ]
+  },
+  "result": {
+    "id": "87b5ca344c034a3f8360aa36961f1776",
+    "sourceSnapshotId": "bc41c0d91caa40e69a386feb19acbd73",
+    "state": "error",
+    "content": null,
+    "error": "模型引用无效，已保留原文，请重试"
+  },
+  "elapsedSeconds": 30.43799999996554,
+  "model": "Qwen3.5-2B W8A8 RKLLM NPU",
+  "nominalContext": 262144,
+  "convertedLimit": 16384,
+  "runtimeContext": 4096,
+  "fullWindowTested": false,
+  "productionChanged": false
+}

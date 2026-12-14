@@ -1,0 +1,15 @@
+{
+  "version": "1.5.0+9",
+  "emulator": "emulator-5556",
+  "signedReleaseInstalled": true,
+  "coldLaunch": true,
+  "threeTabsAccessible": true,
+  "offlineStartEnabled": true,
+  "screenshots": [
+    "ui-release-home.png",
+    "ui-release-meetings.png",
+    "ui-release-profile.png",
+    "ui-release-preparation.png"
+  ],
+  "physicalArmPhoneTested": false
+}

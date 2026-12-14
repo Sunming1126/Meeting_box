@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Qwen3.5 Local Chat
+Name[zh_CN]=Qwen3.5 本地聊天
+Comment=Qwen3.5-2B on the RK3588 NPU
+Exec=xdg-open http://127.0.0.1:8080/
+Icon=applications-internet
+Terminal=false
+Categories=Utility;

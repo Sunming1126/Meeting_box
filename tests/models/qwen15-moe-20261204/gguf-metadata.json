@@ -1,0 +1,10 @@
+{
+  "gguf_version": 3,
+  "tensors": 411,
+  "general.architecture": "qwen2moe",
+  "general.name": "Qwen1.5 MoE A2.7B Chat",
+  "qwen2moe.context_length": 32768,
+  "qwen2moe.expert_used_count": 4,
+  "general.file_type": 23,
+  "qwen2moe.expert_count": 60
+}

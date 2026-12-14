@@ -1,0 +1,89 @@
+{
+  "qwen08": {
+    "cases": [
+      {
+        "case": "明确决议",
+        "seconds": 23.099423398001818,
+        "first_final_s": 1.0417941049963702,
+        "max_tokens": 600,
+        "completion_tokens": 264,
+        "speed": 12.002631969190688,
+        "memory_mb": 1169.328125,
+        "near_token_limit": false,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "提议与决议区分",
+        "seconds": 26.072428573999787,
+        "first_final_s": 0.9357321379939094,
+        "max_tokens": 600,
+        "completion_tokens": 294,
+        "speed": 11.730681544274773,
+        "memory_mb": 1170.1640625,
+        "near_token_limit": false,
+        "finish_reason": "stop"
+      }
+    ],
+    "minimum_available_gib": 4.898414611816406,
+    "swap_free_before_kib": 8386812,
+    "swap_free_after_kib": 8386812
+  },
+  "deepseek15-app": {
+    "cases": [
+      {
+        "case": "明确决议",
+        "seconds": 89.65287860200624,
+        "first_final_s": 65.67557954401127,
+        "max_tokens": 600,
+        "completion_tokens": 599,
+        "speed": 6.754127710907266,
+        "memory_mb": 1753.41015625,
+        "near_token_limit": true,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "提议与决议区分",
+        "seconds": 62.39070360001642,
+        "first_final_s": 41.688072474004,
+        "max_tokens": 600,
+        "completion_tokens": 423,
+        "speed": 6.87768838332595,
+        "memory_mb": 1754.265625,
+        "near_token_limit": false,
+        "finish_reason": "stop"
+      }
+    ],
+    "minimum_available_gib": 4.3330230712890625,
+    "swap_free_before_kib": 8386812,
+    "swap_free_after_kib": 8386812
+  },
+  "deepseek15-native06": {
+    "cases": [
+      {
+        "case": "明确决议",
+        "seconds": 69.30020530198817,
+        "first_final_s": 41.953653026983375,
+        "max_tokens": 1536,
+        "completion_tokens": 503,
+        "speed": 7.358860217887823,
+        "memory_mb": 1754.82421875,
+        "near_token_limit": false,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "提议与决议区分",
+        "seconds": 89.93431174199213,
+        "first_final_s": 48.78875201899791,
+        "max_tokens": 1536,
+        "completion_tokens": 646,
+        "speed": 7.257796878413558,
+        "memory_mb": 1755.75,
+        "near_token_limit": false,
+        "finish_reason": "stop"
+      }
+    ],
+    "minimum_available_gib": 4.329261779785156,
+    "swap_free_before_kib": 8386812,
+    "swap_free_after_kib": 8386812
+  }
+}
